@@ -1,0 +1,198 @@
+﻿record_id,risk_tags,title_zh,old_original,platform_printed,region,source_ref_page,disposition,new_original,evidence_url,evidence_note,action
+CAL-9255495e668f,zh_eq_orig,麻雀,麻雀,FC,日版,REF01 p83,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-a549fa1d0dfd,zh_eq_orig,魔界村,魔界村,FC,日版,REF01 p109,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-6cdb6290d14c,non_cp932(俱),妖怪俱乐部,妖怪俱楽部,FC,日版,REF01 p119,fixed_official_japanese_from_wikidata,妖怪倶楽部,https://www.wikidata.org/wiki/Q11446797,非日标「俱」改官方「倶」；Wikidata ja_label 一致。,update_original
+CAL-61b3a80e51a7,non_cp932(說),圣斗士星矢黄金传说,聖闘士星矢黄金伝說,FC,日版,REF01 p121,fixed_official_japanese_from_wikidata,聖闘士星矢 黄金伝説,https://www.wikidata.org/wiki/Q3231455,「說」改日标「説」；Wikidata ja_label 一致。,update_original
+CAL-7d310a3edbfe,non_cp932(說),桃太郎传说,桃太郎伝說,FC,日版,REF01 p123,hold_unverified,,,「桃太郎伝説」FC 版官方题名未能由 Wikidata/权威页独立确认，保留待核。,hold
+CAL-be4832389978,zh_eq_orig,THE功夫,THE功夫,PCE,日版,REF01 p124,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-e6eafa0748a4,non_cp932(黃說),圣斗士星矢黄金传说完结篇,聖闘士星矢黃金伝說完結編,FC,日版,REF01 p132,fixed_official_japanese_from_wikidata,聖闘士星矢 黄金伝説完結編,https://www.wikidata.org/wiki/Q3945119,「黃說」改日标「黄説」并按官方合并标题；Wikidata ja_label 一致。,update_original
+CAL-0da11c8dcd85,zh_eq_orig,真田十勇士,真田十勇士,FC,日版,REF01 p133,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-3c5b2ab20c90,non_cp932(說),魔境传说,魔境伝說,PCE,日版,REF01 p137,fixed_official_japanese_from_wikidata,魔境伝説,https://www.wikidata.org/wiki/Q7746844,「說」改日标「説」；Wikidata ja_label 一致。,update_original
+CAL-004c7299a814,zh_eq_orig,半熟英雄,半熟英雄,FC,日版,REF01 p140,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-19c1ca40d9d7,zh_eq_orig,天外魔境 Ziria,天外魔境ZIRIA,PCE,日版,REF01 p149,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-ee1ca7370830,zh_eq_orig,大魔界村,大魔界村,MD,日版,REF01 p151,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-8b63c0d97cb1,zh_eq_orig,孔雀王2幻影城,孔雀王2幻影城,MD,日版,REF01 p155,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-9e5a9bb85f0b,non_cp932(說),恶魔城传说,悪魔城伝說,FC,日版,REF01 p157,fixed_official_japanese_from_wikidata,悪魔城伝説,https://www.wikidata.org/wiki/Q2321818,「說」改日标「説」；Wikidata ja_label 一致。,update_original
+CAL-1a01a7463ec1,non_cp932(时); zh_eq_orig,大航海时代,大航海时代,FC,日版,REF01 p185,fixed_official_japanese_from_wikidata,大航海時代,https://www.wikidata.org/wiki/Q11233573,简体「时代」改官方日文「時代」；Wikidata ja_label 一致。,update_original
+CAL-4e552d4287cc,non_cp932(斩圆); zh_eq_orig,斩夜叉圆舞曲,斩夜叉圆舞曲,MD,日版,REF01 p186,hold_unverified,,,「斬夜叉円舞曲」官方日文正字未能由外部来源确认，保留待核。,hold
+CAL-e224e7eeb3f0,zh_eq_orig,超魔界村,超魔界村,SFC,日版,REF01 p197,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-ad1846908c0c,non_cp932(說),银河英雄传说,銀河英雄伝說,SFC,日版,REF01 p217,hold_unverified,,,「銀河英雄伝説」游戏官方副标题未能确认，保留待核。,hold
+CAL-873ec455881b,non_cp932(說),热血格斗传说,熱血格闘伝說,FC,日版,REF01 p225,fixed_official_japanese_from_wikidata,熱血格闘伝説,https://www.wikidata.org/wiki/Q4045164,「說」改日标「説」；Wikidata ja_label 一致。,update_original
+CAL-8a93060239d5,zh_eq_orig,得点王,得点王,NEOGEO,日版,REF01 p228,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-af8387fae5da,non_cp932(說),饿狼传说2,餓狼伝說2,NEOGEO,日版,REF01 p230,fixed_official_japanese_from_wikidata,餓狼伝説2,https://www.wikidata.org/wiki/Q1152450,「說」改日标「説」；Wikidata ja_label 一致。,update_original
+CAL-705910a6f9e8,zh_eq_orig,FC原人,FC原人,FC,日版,REF01 p238,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-142cdc85191d,non_cp932(說),圣剑传说2,聖剣伝說2,SFC,日版,REF01 p239,fixed_official_japanese_from_wikidata,聖剣伝説2,https://www.wikidata.org/wiki/Q1800173,「說」改日标「説」；Wikidata ja_label 一致。,update_original
+CAL-1d0214e80b37,zh_eq_orig,超原人,超原人,SFC,日版,REF01 p259,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-701bacb7f13c,zh_eq_orig,海腹川背,海腹川背,SFC,日版,REF01 p270,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-3ab604f16240,non_cp932(說),史记英雄传人龙传说,史記英雄伝～人竜伝說～,SFC,日版,REF01 p281,hold_unverified,,,「史記英雄伝 ～人竜伝説～」官方符号/用字未能确认，保留待核。,hold
+CAL-55e3c1034711,zh_eq_orig,超原人2,超原人2,SFC,日版,REF01 p282,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-2918718224e2,non_cp932(說),圣剑传说3,聖剣伝說3,SFC,日版,REF01 p286,fixed_official_japanese_from_wikidata,聖剣伝説3,https://www.wikidata.org/wiki/Q2588801,「說」改日标「説」；Wikidata ja_label 一致。,update_original
+CAL-64652c307a53,zh_eq_orig,天外魔境 ZERO,天外魔境 ZERO,SFC,日版,REF01 p292,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-40886f3cd417,zh_eq_orig,神凰拳,神凰拳,NEOGEO,日版,REF01 p306,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-2de680b183ab,zh_eq_orig,三国志VII,三国志VII,PS2,,REF02 p10,fixed_official_japanese_from_wikidata,三國志VII,https://www.wikidata.org/wiki/Q373112,简体「三国志」改官方日文「三國志VII」；Wikidata ja_label 一致。,update_original
+CAL-264463f70ad7,zh_eq_orig,三国志VII,三国志VII,PS,,REF03 p3,hold_unverified,,,「三國志VII」Wikidata Q373112 平台仅 PS2，与本条 PS 平台不交集，暂缓。,hold
+CAL-30813235c606,zh_eq_orig,鬼武者,鬼武者,PS2,,REF03 p3,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-b1da69b0f7a1,zh_eq_orig,三国志III,三国志III,PS,,REF03 p4,fixed_official_japanese_from_wikidata,三國志III,https://www.wikidata.org/wiki/Q844223,简体「三国志III」改官方日文「三國志III」；Wikidata ja_label 一致（PS 交集）。,update_original
+CAL-21e6abc5aa10,zh_eq_orig,蚊,蚊,PS2,,REF03 p13,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-c53cba869f0d,zh_eq_orig,三国志,三国志,GBA,,REF03 p29,hold_unverified,,,GBA《三國志》官方题名未能在 Wikidata 命中，保留待核。,hold
+CAL-98c02bf0c9c9,non_cp932(樱战线长优),樱大战在线,樱大战在线 帝都漫长的一天/巴黎优雅的一天,DC,,REF03 p32,hold_unverified,,,复合标题《サクラ大戦オンライン》副标题未能取得逐字官方证据，保留。,hold
+CAL-9ef9983d119f,zh_eq_orig,幻魔鬼武者,幻魔鬼武者,XBOX,,REF04 p7,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-b603330ef90b,zh_eq_orig,鬼武者2,鬼武者2,PS2,,REF04 p8,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-61a2a6f45dc3,zh_eq_orig,超魔界村R,超魔界村R,GBA,,REF04 p20,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-c9142e07fb39,same_ref_dup_suspect,恶魔城 Castlevania 晓月圆舞曲,キャッスルヴァニア 暁月の円舞曲,GBA,日版,REF05 p2,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF05 p16, REF05 p2",keep
+CAL-9e664b12de63,same_ref_dup_suspect,恶魔城 CastleVania 晓月圆舞曲,キャッスルヴァニア 暁月の円舞曲,GBA,日版,REF05 p16,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF05 p16, REF05 p2",keep
+CAL-37ac407d7eb2,non_cp932(樱战炽热),樱花大战 炽热之血,樱大战 炽热之血,PS2,中国台湾版,REF05 p21,fixed_official_japanese_from_wikidata,サクラ大戦 ～熱き血潮に～,https://www.wikidata.org/wiki/Q11304544,台湾中文版现有简体「樱大战 炽热之血」改回日文官方名；Wikidata ja_label 一致（PS2）。,update_original
+CAL-14e67acb1934,zh_eq_orig,侍道2,侍道2,PS2,日版,REF05 p31,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-0a499dc31231,non_cp932(马); zh_eq_orig,神游马力欧,神游马力欧,神游机,中国大陆版,REF05 p41,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-59f367305109,non_cp932(际); zh_eq_orig,星际火狐,星际火狐,神游机,中国大陆版,REF05 p42,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-60c5241ec794,zh_eq_orig,水上摩托,水上摩托,神游机,中国大陆版,REF05 p42,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-e100c570bc27,non_cp932(尔达传说时); zh_eq_orig,塞尔达传说 时光之笛,塞尔达传说 时光之笛,神游机,中国大陆版,REF05 p42,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-f5bf8bf05aef,zh_eq_orig,Kunoichi 忍,Kunoichi 忍,PS2,日版,REF05 p47,fixed_official_japanese_from_wikidata,Kunoichi -忍-,https://www.wikidata.org/wiki/Q2344305,现有「Kunoichi 忍」非官方写法；Wikidata ja_label 为 Kunoichi -忍-（PS2）。,update_original
+CAL-8bc7241f0665,zh_eq_orig,武刃街,武刃街,PS2,日版,REF05 p51,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-fba70de5dce4,non_cp932(马卡车); zh_eq_orig,马力欧卡丁车,马力欧卡丁车,神游机,中国大陆版,REF05 p51,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-22feaa4f34fe,non_cp932(啦); zh_eq_orig,捉猴啦2,捉猴啦2,PS2,中国大陆版,REF06 p5,resolved_by_P0,サルゲッチュ2,,已在 P0 审计错误/继承源头/平台/工作键修正中处理,already_handled
+CAL-ed7f1c90f97b,non_cp932(转); zh_eq_orig,逆转裁判3,逆转裁判3,GBA,日版,REF06 p6,fixed_official_japanese_from_wikidata,逆転裁判3,https://www.wikidata.org/wiki/Q721710,简体「逆转」改官方日文「逆転」；Wikidata ja_label 一致。,update_original
+CAL-bd56280f9a71,zh_eq_orig,鬼武者3,鬼武者3,PS2,日版,REF06 p10,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-1f8109c9fb6c,zh_eq_orig,九怨,九怨,PS2,日版,REF06 p15,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-86dcff98e261,zh_eq_orig,THE 大美人,THE 大美人,PS2,日版,REF06 p20,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-e614757e6dae,zh_eq_orig,吉野家,吉野家,PS2,日版,REF06 p21,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-2e81889d7782,non_cp932(实胜际); zh_eq_orig,实况足球 胜利十一人7 国际版,实况足球 胜利十一人7 国际版,PS2,中国大陆版,REF06 p25,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-bb01cd795641,zh_eq_orig,侍魂零,侍魂零,PS2,日版,REF06 p30,fixed_official_japanese_from_wikidata,サムライスピリッツ零,https://www.wikidata.org/wiki/Q3041923,现有纯中文「侍魂零」非官方原名；Wikidata ja_label 为 サムライスピリッツ零（PS2 交集）。,update_original
+CAL-c2de0c311dc6,non_cp932(纸马); zh_eq_orig,纸片马力欧,纸片马力欧,神游机,中国大陆版,REF06 p32,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-016d36646911,non_cp932(罗罗),多罗罗（中文版）,多罗罗,PS2,中国台湾版,REF06 p34,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国台湾版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-aec4a601e9f4,zh_eq_orig,耀西故事,耀西故事,神游机,中国大陆版,REF06 p35,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-06f3c0a59b32,zh_eq_orig,研修医 天堂独太,研修医 天堂独太,NDS,日版,REF06 p52,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-c517ab149636,non_cp932(罚继); zh_eq_orig,罪与罚 地球的继承者,罪与罚 地球的继承者,神游机,中国大陆版,REF06 p53,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-94aee9d12315,zh_eq_orig,大神,大神,PS2,日版,REF08 p42,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-d02e9ba327dc,zh_eq_orig,大玉,大玉,NGC,日版,REF08 p42,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-1d2480f1dd25,non_cp932(蓝龙); zh_eq_orig,蓝龙 中文版,蓝龙 中文版,X360,中国台湾版,REF11 p20,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国台湾版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-cf058849427a,zh_eq_orig,忌火起草,忌火起草,PS3,日版,REF11 p43,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-92cf85cb3d48,zh_eq_orig,侍道3,侍道3,PS3,日版,REF14 p51,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-34cd7afec1a1,same_ref_dup_suspect,月面惊魂,Moon,NDS,美版,REF17 p2,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF17 p2, REF17 p4",keep
+CAL-816b0458fa26,same_ref_dup_suspect,月面惊魂,Moon,NDS,美版,REF17 p4,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF17 p2, REF17 p4",keep
+CAL-1bda2c3f296c,zh_eq_orig,侍道3,侍道3,X360,日版,REF17 p10,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-bb0204b50f26,zh_eq_orig,勇者30,勇者30,PSP,日版,REF17 p21,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-d3cb3c741b93,same_ref_dup_suspect,黑暗血统,Darksiders,PS3/X360,美版,REF19 p2,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF19 p2, REF19 p4",keep
+CAL-1de08b1659e7,same_ref_dup_suspect,黑暗血统,Darksiders,PS3/X360,美版,REF19 p4,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF19 p2, REF19 p4",keep
+CAL-219f32e541ae,same_ref_dup_suspect,沙加3 时空之霸者 影或光,サガ3 時空の覇者 Shadow or Light,NDS,日版,REF22 p2,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF22 p2, REF22 p4",keep
+CAL-9b786750988c,same_ref_dup_suspect,沙加3 时空之霸者 影或光,サガ3 時空の覇者 Shadow or Light,NDS,日版,REF22 p4,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF22 p2, REF22 p4",keep
+CAL-1e35ed7df6fa,zh_eq_orig,侍道4,侍道4,PS3,日版,REF22 p12,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-f1d15117f275,zh_eq_orig,勇者30 SECOND,勇者30 SECOND,PSP,日版,REF22 p28,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-1057f958bcde,zh_eq_orig,箱！OPEN ME,箱！OPEN ME,PSV,,REF25 p56,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-a192a6614d72,zh_eq_orig,解放少女,解放少女,3DS,,REF25 p56,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-f36271ba73ad,zh_eq_orig,三国志12,三国志12,PSV,日版,REF29 p6,hold_unverified,,,「三國志12」Wikidata Q5927540 仅列 PS3，与本条 PSV 平台不交集，暂缓。,hold
+CAL-426921909c00,zh_eq_orig,真·三国无双7,真·三国无双7,PS3/X360,日版,REF29 p9,fixed_official_japanese_from_wikidata,真・三國無双7,https://www.wikidata.org/wiki/Q5319170,简体「真·三国无双7」改官方日文「真・三國無双7」；Wikidata ja_label 一致（PS3/X360 交集）。,update_original
+CAL-ab7a98836a1d,non_cp932(圣导语); zh_eq_orig,圣魔导物语,～圣魔导物语～,PSV,日版,REF29 p15,hold_unverified_non_cp932,,,非日标字形/疑似简体，但缺少可外部核验的官方日文题名链接，保留待核,hold
+CAL-31f87f68a474,non_cp932(讨传); zh_eq_orig,讨鬼传,讨鬼传,PSP/PSV,日版,REF29 p23,fixed_official_japanese_from_wikidata,討鬼伝,https://www.wikidata.org/wiki/Q7828851,简体「讨传」改官方日文「討鬼伝」；Wikidata ja_label 一致（平台 PSV 交集）。,update_original
+CAL-61ac1dde8fdd,zh_eq_orig,解放少女 SIN,解放少女 SIN,PS3,日版,REF29 p48,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-9102471288fb,non_cp932(战); zh_eq_orig,战国无双4,战国无双4,PS3/PSV,日版,REF31 p23,fixed_official_japanese_from_wikidata,戦国無双4,https://www.wikidata.org/wiki/Q15041081,简体「战国无双」改官方日文「戦国無双」；Wikidata ja_label 一致。,update_original
+CAL-a5429517b1b4,non_cp932(红击队); zh_eq_orig,魔都红色幽击队,魔都红色幽击队,PS3/PSV,日版,REF31 p26,fixed_official_japanese_from_wikidata,魔都紅色幽撃隊,https://www.wikidata.org/wiki/Q17209763,简体「红击队」改官方日文「魔都紅色幽撃隊」；Wikidata ja_label 一致。,update_original
+CAL-91aa7cd61aa0,same_ref_dup_suspect,逃生,Outlast,PS4/XOne,,REF31 p55,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p55, REF31 p56",keep
+CAL-cea3a38f8a19,same_ref_dup_suspect,逃生,Outlast,PS4/XOne,,REF31 p56,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p55, REF31 p56",keep
+CAL-fe6e949034cd,same_ref_dup_suspect,热情传说,テイルズオブゼスティリア,PS3,,REF31 p78,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p78, REF31 p85, REF31 p86",keep
+CAL-7a85296506f8,same_ref_dup_suspect,横行霸道V,Grand Theft Auto V,PS4/XOne,,REF31 p85,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p85, REF31 p86",keep
+CAL-9809b06ade5d,same_ref_dup_suspect,热情传说,テイルズオブゼスティリア,PS3,,REF31 p85,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p78, REF31 p85, REF31 p86",keep
+CAL-4f38f08c0342,same_ref_dup_suspect,热情传说,Tales of Zestiria,PS3,,REF31 p86,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p78, REF31 p85, REF31 p86",keep
+CAL-5916c5c2c3a3,same_ref_dup_suspect,横行霸道V,Grand Theft Auto V,PS4/XOne,,REF31 p86,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p85, REF31 p86",keep
+CAL-faf9cc64610e,same_ref_dup_suspect,异度之刃X,Xenoblade X,WiiU,,REF31 p91,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p234, REF31 p91",keep
+CAL-41dfa36aae6e,same_ref_dup_suspect,血源诅咒,Bloodborne,PS4,,REF31 p97,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p233, REF31 p97",keep
+CAL-13e9cc1ee4b8,same_ref_dup_suspect,字母变形记,Metamorphabet,IOS,,REF31 p218,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p218, REF31 p222",keep
+CAL-cd1881eed507,same_ref_dup_suspect,80天环游世界,80 Days,ANDROID/IOS,,REF31 p218,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p218, REF31 p219, REF31 p222",keep
+CAL-15d5cd89e207,same_ref_dup_suspect,隐形公司,Invisible Inc.,LINUX/MAC/WINDOWS,,REF31 p219,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p219, REF31 p222",keep
+CAL-373e69f271eb,same_ref_dup_suspect,80天环游世界,80 Days,ANDROID/IOS,,REF31 p219,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p218, REF31 p219, REF31 p222",keep
+CAL-9abe6061afd3,same_ref_dup_suspect,塔洛斯的法则,The Talos Principle,LINUX/MAC/WINDOWS,,REF31 p219,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p219, REF31 p222",keep
+CAL-a2bad501b9d5,same_ref_dup_suspect,我的战争,This War of Mine,ANDROID/IOS/LINUX/MAC/WINDOWS,,REF31 p219,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p219, REF31 p222",keep
+CAL-e5175bc7818b,same_ref_dup_suspect,星际拓荒,Outer Wilds,LINUX/MAC/WINDOWS,,REF31 p219,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p219, REF31 p222",keep
+CAL-6114413ea37f,same_ref_dup_suspect,80天环游世界,80 Days,ANDROID/IOS,,REF31 p222,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p218, REF31 p219, REF31 p222",keep
+CAL-6a4e92155cf9,same_ref_dup_suspect,隐形公司,Invisible Inc.,LINUX/MAC/WINDOWS,,REF31 p222,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p219, REF31 p222",keep
+CAL-6ae6541d6f2f,same_ref_dup_suspect,字母变形记,Metamorphabet,IOS,,REF31 p222,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p218, REF31 p222",keep
+CAL-7adbd1ec680f,same_ref_dup_suspect,塔洛斯的法则,The Talos Principle,LINUX/MAC/WINDOWS,,REF31 p222,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p219, REF31 p222",keep
+CAL-9403b05856e2,same_ref_dup_suspect,我的战争,This War of Mine,ANDROID/IOS/LINUX/MAC/WINDOWS,,REF31 p222,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p219, REF31 p222",keep
+CAL-ab123faa6a97,same_ref_dup_suspect,星际拓荒,Outer Wilds,LINUX/MAC/WINDOWS,,REF31 p222,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p219, REF31 p222",keep
+CAL-b6bff4343506,same_ref_dup_suspect,血源诅咒,Bloodborne,PS4,,REF31 p233,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p233, REF31 p97",keep
+CAL-cabff5182111,same_ref_dup_suspect,异度之刃X,Xenoblade X,WiiU,,REF31 p234,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p234, REF31 p91",keep
+CAL-b8c02c394a58,same_ref_dup_suspect,油彩军团,Splatoon,WiiU,,REF32 p7,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF32 p7, REF32 p98",keep
+CAL-9351f16eb731,same_ref_dup_suspect,超级马里奥制造,Super Mario Maker,WiiU,,REF32 p8,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF32 p8, REF32 p98",keep
+CAL-8985987dc714,same_ref_dup_suspect,战争机器 终极版,Gears of War: Ultimate Edition,XOne,,REF32 p14,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF32 p14, REF32 p98",keep
+CAL-d6a272ffaa33,same_ref_dup_suspect,星球大战 战场前线,Star Wars Battlefront,PS4/XOne,,REF32 p14,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF32 p14, REF32 p98",keep
+CAL-5e90f4cb4b40,non_cp932(圣); zh_eq_orig,圣斗士星矢 斗士之魂,圣斗士星矢 斗士之魂,PS3/PS4,中文版,REF32 p45,official_chinese_version_keep,,,官方中文/东亚区域发行版（中文版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-561cdb3c11e8,same_ref_dup_suspect,再生核心,ReCore,XOne,,REF32 p87,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF32 p176, REF32 p87",keep
+CAL-e9fb3d1b1873,same_ref_dup_suspect,战争机器4,Gears of War 4,XOne,,REF32 p87,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF32 p176, REF32 p87",keep
+CAL-68cbf5e477b9,same_ref_dup_suspect,金色的琴弦4,金色のコルダ4,PSV,,REF32 p96,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF32 p96, REF32 p97",keep
+CAL-d989f0720233,same_ref_dup_suspect,金色的琴弦4,金色のコルダ4,PSV,,REF32 p97,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF32 p96, REF32 p97",keep
+CAL-1f040d8b9579,same_ref_dup_suspect,油彩军团,Splatoon,WiiU,,REF32 p98,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF32 p7, REF32 p98",keep
+CAL-28910fc6729d,same_ref_dup_suspect,星球大战 战场前线,Star Wars: Battlefront,PS4/XOne,,REF32 p98,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF32 p14, REF32 p98",keep
+CAL-72021a68d0ab,same_ref_dup_suspect,超级马里奥制造,スーパーマリオメーカー,WiiU,,REF32 p98,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF32 p8, REF32 p98",keep
+CAL-8098ddf573f6,same_ref_dup_suspect,战争机器 终极版,Gears of War: Ultimate Edition,XOne,,REF32 p98,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF32 p14, REF32 p98",keep
+CAL-b6ea0384e92c,same_ref_dup_suspect,战争机器4,Gears of War 4,XOne,,REF32 p176,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF32 p176, REF32 p87",keep
+CAL-fbabc3b925ad,same_ref_dup_suspect,再生核心,ReCore,XOne,,REF32 p176,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF32 p176, REF32 p87",keep
+CAL-591e39b43e34,zh_eq_orig,アルザケラ -記憶の迷宮-,アルザケラ -記憶の迷宮-,ANDROID/IOS,,REF32 p252,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-a4f22c2b3dc4,non_cp932(时传); zh_eq_orig,大航海时代外传,大航海时代外传,SS,日版,REF36 p49,hold_unverified,,,「大航海時代外伝」外部权威条目未命中，保留待核。,hold
+CAL-0e3031334373,non_cp932(仪); zh_eq_orig,双界仪,双界仪,PS,日版,REF36 p55,fixed_official_japanese_from_wikidata,双界儀,https://www.wikidata.org/wiki/Q4050539,简体「仪」改日标「儀」；Wikidata ja_label 一致。,update_original
+CAL-ba377a44bbfb,non_cp932(剑传); zh_eq_orig,仙剑奇侠传,仙剑奇侠传,SS,日版,REF36 p70,hold_unverified,,,「仙剣奇侠伝」仅有同 work 记录，缺外部链接，保留待核。,hold
+CAL-eb28f4466ef7,non_cp932(传); zh_eq_orig,射雕英雄传,射雕英雄传,PS,中国香港版,REF36 p102,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国香港版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-35bf4311b6a2,zh_eq_orig,鬼武者,鬼武者,PS2,日版,REF36 p107,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-54427974fd69,zh_eq_orig,三国志VII,三国志VII,PS,日版,REF36 p108,hold_unverified,,,「三國志VII」Wikidata Q373112 平台仅 PS2，与本条 PS 平台不交集，暂缓。,hold
+CAL-794296116e4b,zh_eq_orig,三国志Ⅲ,三国志Ⅲ,PS,日版,REF36 p108,fixed_official_japanese_from_wikidata,三國志III,https://www.wikidata.org/wiki/Q844223,「三国志Ⅲ」改官方「三國志III」；Wikidata ja_label 一致（PS 交集）。,update_original
+CAL-1b39efec6934,non_cp932(战); zh_eq_orig,战国梦幻,战国梦幻,PS,日版,REF36 p116,hold_unverified,,,「戦国夢幻」外部权威条目未命中，保留待核。,hold
+CAL-24d12acc7bfa,non_cp932(转); zh_eq_orig,真·女神转生,真·女神转生,PS,日版,REF36 p116,fixed_official_japanese_from_wikidata,真・女神転生,https://www.wikidata.org/wiki/Q1061937,简体「转」改日标「転」，间隔号规范；Wikidata ja_label 一致。,update_original
+CAL-8c1e293824ce,zh_eq_orig,蚊,蚊,PS2,日版,REF36 p117,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-13d7438c8293,zh_eq_orig,犬夜叉,犬夜叉,PS,日版,REF36 p134,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-603a2c5771c8,zh_eq_orig,幻魔鬼武者,幻魔鬼武者,XBOX,日版,REF36 p139,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-c0730481c8ac,zh_eq_orig,鬼武者2,鬼武者2,PS2,日版,REF36 p140,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-7afcf946e92c,non_cp932(铁); zh_eq_orig,铁拳4,铁拳4,PS2,日版,REF36 p142,fixed_official_japanese_from_wikidata,鉄拳4,https://www.wikidata.org/wiki/Q1073511,简体「铁」改官方日文「鉄」；Wikidata ja_label 一致。,update_original
+CAL-dd4eb4140c64,zh_eq_orig,超魔界村R,超魔界村R,GBA,日版,REF36 p150,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-4e6715e20db3,zh_eq_orig,Shinobi忍,Shinobi 忍,PS2,日版,REF36 p163,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-e8d06fe7c37b,non_cp932(樱战炽热); zh_eq_orig,樱花大战 炽热之血,樱花大战 炽热之血,PS2,中国台湾版,REF36 p180,fixed_official_japanese_from_wikidata,サクラ大戦 ～熱き血潮に～,https://www.wikidata.org/wiki/Q11304544,台湾中文版现有简体「樱花大战 炽热之血」改回日文官方名；Wikidata ja_label 一致（PS2）。,update_original
+CAL-e4faa61da244,zh_eq_orig,侍道2,侍道2,PS2,日版,REF36 p186,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-c89c6777ddab,zh_eq_orig,水上摩托,水上摩托,IQUE,中国大陆版,REF36 p192,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-d33c3ca748f6,non_cp932(马); zh_eq_orig,神游马力欧,神游马力欧,IQUE,中国大陆版,REF36 p192,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-e68750418389,non_cp932(际); zh_eq_orig,星际火狐,星际火狐,IQUE,中国大陆版,REF36 p192,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-7570a115007e,zh_eq_orig,Kunoichi 忍,Kunoichi 忍,PS2,日版,REF36 p196,fixed_official_japanese_from_wikidata,Kunoichi -忍-,https://www.wikidata.org/wiki/Q2344305,现有「Kunoichi 忍」非官方写法；Wikidata ja_label 为 Kunoichi -忍-（PS2）。,update_original
+CAL-754d7e73fb34,zh_eq_orig,武刃街,武刃街,PS2,日版,REF36 p198,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-963284a31ca0,non_cp932(马卡车); zh_eq_orig,马力欧卡丁车,马力欧卡丁车,IQUE,中国大陆版,REF36 p198,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-ac4cce47c562,non_cp932(啦); zh_eq_orig,捉猴啦2,捉猴啦2,PS2,中国大陆版,REF36 p200,resolved_by_P0,サルゲッチュ2,,已在 P0 审计错误/继承源头/平台/工作键修正中处理,already_handled
+CAL-05fecf566f6a,zh_eq_orig,死魂曲,死魂曲,PS2,中国台湾版,REF36 p201,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国台湾版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-6abc52ed68a9,zh_eq_orig,鬼武者3,鬼武者3,PS2,日版,REF36 p204,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-cfaf2479b260,zh_eq_orig,九怨,九怨,PS2,日版,REF36 p207,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-bcf8bc995dc6,non_cp932(恶猎); zh_eq_orig,恶魔猎人2,恶魔猎人2,PS2,中国大陆版,REF36 p209,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-6b75f9a6690c,non_cp932(实胜际); zh_eq_orig,实况足球 胜利十一人7 国际版,实况足球 胜利十一人7 国际版,PS2,中国大陆版,REF36 p213,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-82d1d2094702,non_cp932(纸马); zh_eq_orig,纸片马力欧,纸片马力欧,IQUE,中国大陆版,REF36 p218,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-e329769d4e8b,non_cp932(罗罗); zh_eq_orig,多罗罗,多罗罗,PS2,中国台湾版,REF36 p219,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国台湾版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-abeb43eb11ae,zh_eq_orig,耀西故事,耀西故事,IQUE,中国大陆版,REF36 p220,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-5174d51da292,same_ref_dup_suspect,幽游白书 暗黑武术大会,Yu Yu Hakusho: Dark Tournament,PS2,美版,REF36 p221,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF36 p221, REF36 p262",keep
+CAL-152a64a63dad,zh_eq_orig,研修医 天堂独太,研修医 天堂独太,NDS,日版,REF36 p231,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-39c674f8f330,non_cp932(罚继); zh_eq_orig,罪与罚 地球的继承者,罪与罚地球的继承者,IQUE,中国大陆版,REF36 p231,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-31a1032489c8,zh_eq_orig,千年家族,千年家族,GBA,日版,REF36 p242,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-33d3cdee30da,zh_eq_orig,天外魔境III NAMIDA,天外魔境III NAMIDA,PS2,日版,REF36 p247,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-8cfba48ffcc5,same_ref_dup_suspect,幽游白书 暗黑武术大会,Yu Yu Hakusho: Dark Tournament,PS2,美版,REF36 p262,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF36 p221, REF36 p262",keep
+CAL-ba8a84d6fea6,zh_eq_orig,忍道 戒,忍道 戒,PS2,日版,REF36 p267,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-82cc2aa0cbb5,zh_eq_orig,大玉,大玉,NGC,日版,REF36 p281,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-f895b6504ca6,zh_eq_orig,大神,大神,PS2,日版,REF36 p281,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-6c60b6841334,non_cp932(极); zh_eq_orig,极魔界村,极魔界村,PSP,日版,REF36 p287,fixed_official_japanese_from_wikidata,極魔界村,https://www.wikidata.org/wiki/Q1151532,简体「极」改日标「極」；Wikidata ja_label 一致。,update_original
+CAL-96a8f8f9b0a1,non_cp932(诛); zh_eq_orig,天诛千乱,天诛千乱,X360,日版,REF36 p291,fixed_official_japanese_from_wikidata,天誅 千乱,https://www.wikidata.org/wiki/Q630033,简体「诛」改日标「誅」；Wikidata ja_label 一致。,update_original
+CAL-7920aded5c6e,non_cp932(圣剑传说); zh_eq_orig,圣剑传说4,圣剑传说4,PS2,日版,REF36 p301,fixed_official_japanese_from_wikidata,聖剣伝説4,https://www.wikidata.org/wiki/Q2977039,简体改官方日文「聖剣伝説4」；Wikidata ja_label 一致。,update_original
+CAL-68ff803add15,non_cp932(蓝龙); zh_eq_orig,蓝龙 中英合版,蓝龙 中英合版,X360,中国台湾版,REF36 p312,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国台湾版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-957f9f29a179,zh_eq_orig,忌火起草,忌火起草,PS3,日版,REF36 p329,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-8faa053a9931,zh_eq_orig,侍道4,侍道4,PS3,日文版,REF37 p93,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-68f3f53a33ac,zh_eq_orig,三国志13,三国志13,PC/PS3/PS4/PSV/XOne,中文版,REF37 p195,fixed_official_japanese_from_wikidata,三國志13,https://www.wikidata.org/wiki/Q21038681,中文版简体「三国志13」改官方「三國志13」；Wikidata ja_label 一致（PS4 交集）。,update_original
+CAL-5636eec63b16,non_cp932(柒),轩辕剑柒,軒轅劍柒,PC/PS4,中文版,REF37 p293,official_chinese_version_keep,,,官方中文/东亚区域发行版（中文版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-7e866bf74662,zh_eq_orig,神来,神来,PS,日文版,REF38 p74,hold_unverified,,,PS《カムライ －神来－》同 work 存在多个变体，保留待核。,hold
+CAL-46694fc280be,non_cp932(传); zh_eq_orig,射雕英雄传,射雕英雄传,PS,中文版,REF38 p77,official_chinese_version_keep,,,官方中文/东亚区域发行版（中文版）；保留官方中文题名，不做繁简机械转换,keep
+CAL-3ada60173460,zh_eq_orig,鬼武者,鬼武者,PS2,日文版,REF38 p82,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-f77a81c78655,zh_eq_orig,蚊,蚊,PS2,日文版,REF38 p93,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-2291f4b7741c,zh_eq_orig,零 Zero,零 Zero,PS2,日文版,REF38 p108,hold_unverified,,,PS2《零 Zero》官方日文题名与同 work ZERO 不一致，保留待核。,hold
+CAL-b72dca5ff38c,zh_eq_orig,三国志VIII,三国志VIII,PS2,日文版,REF38 p113,fixed_official_japanese_from_wikidata,三國志VIII,https://www.wikidata.org/wiki/Q7362424,简体「三国志VIII」改官方「三國志VIII」；Wikidata ja_label 一致。,update_original
+CAL-c0d9f67d517f,zh_eq_orig,侍,侍,PS2,日文版,REF38 p114,hold_unverified,,,PS2《侍～SAMURAI～》官方全名与同 work 变体不完全一致，保留待核。,hold
+CAL-de57ddeb3598,zh_eq_orig,鬼武者2,鬼武者2,PS2,日文版,REF38 p116,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-4cd63bd3507c,non_cp932(啦); zh_eq_orig,捉猴啦2,捉猴啦2,PS2,日文版,REF38 p128,resolved_by_P0,サルゲッチュ2,,已在 P0 审计错误/继承源头/平台/工作键修正中处理,already_handled
+CAL-bb448fbc667a,zh_eq_orig,Shinobi 忍,Shinobi 忍,PS2,日文版,REF38 p142,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-7aded226ab4e,zh_eq_orig,侍道2,侍道2,PS2,日文版,REF38 p167,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-dbbe7c349218,zh_eq_orig,Kunoichi 忍,Kunoichi -忍-,PS2,日文版,REF38 p176,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-c73535102604,zh_eq_orig,武刃街,武刃街,PS2,日文版,REF38 p179,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-d3528779dc59,zh_eq_orig,鬼武者3,鬼武者3,PS2,日文版,REF38 p185,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-93192c223167,zh_eq_orig,九怨,九怨,PS2,日文版,REF38 p189,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-903089320832,zh_eq_orig,研修医 天堂独太,研修医 天堂独太,NDS,日文版,REF38 p217,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-b2c0a76418ee,zh_eq_orig,大玉,大玉,NGC,日文版,REF38 p275,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-d26ce1e4ea25,zh_eq_orig,大神,大神,PS2,日文版,REF38 p275,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
+CAL-873239326b1e,non_cp932(圣剑传说); zh_eq_orig,圣剑传说4,圣剑传说4,PS2,日版,REF38 p295,fixed_official_japanese_from_wikidata,聖剣伝説4,https://www.wikidata.org/wiki/Q2977039,简体改官方日文「聖剣伝説4」；Wikidata ja_label 一致。,update_original

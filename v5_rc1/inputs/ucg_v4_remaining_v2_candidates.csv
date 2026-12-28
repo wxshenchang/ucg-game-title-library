@@ -1,0 +1,198 @@
+﻿record_id,work_key,UCG中文名,现有原名,平台,地区,印刷年份,印刷日期,来源期号页码,风险标签
+CAL-9255495e668f,W-6610dc46f48d,麻雀,麻雀,FC,日版,1983,8月27日,REF01 p83,zh_eq_orig
+CAL-a549fa1d0dfd,W-537bddaf30b8,魔界村,魔界村,FC,日版,1986,6月13日,REF01 p109,zh_eq_orig
+CAL-6cdb6290d14c,W-e0db9345c4bc,妖怪俱乐部,妖怪俱楽部,FC,日版,1987,5月19日,REF01 p119,non_cp932(俱)
+CAL-61b3a80e51a7,W-97d8fe52f9f2,圣斗士星矢黄金传说,聖闘士星矢黄金伝說,FC,日版,1987,8月10日,REF01 p121,non_cp932(說)
+CAL-7d310a3edbfe,W-433d21693b80,桃太郎传说,桃太郎伝說,FC,日版,1987,10月26日,REF01 p123,non_cp932(說)
+CAL-be4832389978,W-bce1fef745cf,THE功夫,THE功夫,PCE,日版,1987,11月21日,REF01 p124,zh_eq_orig
+CAL-e6eafa0748a4,W-fbc88db0ce43,圣斗士星矢黄金传说完结篇,聖闘士星矢黃金伝說完結編,FC,日版,1988,5月30日,REF01 p132,non_cp932(黃說)
+CAL-0da11c8dcd85,W-103c7fde2af3,真田十勇士,真田十勇士,FC,日版,1988,6月24日,REF01 p133,zh_eq_orig
+CAL-3c5b2ab20c90,W-4b4dd239140d,魔境传说,魔境伝說,PCE,日版,1988,9月23日,REF01 p137,non_cp932(說)
+CAL-004c7299a814,W-60af610fa377,半熟英雄,半熟英雄,FC,日版,1988,12月2日,REF01 p140,zh_eq_orig
+CAL-19c1ca40d9d7,W-974e953e9f53,天外魔境 Ziria,天外魔境ZIRIA,PCE,日版,1989,6月30日,REF01 p149,zh_eq_orig
+CAL-ee1ca7370830,W-1e05d4e530d2,大魔界村,大魔界村,MD,日版,1989,8月3日,REF01 p151,zh_eq_orig
+CAL-8b63c0d97cb1,W-3a20d74fdb36,孔雀王2幻影城,孔雀王2幻影城,MD,日版,1989,11月25日,REF01 p155,zh_eq_orig
+CAL-9e5a9bb85f0b,W-da0105941eda,恶魔城传说,悪魔城伝說,FC,日版,1989,12月22日,REF01 p157,non_cp932(說)
+CAL-1a01a7463ec1,W-064ecef02009,大航海时代,大航海时代,FC,日版,1991,3月15日,REF01 p185,non_cp932(时); zh_eq_orig
+CAL-4e552d4287cc,W-4e1f7be276ab,斩夜叉圆舞曲,斩夜叉圆舞曲,MD,日版,1991,3月29日,REF01 p186,non_cp932(斩圆); zh_eq_orig
+CAL-e224e7eeb3f0,W-90e7a21f9252,超魔界村,超魔界村,SFC,日版,1991,10月4日,REF01 p197,zh_eq_orig
+CAL-ad1846908c0c,W-feb2356013b8,银河英雄传说,銀河英雄伝說,SFC,日版,1992,9月25日,REF01 p217,non_cp932(說)
+CAL-873ec455881b,W-12f176beb117,热血格斗传说,熱血格闘伝說,FC,日版,1992,12月23日,REF01 p225,non_cp932(說)
+CAL-8a93060239d5,W-a6c5bc0f2c5c,得点王,得点王,NEOGEO,日版,1993,2月19日,REF01 p228,zh_eq_orig
+CAL-af8387fae5da,W-a939b3dc04f4,饿狼传说2,餓狼伝說2,NEOGEO,日版,1993,3月5日,REF01 p230,non_cp932(說)
+CAL-705910a6f9e8,W-afa0feb93af5,FC原人,FC原人,FC,日版,1993,7月30日,REF01 p238,zh_eq_orig
+CAL-142cdc85191d,W-858a1f7e3975,圣剑传说2,聖剣伝說2,SFC,日版,1993,8月6日,REF01 p239,non_cp932(說)
+CAL-1d0214e80b37,W-856ecdd4fe4f,超原人,超原人,SFC,日版,1994,7月22日,REF01 p259,zh_eq_orig
+CAL-701bacb7f13c,W-901732af155a,海腹川背,海腹川背,SFC,日版,1994,12月23日,REF01 p270,zh_eq_orig
+CAL-3ab604f16240,W-f0180c891314,史记英雄传人龙传说,史記英雄伝～人竜伝說～,SFC,日版,1995,7月7日,REF01 p281,non_cp932(說)
+CAL-55e3c1034711,W-ba8923168f91,超原人2,超原人2,SFC,日版,1995,7月28日,REF01 p282,zh_eq_orig
+CAL-2918718224e2,W-dd303ae777bc,圣剑传说3,聖剣伝說3,SFC,日版,1995,9月30日,REF01 p286,non_cp932(說)
+CAL-64652c307a53,W-775016895f14,天外魔境 ZERO,天外魔境 ZERO,SFC,日版,1995,12月22日,REF01 p292,zh_eq_orig
+CAL-40886f3cd417,W-d47c2cff0709,神凰拳,神凰拳,NEOGEO,日版,1996,8月23日,REF01 p306,zh_eq_orig
+CAL-2de680b183ab,W-0be91b69f8f3,三国志VII,三国志VII,PS2,,2000,8月31日,REF02 p10,zh_eq_orig
+CAL-264463f70ad7,W-0be91b69f8f3,三国志VII,三国志VII,PS,,2001,2月1日,REF03 p3,zh_eq_orig
+CAL-30813235c606,W-389dd00969b8,鬼武者,鬼武者,PS2,,2001,1月25日,REF03 p3,zh_eq_orig
+CAL-b1da69b0f7a1,W-b7b48a41673d,三国志III,三国志III,PS,,2001,2月15日,REF03 p4,zh_eq_orig
+CAL-21e6abc5aa10,W-f2a67b207483,蚊,蚊,PS2,,2001,6月21日,REF03 p13,zh_eq_orig
+CAL-c53cba869f0d,W-fc5985c27c96,三国志,三国志,GBA,,2001,11月30日,REF03 p29,zh_eq_orig
+CAL-98c02bf0c9c9,W-7a5185e537f5,樱大战在线,樱大战在线 帝都漫长的一天/巴黎优雅的一天,DC,,2001,12月20日,REF03 p32,non_cp932(樱战线长优)
+CAL-9ef9983d119f,W-ba0e3d8d84cb,幻魔鬼武者,幻魔鬼武者,XBOX,,2002,2月22日,REF04 p7,zh_eq_orig
+CAL-b603330ef90b,W-050396eb93f5,鬼武者2,鬼武者2,PS2,,2002,3月7日,REF04 p8,zh_eq_orig
+CAL-61a2a6f45dc3,W-f3e756611681,超魔界村R,超魔界村R,GBA,,2002,7月19日,REF04 p20,zh_eq_orig
+CAL-c9142e07fb39,W-a46955fa4a1c,恶魔城 Castlevania 晓月圆舞曲,キャッスルヴァニア 暁月の円舞曲,GBA,日版,2003,5月8日,REF05 p2,same_ref_dup_suspect
+CAL-9e664b12de63,W-a46955fa4a1c,恶魔城 CastleVania 晓月圆舞曲,キャッスルヴァニア 暁月の円舞曲,GBA,日版,2003,5月8日,REF05 p16,same_ref_dup_suspect
+CAL-37ac407d7eb2,W-83721129b242,樱花大战 炽热之血,樱大战 炽热之血,PS2,中国台湾版,2003,7月10日,REF05 p21,non_cp932(樱战炽热)
+CAL-14e67acb1934,W-bca8a25a071e,侍道2,侍道2,PS2,日版,2003,10月9日,REF05 p31,zh_eq_orig
+CAL-0a499dc31231,W-3bd1c2d3f1e3,神游马力欧,神游马力欧,神游机,中国大陆版,2003,11月18日,REF05 p41,non_cp932(马); zh_eq_orig
+CAL-59f367305109,W-64f63619ec4a,星际火狐,星际火狐,神游机,中国大陆版,2003,11月18日,REF05 p42,non_cp932(际); zh_eq_orig
+CAL-60c5241ec794,W-e70113a011ea,水上摩托,水上摩托,神游机,中国大陆版,2003,11月18日,REF05 p42,zh_eq_orig
+CAL-e100c570bc27,W-b9b9b33be201,塞尔达传说 时光之笛,塞尔达传说 时光之笛,神游机,中国大陆版,2003,11月18日,REF05 p42,non_cp932(尔达传说时); zh_eq_orig
+CAL-f5bf8bf05aef,W-d02d83166fad,Kunoichi 忍,Kunoichi 忍,PS2,日版,2003,12月4日,REF05 p47,zh_eq_orig
+CAL-8bc7241f0665,W-f9a699b6e197,武刃街,武刃街,PS2,日版,2003,12月25日,REF05 p51,zh_eq_orig
+CAL-fba70de5dce4,W-8d83d109baa7,马力欧卡丁车,马力欧卡丁车,神游机,中国大陆版,2003,12月25日,REF05 p51,non_cp932(马卡车); zh_eq_orig
+CAL-22feaa4f34fe,W-e402e14c2883,捉猴啦2,捉猴啦2,PS2,中国大陆版,2004,1月15日,REF06 p5,non_cp932(啦); zh_eq_orig
+CAL-ed7f1c90f97b,W-b68df172aed6,逆转裁判3,逆转裁判3,GBA,日版,2004,1月23日,REF06 p6,non_cp932(转); zh_eq_orig
+CAL-bd56280f9a71,W-0668635535fe,鬼武者3,鬼武者3,PS2,日版,2004,2月26日,REF06 p10,zh_eq_orig
+CAL-1f8109c9fb6c,W-a411df1ae4e2,九怨,九怨,PS2,日版,2004,4月1日,REF06 p15,zh_eq_orig
+CAL-86dcff98e261,W-5a605f37d5e3,THE 大美人,THE 大美人,PS2,日版,2004,5月20日,REF06 p20,zh_eq_orig
+CAL-e614757e6dae,W-0e9353412cf1,吉野家,吉野家,PS2,日版,2004,5月27日,REF06 p21,zh_eq_orig
+CAL-2e81889d7782,W-2926991553e0,实况足球 胜利十一人7 国际版,实况足球 胜利十一人7 国际版,PS2,中国大陆版,2004,6月25日,REF06 p25,non_cp932(实胜际); zh_eq_orig
+CAL-bb01cd795641,W-2f6214f1d6ee,侍魂零,侍魂零,PS2,日版,2004,7月29日,REF06 p30,zh_eq_orig
+CAL-c2de0c311dc6,W-e482f92469aa,纸片马力欧,纸片马力欧,神游机,中国大陆版,2004,8月25日,REF06 p32,non_cp932(纸马); zh_eq_orig
+CAL-016d36646911,W-4f7daf9ffae1,多罗罗（中文版）,多罗罗,PS2,中国台湾版,2004,9月9日,REF06 p34,non_cp932(罗罗)
+CAL-aec4a601e9f4,W-8f6b0db0666e,耀西故事,耀西故事,神游机,中国大陆版,2004,9月15日,REF06 p35,zh_eq_orig
+CAL-06f3c0a59b32,W-b4c999244faf,研修医 天堂独太,研修医 天堂独太,NDS,日版,2004,12月2日,REF06 p52,zh_eq_orig
+CAL-c517ab149636,W-3707f8f88c23,罪与罚 地球的继承者,罪与罚 地球的继承者,神游机,中国大陆版,2004,12月5日,REF06 p53,non_cp932(罚继); zh_eq_orig
+CAL-94aee9d12315,W-e942f64de317,大神,大神,PS2,日版,2006,4月20日,REF08 p42,zh_eq_orig
+CAL-d02e9ba327dc,W-2cbc628f31fe,大玉,大玉,NGC,日版,2006,4月13日,REF08 p42,zh_eq_orig
+CAL-1d2480f1dd25,W-e7c703b33ec0,蓝龙 中文版,蓝龙 中文版,X360,中国台湾版,2007,5月22日,REF11 p20,non_cp932(蓝龙); zh_eq_orig
+CAL-cf058849427a,W-a026e49188e8,忌火起草,忌火起草,PS3,日版,2007,10月25日,REF11 p43,zh_eq_orig
+CAL-92cf85cb3d48,W-4692f1b6d4d5,侍道3,侍道3,PS3,日版,2008,11月13日,REF14 p51,zh_eq_orig
+CAL-34cd7afec1a1,W-e215599734d8,月面惊魂,Moon,NDS,美版,2009,1月13日,REF17 p2,same_ref_dup_suspect
+CAL-816b0458fa26,W-e215599734d8,月面惊魂,Moon,NDS,美版,2009,1月13日,REF17 p4,same_ref_dup_suspect
+CAL-1bda2c3f296c,W-4692f1b6d4d5,侍道3,侍道3,X360,日版,2009,2月26日,REF17 p10,zh_eq_orig
+CAL-bb0204b50f26,W-23f3ad54688d,勇者30,勇者30,PSP,日版,2009,5月28日,REF17 p21,zh_eq_orig
+CAL-d3cb3c741b93,W-d73aeb908f1e,黑暗血统,Darksiders,PS3/X360,美版,2010,1月5日,REF19 p2,same_ref_dup_suspect
+CAL-1de08b1659e7,W-d73aeb908f1e,黑暗血统,Darksiders,PS3/X360,美版,2010,1月5日,REF19 p4,same_ref_dup_suspect
+CAL-219f32e541ae,W-a765726c7b1d,沙加3 时空之霸者 影或光,サガ3 時空の覇者 Shadow or Light,NDS,日版,2011,1月6日,REF22 p2,same_ref_dup_suspect
+CAL-9b786750988c,W-a765726c7b1d,沙加3 时空之霸者 影或光,サガ3 時空の覇者 Shadow or Light,NDS,日版,2011,1月6日,REF22 p4,same_ref_dup_suspect
+CAL-1e35ed7df6fa,W-3dde4e43a3dd,侍道4,侍道4,PS3,日版,2011,3月3日,REF22 p12,zh_eq_orig
+CAL-f1d15117f275,W-87b56f218216,勇者30 SECOND,勇者30 SECOND,PSP,日版,2011,8月4日,REF22 p28,zh_eq_orig
+CAL-1057f958bcde,W-b87238c35573,箱！OPEN ME,箱！OPEN ME,PSV,,2012,12月20日,REF25 p56,zh_eq_orig
+CAL-a192a6614d72,W-677bd32e503f,解放少女,解放少女,3DS,,2012,11月14日,REF25 p56,zh_eq_orig
+CAL-f36271ba73ad,W-1a505a8d40e6,三国志12,三国志12,PSV,日版,,2月7日,REF29 p6,zh_eq_orig
+CAL-426921909c00,W-062bfe640f42,真·三国无双7,真·三国无双7,PS3/X360,日版,,2月28日,REF29 p9,zh_eq_orig
+CAL-ab7a98836a1d,W-21d6e0f49ceb,圣魔导物语,～圣魔导物语～,PSV,日版,,3月28日,REF29 p15,non_cp932(圣导语); zh_eq_orig
+CAL-31f87f68a474,W-e36c3f602938,讨鬼传,讨鬼传,PSP/PSV,日版,,6月27日,REF29 p23,non_cp932(讨传); zh_eq_orig
+CAL-61ac1dde8fdd,W-a7abc0735f7a,解放少女 SIN,解放少女 SIN,PS3,日版,,12月5日,REF29 p48,zh_eq_orig
+CAL-9102471288fb,W-9ab13b740d31,战国无双4,战国无双4,PS3/PSV,日版,,3月20日,REF31 p23,non_cp932(战); zh_eq_orig
+CAL-a5429517b1b4,W-d32eeb882224,魔都红色幽击队,魔都红色幽击队,PS3/PSV,日版,,4月10日,REF31 p26,non_cp932(红击队); zh_eq_orig
+CAL-91aa7cd61aa0,W-04e0bf07b487,逃生,Outlast,PS4/XOne,,,PS4:2月4日;XOne:6月19日,REF31 p55,same_ref_dup_suspect
+CAL-cea3a38f8a19,W-04e0bf07b487,逃生,Outlast,PS4/XOne,,,PS4:2月4日;XOne:6月19日,REF31 p56,same_ref_dup_suspect
+CAL-fe6e949034cd,W-81b0f0db7070,热情传说,テイルズオブゼスティリア,PS3,,,2015年1月22日,REF31 p78,same_ref_dup_suspect
+CAL-7a85296506f8,W-929f50f0b454,横行霸道V,Grand Theft Auto V,PS4/XOne,,,,REF31 p85,same_ref_dup_suspect
+CAL-9809b06ade5d,W-81b0f0db7070,热情传说,テイルズオブゼスティリア,PS3,,,2015年1月22日,REF31 p85,same_ref_dup_suspect
+CAL-4f38f08c0342,W-81b0f0db7070,热情传说,Tales of Zestiria,PS3,,,2015年1月22日,REF31 p86,same_ref_dup_suspect
+CAL-5916c5c2c3a3,W-929f50f0b454,横行霸道V,Grand Theft Auto V,PS4/XOne,,,,REF31 p86,same_ref_dup_suspect
+CAL-faf9cc64610e,W-e04661d5baec,异度之刃X,Xenoblade X,WiiU,,,,REF31 p91,same_ref_dup_suspect
+CAL-41dfa36aae6e,W-63e8b93ae8fb,血源诅咒,Bloodborne,PS4,,,,REF31 p97,same_ref_dup_suspect
+CAL-13e9cc1ee4b8,W-c35f8fe129d7,字母变形记,Metamorphabet,IOS,,,,REF31 p218,same_ref_dup_suspect
+CAL-cd1881eed507,W-23ba44378fcc,80天环游世界,80 Days,ANDROID/IOS,,,,REF31 p218,same_ref_dup_suspect
+CAL-15d5cd89e207,W-18fa87c67460,隐形公司,Invisible Inc.,LINUX/MAC/WINDOWS,,,,REF31 p219,same_ref_dup_suspect
+CAL-373e69f271eb,W-23ba44378fcc,80天环游世界,80 Days,ANDROID/IOS,,,,REF31 p219,same_ref_dup_suspect
+CAL-9abe6061afd3,W-ded109d7a4a7,塔洛斯的法则,The Talos Principle,LINUX/MAC/WINDOWS,,,,REF31 p219,same_ref_dup_suspect
+CAL-a2bad501b9d5,W-f9e2a790c5d5,我的战争,This War of Mine,ANDROID/IOS/LINUX/MAC/WINDOWS,,,,REF31 p219,same_ref_dup_suspect
+CAL-e5175bc7818b,W-ccf14addd5da,星际拓荒,Outer Wilds,LINUX/MAC/WINDOWS,,,,REF31 p219,same_ref_dup_suspect
+CAL-6114413ea37f,W-23ba44378fcc,80天环游世界,80 Days,ANDROID/IOS,,,,REF31 p222,same_ref_dup_suspect
+CAL-6a4e92155cf9,W-18fa87c67460,隐形公司,Invisible Inc.,LINUX/MAC/WINDOWS,,,,REF31 p222,same_ref_dup_suspect
+CAL-6ae6541d6f2f,W-c35f8fe129d7,字母变形记,Metamorphabet,IOS,,,,REF31 p222,same_ref_dup_suspect
+CAL-7adbd1ec680f,W-ded109d7a4a7,塔洛斯的法则,The Talos Principle,LINUX/MAC/WINDOWS,,,,REF31 p222,same_ref_dup_suspect
+CAL-9403b05856e2,W-f9e2a790c5d5,我的战争,This War of Mine,ANDROID/IOS/LINUX/MAC/WINDOWS,,,,REF31 p222,same_ref_dup_suspect
+CAL-ab123faa6a97,W-ccf14addd5da,星际拓荒,Outer Wilds,LINUX/MAC/WINDOWS,,,,REF31 p222,same_ref_dup_suspect
+CAL-b6bff4343506,W-63e8b93ae8fb,血源诅咒,Bloodborne,PS4,,,,REF31 p233,same_ref_dup_suspect
+CAL-cabff5182111,W-e04661d5baec,异度之刃X,Xenoblade X,WiiU,,,,REF31 p234,same_ref_dup_suspect
+CAL-b8c02c394a58,W-049c5613a9e9,油彩军团,Splatoon,WiiU,,,,REF32 p7,same_ref_dup_suspect
+CAL-9351f16eb731,W-d99003940eac,超级马里奥制造,Super Mario Maker,WiiU,,,,REF32 p8,same_ref_dup_suspect
+CAL-8985987dc714,W-17f0fa4d73c5,战争机器 终极版,Gears of War: Ultimate Edition,XOne,,,,REF32 p14,same_ref_dup_suspect
+CAL-d6a272ffaa33,W-cc3efcf6d843,星球大战 战场前线,Star Wars Battlefront,PS4/XOne,,,,REF32 p14,same_ref_dup_suspect
+CAL-5e90f4cb4b40,W-1b8d9bbec72a,圣斗士星矢 斗士之魂,圣斗士星矢 斗士之魂,PS3/PS4,中文版,,9月25日,REF32 p45,non_cp932(圣); zh_eq_orig
+CAL-561cdb3c11e8,W-d414ddf7002a,再生核心,ReCore,XOne,,,,REF32 p87,same_ref_dup_suspect
+CAL-e9fb3d1b1873,W-cd49341f8081,战争机器4,Gears of War 4,XOne,,,,REF32 p87,same_ref_dup_suspect
+CAL-68cbf5e477b9,W-3cd5457d5519,金色的琴弦4,金色のコルダ4,PSV,,,2016年2月25日,REF32 p96,same_ref_dup_suspect
+CAL-d989f0720233,W-3cd5457d5519,金色的琴弦4,金色のコルダ4,PSV,,,2016年2月25日,REF32 p97,same_ref_dup_suspect
+CAL-1f040d8b9579,W-049c5613a9e9,油彩军团,Splatoon,WiiU,,,,REF32 p98,same_ref_dup_suspect
+CAL-28910fc6729d,W-cc3efcf6d843,星球大战 战场前线,Star Wars: Battlefront,PS4/XOne,,,,REF32 p98,same_ref_dup_suspect
+CAL-72021a68d0ab,W-d99003940eac,超级马里奥制造,スーパーマリオメーカー,WiiU,,,,REF32 p98,same_ref_dup_suspect
+CAL-8098ddf573f6,W-17f0fa4d73c5,战争机器 终极版,Gears of War: Ultimate Edition,XOne,,,,REF32 p98,same_ref_dup_suspect
+CAL-b6ea0384e92c,W-cd49341f8081,战争机器4,Gears of War 4,XOne,,,,REF32 p176,same_ref_dup_suspect
+CAL-fbabc3b925ad,W-d414ddf7002a,再生核心,ReCore,XOne,,,,REF32 p176,same_ref_dup_suspect
+CAL-591e39b43e34,W-91bb7023b11a,アルザケラ -記憶の迷宮-,アルザケラ -記憶の迷宮-,ANDROID/IOS,,,,REF32 p252,zh_eq_orig
+CAL-a4f22c2b3dc4,W-c703da0c4810,大航海时代外传,大航海时代外传,SS,日版,1998,1月29日,REF36 p49,non_cp932(时传); zh_eq_orig
+CAL-0e3031334373,W-040bbe8c0ba4,双界仪,双界仪,PS,日版,1998,5月28日,REF36 p55,non_cp932(仪); zh_eq_orig
+CAL-ba377a44bbfb,W-fd4e5dcf5c51,仙剑奇侠传,仙剑奇侠传,SS,日版,1999,3月11日,REF36 p70,non_cp932(剑传); zh_eq_orig
+CAL-eb28f4466ef7,W-3ffa22461dff,射雕英雄传,射雕英雄传,PS,中国香港版,2000,11月30日,REF36 p102,non_cp932(传); zh_eq_orig
+CAL-35bf4311b6a2,W-389dd00969b8,鬼武者,鬼武者,PS2,日版,2001,1月25日,REF36 p107,zh_eq_orig
+CAL-54427974fd69,W-0be91b69f8f3,三国志VII,三国志VII,PS,日版,2001,2月1日,REF36 p108,zh_eq_orig
+CAL-794296116e4b,W-b7b48a41673d,三国志Ⅲ,三国志Ⅲ,PS,日版,2001,2月15日,REF36 p108,zh_eq_orig
+CAL-1b39efec6934,W-a07d072d7acd,战国梦幻,战国梦幻,PS,日版,2001,5月31日,REF36 p116,non_cp932(战); zh_eq_orig
+CAL-24d12acc7bfa,W-32734c67ad76,真·女神转生,真·女神转生,PS,日版,2001,5月31日,REF36 p116,non_cp932(转); zh_eq_orig
+CAL-8c1e293824ce,W-f2a67b207483,蚊,蚊,PS2,日版,2001,6月21日,REF36 p117,zh_eq_orig
+CAL-13d7438c8293,W-3d613d3533f2,犬夜叉,犬夜叉,PS,日版,2001,12月27日,REF36 p134,zh_eq_orig
+CAL-603a2c5771c8,W-ba0e3d8d84cb,幻魔鬼武者,幻魔鬼武者,XBOX,日版,2002,2月22日,REF36 p139,zh_eq_orig
+CAL-c0730481c8ac,W-050396eb93f5,鬼武者2,鬼武者2,PS2,日版,2002,3月7日,REF36 p140,zh_eq_orig
+CAL-7afcf946e92c,W-b71744b656e2,铁拳4,铁拳4,PS2,日版,2002,3月28日,REF36 p142,non_cp932(铁); zh_eq_orig
+CAL-dd4eb4140c64,W-f3e756611681,超魔界村R,超魔界村R,GBA,日版,2002,7月19日,REF36 p150,zh_eq_orig
+CAL-4e6715e20db3,W-389649efff14,Shinobi忍,Shinobi 忍,PS2,日版,2002,12月5日,REF36 p163,zh_eq_orig
+CAL-e8d06fe7c37b,W-83721129b242,樱花大战 炽热之血,樱花大战 炽热之血,PS2,中国台湾版,2003,7月10日,REF36 p180,non_cp932(樱战炽热); zh_eq_orig
+CAL-e4faa61da244,W-bca8a25a071e,侍道2,侍道2,PS2,日版,2003,10月9日,REF36 p186,zh_eq_orig
+CAL-c89c6777ddab,W-e70113a011ea,水上摩托,水上摩托,IQUE,中国大陆版,2003,11月18日,REF36 p192,zh_eq_orig
+CAL-d33c3ca748f6,W-3bd1c2d3f1e3,神游马力欧,神游马力欧,IQUE,中国大陆版,2003,11月18日,REF36 p192,non_cp932(马); zh_eq_orig
+CAL-e68750418389,W-64f63619ec4a,星际火狐,星际火狐,IQUE,中国大陆版,2003,11月18日,REF36 p192,non_cp932(际); zh_eq_orig
+CAL-7570a115007e,W-d02d83166fad,Kunoichi 忍,Kunoichi 忍,PS2,日版,2003,12月4日,REF36 p196,zh_eq_orig
+CAL-754d7e73fb34,W-f9a699b6e197,武刃街,武刃街,PS2,日版,2003,12月25日,REF36 p198,zh_eq_orig
+CAL-963284a31ca0,W-8d83d109baa7,马力欧卡丁车,马力欧卡丁车,IQUE,中国大陆版,2003,12月25日,REF36 p198,non_cp932(马卡车); zh_eq_orig
+CAL-ac4cce47c562,W-e402e14c2883,捉猴啦2,捉猴啦2,PS2,中国大陆版,2004,1月15日,REF36 p200,non_cp932(啦); zh_eq_orig
+CAL-05fecf566f6a,W-e997938eedfc,死魂曲,死魂曲,PS2,中国台湾版,2004,1月22日,REF36 p201,zh_eq_orig
+CAL-6abc52ed68a9,W-0668635535fe,鬼武者3,鬼武者3,PS2,日版,2004,2月26日,REF36 p204,zh_eq_orig
+CAL-cfaf2479b260,W-a411df1ae4e2,九怨,九怨,PS2,日版,2004,4月1日,REF36 p207,zh_eq_orig
+CAL-bcf8bc995dc6,W-48d85714614d,恶魔猎人2,恶魔猎人2,PS2,中国大陆版,2004,4月28日,REF36 p209,non_cp932(恶猎); zh_eq_orig
+CAL-6b75f9a6690c,W-2926991553e0,实况足球 胜利十一人7 国际版,实况足球 胜利十一人7 国际版,PS2,中国大陆版,2004,6月25日,REF36 p213,non_cp932(实胜际); zh_eq_orig
+CAL-82d1d2094702,W-e482f92469aa,纸片马力欧,纸片马力欧,IQUE,中国大陆版,2004,8月25日,REF36 p218,non_cp932(纸马); zh_eq_orig
+CAL-e329769d4e8b,W-78200339779d,多罗罗,多罗罗,PS2,中国台湾版,2004,9月9日,REF36 p219,non_cp932(罗罗); zh_eq_orig
+CAL-abeb43eb11ae,W-8f6b0db0666e,耀西故事,耀西故事,IQUE,中国大陆版,2004,9月15日,REF36 p220,zh_eq_orig
+CAL-5174d51da292,W-642d87b758a2,幽游白书 暗黑武术大会,Yu Yu Hakusho: Dark Tournament,PS2,美版,2004,9月21日,REF36 p221,same_ref_dup_suspect
+CAL-152a64a63dad,W-b4c999244faf,研修医 天堂独太,研修医 天堂独太,NDS,日版,2004,12月2日,REF36 p231,zh_eq_orig
+CAL-39c674f8f330,W-3707f8f88c23,罪与罚 地球的继承者,罪与罚地球的继承者,IQUE,中国大陆版,2004,12月5日,REF36 p231,non_cp932(罚继); zh_eq_orig
+CAL-31a1032489c8,W-0bd887ffe617,千年家族,千年家族,GBA,日版,2005,3月10日,REF36 p242,zh_eq_orig
+CAL-33d3cdee30da,W-a1a074775eb4,天外魔境III NAMIDA,天外魔境III NAMIDA,PS2,日版,2005,4月14日,REF36 p247,zh_eq_orig
+CAL-8cfba48ffcc5,W-642d87b758a2,幽游白书 暗黑武术大会,Yu Yu Hakusho: Dark Tournament,PS2,美版,2005,9月21日,REF36 p262,same_ref_dup_suspect
+CAL-ba8a84d6fea6,W-dd1da1a810c2,忍道 戒,忍道 戒,PS2,日版,2005,11月10日,REF36 p267,zh_eq_orig
+CAL-82cc2aa0cbb5,W-2cbc628f31fe,大玉,大玉,NGC,日版,2006,4月13日,REF36 p281,zh_eq_orig
+CAL-f895b6504ca6,W-e942f64de317,大神,大神,PS2,日版,2006,4月20日,REF36 p281,zh_eq_orig
+CAL-6c60b6841334,W-26f0a35ca2c0,极魔界村,极魔界村,PSP,日版,2006,8月3日,REF36 p287,non_cp932(极); zh_eq_orig
+CAL-96a8f8f9b0a1,W-78d60131c12d,天诛千乱,天诛千乱,X360,日版,2006,10月5日,REF36 p291,non_cp932(诛); zh_eq_orig
+CAL-7920aded5c6e,W-5f8649379f26,圣剑传说4,圣剑传说4,PS2,日版,2006,12月21日,REF36 p301,non_cp932(圣剑传说); zh_eq_orig
+CAL-68ff803add15,W-36b3928946d3,蓝龙 中英合版,蓝龙 中英合版,X360,中国台湾版,2007,5月22日,REF36 p312,non_cp932(蓝龙); zh_eq_orig
+CAL-957f9f29a179,W-a026e49188e8,忌火起草,忌火起草,PS3,日版,2007,10月25日,REF36 p329,zh_eq_orig
+CAL-8faa053a9931,W-3dde4e43a3dd,侍道4,侍道4,PS3,日文版,2011,3月3日,REF37 p93,zh_eq_orig
+CAL-68f3f53a33ac,W-7ca3aecdbb4a,三国志13,三国志13,PC/PS3/PS4/PSV/XOne,中文版,2016,1月28日,REF37 p195,zh_eq_orig
+CAL-5636eec63b16,W-d31e0957c8f2,轩辕剑柒,軒轅劍柒,PC/PS4,中文版,2020,10月29日,REF37 p293,non_cp932(柒)
+CAL-7e866bf74662,W-ce6a92383a43,神来,神来,PS,日文版,2000,10月5日,REF38 p74,zh_eq_orig
+CAL-46694fc280be,W-3ffa22461dff,射雕英雄传,射雕英雄传,PS,中文版,2000,11月30日,REF38 p77,non_cp932(传); zh_eq_orig
+CAL-3ada60173460,W-389dd00969b8,鬼武者,鬼武者,PS2,日文版,2001,1月25日,REF38 p82,zh_eq_orig
+CAL-f77a81c78655,W-f2a67b207483,蚊,蚊,PS2,日文版,2001,6月21日,REF38 p93,zh_eq_orig
+CAL-2291f4b7741c,W-73870cb60982,零 Zero,零 Zero,PS2,日文版,2001,12月13日,REF38 p108,zh_eq_orig
+CAL-b72dca5ff38c,W-73b6ba27c6f4,三国志VIII,三国志VIII,PS2,日文版,2002,1月24日,REF38 p113,zh_eq_orig
+CAL-c0d9f67d517f,W-043fec4b6994,侍,侍,PS2,日文版,2002,2月7日,REF38 p114,zh_eq_orig
+CAL-de57ddeb3598,W-050396eb93f5,鬼武者2,鬼武者2,PS2,日文版,2002,3月7日,REF38 p116,zh_eq_orig
+CAL-4cd63bd3507c,W-e402e14c2883,捉猴啦2,捉猴啦2,PS2,日文版,2002,7月18日,REF38 p128,non_cp932(啦); zh_eq_orig
+CAL-bb448fbc667a,W-389649efff14,Shinobi 忍,Shinobi 忍,PS2,日文版,2002,12月5日,REF38 p142,zh_eq_orig
+CAL-7aded226ab4e,W-bca8a25a071e,侍道2,侍道2,PS2,日文版,2003,10月9日,REF38 p167,zh_eq_orig
+CAL-dbbe7c349218,W-d02d83166fad,Kunoichi 忍,Kunoichi -忍-,PS2,日文版,2003,12月4日,REF38 p176,zh_eq_orig
+CAL-c73535102604,W-f9a699b6e197,武刃街,武刃街,PS2,日文版,2003,12月25日,REF38 p179,zh_eq_orig
+CAL-d3528779dc59,W-0668635535fe,鬼武者3,鬼武者3,PS2,日文版,2004,2月26日,REF38 p185,zh_eq_orig
+CAL-93192c223167,W-a411df1ae4e2,九怨,九怨,PS2,日文版,2004,4月1日,REF38 p189,zh_eq_orig
+CAL-903089320832,W-b4c999244faf,研修医 天堂独太,研修医 天堂独太,NDS,日文版,2004,12月2日,REF38 p217,zh_eq_orig
+CAL-b2c0a76418ee,W-2cbc628f31fe,大玉,大玉,NGC,日文版,2006,4月13日,REF38 p275,zh_eq_orig
+CAL-d26ce1e4ea25,W-e942f64de317,大神,大神,PS2,日文版,2006,4月20日,REF38 p275,zh_eq_orig
+CAL-873239326b1e,W-5f8649379f26,圣剑传说4,圣剑传说4,PS2,日版,2006,12月21日,REF38 p295,non_cp932(圣剑传说); zh_eq_orig

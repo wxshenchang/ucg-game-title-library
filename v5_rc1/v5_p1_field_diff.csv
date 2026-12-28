@@ -1,0 +1,33 @@
+﻿record_id,title_zh,field,old_value,new_value,evidence_url,evidence_note,batch_id,status
+CAL-6cdb6290d14c,妖怪俱乐部,effective_original_title,妖怪俱楽部,妖怪倶楽部,https://www.wikidata.org/wiki/Q11446797,非日标「俱」改官方「倶」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-61b3a80e51a7,圣斗士星矢黄金传说,effective_original_title,聖闘士星矢黄金伝說,聖闘士星矢 黄金伝説,https://www.wikidata.org/wiki/Q3231455,「說」改日标「説」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-e6eafa0748a4,圣斗士星矢黄金传说完结篇,effective_original_title,聖闘士星矢黃金伝說完結編,聖闘士星矢 黄金伝説完結編,https://www.wikidata.org/wiki/Q3945119,「黃說」改日标「黄説」并按官方合并标题；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-3c5b2ab20c90,魔境传说,effective_original_title,魔境伝說,魔境伝説,https://www.wikidata.org/wiki/Q7746844,「說」改日标「説」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-9e5a9bb85f0b,恶魔城传说,effective_original_title,悪魔城伝說,悪魔城伝説,https://www.wikidata.org/wiki/Q2321818,「說」改日标「説」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-1a01a7463ec1,大航海时代,effective_original_title,大航海时代,大航海時代,https://www.wikidata.org/wiki/Q11233573,简体「时代」改官方日文「時代」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-873ec455881b,热血格斗传说,effective_original_title,熱血格闘伝說,熱血格闘伝説,https://www.wikidata.org/wiki/Q4045164,「說」改日标「説」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-af8387fae5da,饿狼传说2,effective_original_title,餓狼伝說2,餓狼伝説2,https://www.wikidata.org/wiki/Q1152450,「說」改日标「説」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-142cdc85191d,圣剑传说2,effective_original_title,聖剣伝說2,聖剣伝説2,https://www.wikidata.org/wiki/Q1800173,「說」改日标「説」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-2918718224e2,圣剑传说3,effective_original_title,聖剣伝說3,聖剣伝説3,https://www.wikidata.org/wiki/Q2588801,「說」改日标「説」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-ed7f1c90f97b,逆转裁判3,effective_original_title,逆转裁判3,逆転裁判3,https://www.wikidata.org/wiki/Q721710,简体「逆转」改官方日文「逆転」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-31f87f68a474,讨鬼传,effective_original_title,讨鬼传,討鬼伝,https://www.wikidata.org/wiki/Q7828851,简体「讨传」改官方日文「討鬼伝」；Wikidata ja_label 一致（平台 PSV 交集）。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-9102471288fb,战国无双4,effective_original_title,战国无双4,戦国無双4,https://www.wikidata.org/wiki/Q15041081,简体「战国无双」改官方日文「戦国無双」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-a5429517b1b4,魔都红色幽击队,effective_original_title,魔都红色幽击队,魔都紅色幽撃隊,https://www.wikidata.org/wiki/Q17209763,简体「红击队」改官方日文「魔都紅色幽撃隊」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-0e3031334373,双界仪,effective_original_title,双界仪,双界儀,https://www.wikidata.org/wiki/Q4050539,简体「仪」改日标「儀」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-24d12acc7bfa,真·女神转生,effective_original_title,真·女神转生,真・女神転生,https://www.wikidata.org/wiki/Q1061937,简体「转」改日标「転」，间隔号规范；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-7afcf946e92c,铁拳4,effective_original_title,铁拳4,鉄拳4,https://www.wikidata.org/wiki/Q1073511,简体「铁」改官方日文「鉄」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-6c60b6841334,极魔界村,effective_original_title,极魔界村,極魔界村,https://www.wikidata.org/wiki/Q1151532,简体「极」改日标「極」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-96a8f8f9b0a1,天诛千乱,effective_original_title,天诛千乱,天誅 千乱,https://www.wikidata.org/wiki/Q630033,简体「诛」改日标「誅」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-7920aded5c6e,圣剑传说4,effective_original_title,圣剑传说4,聖剣伝説4,https://www.wikidata.org/wiki/Q2977039,简体改官方日文「聖剣伝説4」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-873239326b1e,圣剑传说4,effective_original_title,圣剑传说4,聖剣伝説4,https://www.wikidata.org/wiki/Q2977039,简体改官方日文「聖剣伝説4」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-f5bf8bf05aef,Kunoichi 忍,effective_original_title,Kunoichi 忍,Kunoichi -忍-,https://www.wikidata.org/wiki/Q2344305,现有「Kunoichi 忍」非官方写法；Wikidata ja_label 为 Kunoichi -忍-（PS2）。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-7570a115007e,Kunoichi 忍,effective_original_title,Kunoichi 忍,Kunoichi -忍-,https://www.wikidata.org/wiki/Q2344305,现有「Kunoichi 忍」非官方写法；Wikidata ja_label 为 Kunoichi -忍-（PS2）。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-bb01cd795641,侍魂零,effective_original_title,侍魂零,サムライスピリッツ零,https://www.wikidata.org/wiki/Q3041923,现有纯中文「侍魂零」非官方原名；Wikidata ja_label 为 サムライスピリッツ零（PS2 交集）。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-2de680b183ab,三国志VII,effective_original_title,三国志VII,三國志VII,https://www.wikidata.org/wiki/Q373112,简体「三国志」改官方日文「三國志VII」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-b1da69b0f7a1,三国志III,effective_original_title,三国志III,三國志III,https://www.wikidata.org/wiki/Q844223,简体「三国志III」改官方日文「三國志III」；Wikidata ja_label 一致（PS 交集）。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-794296116e4b,三国志Ⅲ,effective_original_title,三国志Ⅲ,三國志III,https://www.wikidata.org/wiki/Q844223,「三国志Ⅲ」改官方「三國志III」；Wikidata ja_label 一致（PS 交集）。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-b72dca5ff38c,三国志VIII,effective_original_title,三国志VIII,三國志VIII,https://www.wikidata.org/wiki/Q7362424,简体「三国志VIII」改官方「三國志VIII」；Wikidata ja_label 一致。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-426921909c00,真·三国无双7,effective_original_title,真·三国无双7,真・三國無双7,https://www.wikidata.org/wiki/Q5319170,简体「真·三国无双7」改官方日文「真・三國無双7」；Wikidata ja_label 一致（PS3/X360 交集）。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-68f3f53a33ac,三国志13,effective_original_title,三国志13,三國志13,https://www.wikidata.org/wiki/Q21038681,中文版简体「三国志13」改官方「三國志13」；Wikidata ja_label 一致（PS4 交集）。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-37ac407d7eb2,樱花大战 炽热之血,effective_original_title,樱大战 炽热之血,サクラ大戦 ～熱き血潮に～,https://www.wikidata.org/wiki/Q11304544,台湾中文版现有简体「樱大战 炽热之血」改回日文官方名；Wikidata ja_label 一致（PS2）。,V5_P1_candidate_fix,applied_candidate_fix
+CAL-e8d06fe7c37b,樱花大战 炽热之血,effective_original_title,樱花大战 炽热之血,サクラ大戦 ～熱き血潮に～,https://www.wikidata.org/wiki/Q11304544,台湾中文版现有简体「樱花大战 炽热之血」改回日文官方名；Wikidata ja_label 一致（PS2）。,V5_P1_candidate_fix,applied_candidate_fix

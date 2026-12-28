@@ -1,0 +1,11 @@
+{
+  "p0": {
+    "total": 227,
+    "closed": 227,
+    "closed_canonical_retained": 17,
+    "no_change": 0
+  },
+  "manual_scan_rows": 6,
+  "work_key_migration_rows": 53,
+  "work_key_changed_rows": 31
+}

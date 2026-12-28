@@ -1,0 +1,236 @@
+﻿record_id,UCG中文名,现有原名,正确原名建议,平台,版本,错误类型,证据链接,置信度,核验结论
+CAL-c2bf1530ab44,太鼓之达人 PORTABLE,ポケットモンスターXD 闇の旋風 ダーク・ルギア,太鼓の達人 ぽ～たぶる,PSP,v2 (REF07 p34),名称不符（张冠李戴，误用同日发售NGC《宝可梦XD》原名）,https://game.watch.impress.co.jp/docs/20050527/ta_p.htm,高,确认错误
+CAL-3651447ebfec,尼尔 人工生命,NieR Replicant,NieR Replicant (PS3) / NieR Gestalt (X360),PS3/X360,v2 (REF37 p73),平台与版本原名不匹配（日版PS3为Replicant，X360为Gestalt；欧美版两平台均名为NIER）,https://www.famitsu.com/news/202004/22196863.html,高,确认错误
+CAL-a3b51063386b,神威9号,Mighty No. 9,Mighty No. 9（注：3DS版从未发售/已取消，建议标注未发售或复核原刊预告性质）,3DS,v4 (REF32 p233),平台不匹配（3DS版已取消发售）,https://kotaku.com/mighty-no-9-kickstarter-3ds-vita-amazon-keji-inafune-1851733118,高,确认错误
+CAL-86acf714fd27,恶魔猎人2（中文版）,Devil May Cry,Devil May Cry 2,PS2,v2 (REF06 p18),续作编号缺失,https://www.ign.com/games/devil-may-cry-2,高,确认错误
+CAL-b654f9c7e781,街头霸王Ⅱ冠军版,ストリートファイターI,ストリートファイターII',PCE,v2 (REF01 p236),续作编号错误（OCR错认）,https://www.capcom-games.com/product/ja-jp/streetfighter2-championedition/,高,确认错误
+CAL-29c17e6d3ac4,多卡邦王国4,決戦!ドカポン王国V伝説の勇者たち,決戦！ドカポン王国IV 〜伝説の勇者たち〜,SFC,v2 (REF01 p246),续作编号错误（OCR将IV误作V）,https://www.famitsu.com/schedule/all-platforms/199312,高,确认错误
+CAL-0f7247874a50,鬼神降临传Ⅲ黑之破坏神,ONII黒の破壊神,ONI III 黒の破壊神,GB,v2 (REF01 p229),续作编号错误（OCR将ONI III误作ONII）,https://www.famitsu.com/article/202612/97678,高,确认错误
+CAL-ff3af9e73240,双截龙Ⅱ复仇,ダブルドラゴンリザ・リベンジ,ダブルドラゴンII ザ・リベンジ,FC,v2 (REF01 p157),续作编号错误（OCR将II误作リ）,https://www.famitsu.com/game/title/4656/page/1,高,确认错误
+CAL-2d0c5d5267c3,勇者斗恶龙1+2,ドラゴンクエストI・ⅡI,ドラゴンクエストI・II,SFC,v2 (REF01 p247),续作编号错误（OCR将II误作ⅡI）,https://www.jp.square-enix.com/game/detail/dq1-2/,高,确认错误
+CAL-19d112ccd896,队长小翼III 皇帝的挑战,キャプテン翼川皇帝の挑戦,キャプテン翼III 皇帝の挑戦,SFC,v2 (REF01 p214),续作编号错误（OCR将III误作川）,https://mediaarts-db.artmuseums.go.jp/id/M726750,高,确认错误
+CAL-0812e84d8102,米老鼠ııı,ミッキーマウス川夢ふうせん,ミッキーマウスIII 夢ふうせん,FC,v2 (REF01 p217),续作编号错误（OCR将III误作川；另中文名含异常字符ııı待核原刊）,https://w.atwiki.jp/gcmatome/pages/5696.html,中,确认错误
+CAL-2ce8979447de,最后的圣经III,ラストバイブル川,ラストバイブルIII,SFC,v2 (REF01 p275),续作编号错误（OCR将III误作川）,https://www.famitsu.com/game/title/15293/videos/page/1,高,确认错误
+CAL-9eb8235e54eb,龙战士III,ブレスオブファイア川,ブレス オブ ファイアIII,PS,v2 (REF01 p329),续作编号错误（OCR将III误作川）,https://www.famitsu.com/game/title/15308/page/1,高,确认错误
+CAL-60f6ca32d1d4,世界足球 胜利11人5 最终进化版,WORLD SOCCER WINNING ELEVENS FINAL EVOLUTION,WORLD SOCCER WINNING ELEVEN 5 FINAL EVOLUTION,PS2,v2 (REF03 p30),续作编号错误（OCR将5误作S）,https://mediaarts-db.artmuseums.go.jp/id/M723105,高,确认错误
+CAL-5f8fc252e6a2,超越善恶 HD,Beyond Good & Evil,Beyond Good & Evil HD,PS3/X360,v2 (REF22 p54),重制版与原版混淆（缺失HD后缀）,https://www.ign.com/articles/2011/03/02/beyond-good-evil-hd-review,高,确认错误
+CAL-07f6bf6fae01,刺客信条 编年史三部曲,Assassin’s Creed Chronicles: Trilogy,Assassin's Creed Chronicles Trilogy Pack,PSV,v3 (REF32 p233),版本后缀缺失（官方合集名为Trilogy Pack）,https://news.ubisoft.com/en-us/article/1rEsAiNFIISdvtBzPtRD8i/assassins-creed-chronicles-trilogy-pack-out-now-on-playstation-vita,高,确认错误
+CAL-803cd5aec58b,宝可梦 珍珠・钻石,ポケットモンスター パール・ダイヤモンド,ポケットモンスター ダイヤモンド・パール,NDS,v2 (REF38 p286),原名版本顺序颠倒,https://www.pokemon.co.jp/game/ds/dp/,高,确认错误
+CAL-b71fe841230a,超级机器人大战 原创世纪外传,スーパーロボット大戦 ORIGINAL GENERATIONS 外伝,スーパーロボット大戦OG外伝,PS2,v2 (REF11 p60),原名与官方标题不符（非官方展开写法）,https://www.suparobo.jp/srw_lineup/srw_ogside/index.html,高,确认错误
+CAL-c4a33cedd6ac,口袋妖怪 XD 暗之旋风 暗黑露琪亚,ポケモンモンスターXD 闇の旋風 ダーク・ルギア,ポケモンXD 闇の旋風ダーク・ルギア,NGC,v2 (REF07 p34),原名拼写错误（冗词モンスター）,https://www.pokemon.co.jp/game/other/xd/,高,确认错误
+CAL-1d5a77ed3f29,捉猴啦！2,捉猴啦2,サルゲッチュ2,PS2,v3 (REF31 p208),原名误填为中文（v3从v2同work_key继承错误）,https://store.playstation.com/en-us/concept/200006,高,确认错误
+CAL-a1c351b83333,阿格斯战士,阿格斯战士,アルゴスの戦士,PS2,v2 (REF05 p10),原名误填为中文,http://www.tecmo.co.jp/product/argus/,高,确认错误
+CAL-4590705eb09f,阿格斯战士,阿格斯战士,アルゴスの戦士,PS2,v2 (REF36 p173),原名误填为中文,http://www.tecmo.co.jp/product/argus/,高,确认错误
+CAL-28f0d2560ca5,鱼仔 拯救水塘大作战（中文版）,鱼仔 拯救水塘大作战,うお 7つの水と伝説のヌシ,PS2,v2 (REF06 p27),原名误填为中文,https://game.watch.impress.co.jp/docs/20040204/sce2.htm,高,确认错误
+CAL-6d9c186309ab,鱼仔 抢救水塘大作战,鱼仔 抢救水塘大作战,うお 7つの水と伝説のヌシ,PS2,v2 (REF36 p214),原名误填为中文,https://game.watch.impress.co.jp/docs/20040204/sce2.htm,高,确认错误
+CAL-293142120747,看我龙显神威（中文版）,看我龙显神威,我が竜を見よ,PS2,v2 (REF06 p57),原名误填为中文,https://dengekionline.com/data/news/2004/9/29/be044375c4b2f6e4ce574dabd502014a.html,高,确认错误
+CAL-f1c9ca44f31a,看我龙显神威,看我龙显神威,我が竜を見よ,PS2,v2 (REF36 p235),原名误填为中文,https://dengekionline.com/data/news/2004/9/29/be044375c4b2f6e4ce574dabd502014a.html,高,确认错误
+CAL-a5abc12de169,神奇机器竞技场 哔波猴终极热战（中文版）,神奇机器竞技场 哔波猴终极热战,ガチャメカスタジアム サルバト〜レ,PS2,v2 (REF06 p31),原名误填为中文,https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%81%E3%83%A3%E3%83%A1%E3%82%AB%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0_%E3%82%B5%E3%83%AB%E3%83%90%E3%83%88%E3%80%9C%E3%83%AC,高,确认错误
+CAL-6375c6128e33,神奇机器竞技场 比波猴终极热战,神奇机器竞技场 比波猴终极热战,ガチャメカスタジアム サルバト〜レ,PS2,v2 (REF36 p217),原名误填为中文,https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%81%E3%83%A3%E3%83%A1%E3%82%AB%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0_%E3%82%B5%E3%83%AB%E3%83%90%E3%83%88%E3%80%9C%E3%83%AC,高,确认错误
+CAL-0ee6aaa53771,重力异想世界 重制版,重力異想世界 Remastered,GRAVITY DAZE/重力的眩暈：上層への帰還において、彼女の内宇宙に生じた摂動（或 Gravity Rush Remastered）,PS4,v2 (REF32 p56),原名误填为繁中名,https://blog.ja.playstation.com/2015/09/20/20150920_tgs2015_gravitydaze/,高,确认错误
+CAL-fe95af44c4b3,梦幻之星 新星,夢幻之星 NOVA,ファンタシースター ノヴァ,PSV,v2 (REF31 p233),原名误填为繁中名,https://psnova.sega.jp/,高,确认错误
+CAL-4699336df3b1,瓦力欧寻宝记（中文版）,瓦力欧寻宝记,ワリオランドアドバンス〜ヨーキのお宝〜（英文：Wario Land 4）,GBA,v2 (REF06 p22),原名误填为中文,https://www.4gamer.net/games/440/G044018/20250207012/,高,确认错误
+CAL-8fd8b0ef3418,超级马力欧2,超级马力欧2,スーパーマリオアドバンス（英文：Super Mario Advance；注：神游GBA版对应SMB2重制，非SMA2）,GBA,v2 (REF06 p23),原名误填为中文,https://www.mariowiki.com/IQue,高,确认错误
+CAL-7a2e6d3af831,山顶赛车3,山卡3,峠3,PS2,v2 (REF03 p24),原名OCR错字（峠误作山卡）,https://www.famitsu.com/schedule/all-platforms/200110,高,确认错误
+CAL-92e49963dda3,彩虹六号：维加斯,Tom Clancy's Splinter Cell Rainbow Six: Vegas,Tom Clancy's Rainbow Six: Vegas,X360,v2 (REF08 p67),原名系列串名错误（混入Splinter Cell）,https://www.ubisoft.com/en-us/games/tom-clancys-rainbow-six-vegas,高,确认错误
+CAL-16e9a1388fd9,彩虹六号 维加斯,Tom Clancy's Splinter Cell Rainbow Six: Vegas,Tom Clancy's Rainbow Six: Vegas,X360,v2 (REF36 p297),原名系列串名错误（混入Splinter Cell）,https://www.ubisoft.com/en-us/games/tom-clancys-rainbow-six-vegas,高,确认错误
+CAL-1bd9a460a2f3,彩虹六号 维加斯,Tom Clancy's Splinter Cell Rainbow Six: Vegas,Tom Clancy's Rainbow Six: Vegas,X360,v2 (REF38 p292),原名系列串名错误（混入Splinter Cell）,https://www.ubisoft.com/en-us/games/tom-clancys-rainbow-six-vegas,高,确认错误
+CAL-1f00a0f2e8aa,VR 网球4,Virtus Tennis 4,Virtua Tennis 4,PS3/X360,v2 (REF22 p18),原名拼写错误,https://www.ign.com/articles/2011/05/11/virtua-tennis-4-review,高,确认错误
+CAL-75a3d15d16cc,天才麻将少女 阿知贺篇 携带版,咲-Saki-阿知賀編 episode of side-A Portabl,咲-Saki- 阿知賀編 episode of side-A Portable,PSP,v2 (REF29 p30),原名末尾截断（漏字母e）,https://www.4gamer.net/games/213/G021369/,高,确认错误
+CAL-1577d9970bde,飞驰竞速,Forza Motorsports,Forza Motorsport,Xbox,v2 (REF07 p22),原名拼写错误（多字母s）,https://www.ign.com/games/forza-motorsport-2005,高,确认错误
+CAL-25f4b69e953c,极限竞速,Forza Motorsports,Forza Motorsport,Xbox,v2 (REF36 p249),原名拼写错误（多字母s）,https://www.ign.com/games/forza-motorsport-2005,高,确认错误
+CAL-61b79770691a,托尼·霍克的地下滑板 REMIX2,Tony Hawk’s Underground Remix2,Tony Hawk's Underground 2 Remix,PSP,v2 (REF07 p13),原名词序错误,https://www.ign.com/articles/2005/03/19/tony-hawks-underground-2-remix,高,确认错误
+CAL-6a13a81d734b,托尼滑板 地下竞赛 REMIX2,Tony Hawk's Underground Remix2,Tony Hawk's Underground 2 Remix,PSP,v2 (REF36 p243),原名词序错误,https://www.ign.com/articles/2005/03/19/tony-hawks-underground-2-remix,高,确认错误
+CAL-f69bb647e95a,阿比逃亡记2,Oddworld:MUNCH’S ODDYESS,Oddworld: Munch's Oddysee,Xbox,v2 (REF03 p26),原名拼写错误,https://www.ign.com/games/oddworld-munchs-oddysee,高,确认错误
+CAL-7216f04c7398,特技摩托 融合,Trial Fusion,Trials Fusion,PS3/PS4/X360/XOne,v2 (REF31 p56),原名拼写错误（漏字母s）,https://www.ubisoft.com/en-us/games/trials-fusion,高,确认错误
+CAL-e4ef8a09c053,特技摩托 融合,Trial Fusion,Trials Fusion,XOne,v3 (REF31 p207),原名拼写错误（漏字母s，v3继承自v2）,https://www.ubisoft.com/en-us/games/trials-fusion,高,确认错误
+CAL-7968ce8794b7,数码宝贝世界 次级命令,デジモンワールド -next Order-,デジモンワールド -next 0rder-,PSV,v4 (REF32 p233),原名字符错误（官方数字0误作字母O）,https://blog.ja.playstation.com/2016/01/15/20160115-digimonworld/,高,确认错误
+CAL-e8ab0035f6fc,智龙迷城 超级马里奥兄弟版,PUZZLE＆DRAGONS SUPER MARIOBROS.EDITION,PUZZLE & DRAGONS SUPER MARIO BROS. EDITION,3DS,v3 (REF31 p234),原名空格缺失与全角符号错误,https://dokuro.gungho.jp/sp/index_en.html,高,确认错误
+CAL-05451dcb1e1b,罪恶装备X,GULTY GEAR X,GUILTY GEAR X,DC,v2 (REF36 p104),原名拼写错误,https://en.wikipedia.org/wiki/Guilty_Gear_X,高,确认错误
+CAL-8b70dd4a70fa,马科斯·佩恩,May Payne,Max Payne,Xbox,v2 (REF36 p127),原名拼写错误,https://www.rockstargames.com/games/maxpayne,高,确认错误
+CAL-20433c2c9d32,喷射小子 未来,JET SET RIDIO FUTURE,JET SET RADIO FUTURE,Xbox,v2 (REF04 p6),原名拼写错误,https://en.wikipedia.org/wiki/Jet_Set_Radio_Future,高,确认错误
+CAL-06964d060dd0,喷射小子 未来,JET SET RIDIO FUTURE,JET SET RADIO FUTURE,Xbox,v2 (REF36 p139),原名拼写错误,https://en.wikipedia.org/wiki/Jet_Set_Radio_Future,高,确认错误
+CAL-6f042961138e,古墓丽影 预言,TOME RAIDER The Prophecy,Tomb Raider: The Prophecy,GBA,v2 (REF36 p163),原名拼写错误,https://en.wikipedia.org/wiki/Tomb_Raider:_The_Prophecy,高,确认错误
+CAL-41d85f1366d4,书道节拍,モジプリポン,モジブリボン,PS2,v2 (REF36 p192),原名假名浊音/半浊音错误,https://dengekionline.com/data/news/2003/10/9/bc4f1ed2e86b03c71ac76f2f59b3134f.html,高,确认错误
+CAL-d967fe743778,雷盖亚 决斗传奇,LAGAIA DUAL SAGA,Legaia 2: Duel Saga（日版：レガイア デュエルサーガ）,PS2,v2 (REF03 p28),原名拼写错误,https://en.wikipedia.org/wiki/Legaia_2:_Duel_Saga,高,确认错误
+CAL-bce8b134d04f,X战警传奇,X-Man Legends,X-Men Legends,NGC/PS2/Xbox,v2 (REF06 p37),原名拼写错误,https://investor.activision.com/news-releases/news-release-details/activisionr-announces-ultimate-mutant-marvel-team-x-mentm,高,确认错误
+CAL-01dd033bfc5a,X战警传奇,X-Man Legends,X-Men Legends,PS2,v2 (REF36 p221),原名拼写错误,https://investor.activision.com/news-releases/news-release-details/activisionr-announces-ultimate-mutant-marvel-team-x-mentm,高,确认错误
+CAL-b1e176e49dca,冒险人,Advanture Player,ADVENTURE PLAYER,PSP,v2 (REF36 p253),原名拼写错误,https://www.fromsoftware.jp/ww/detail.html?csm=041,高,确认错误
+CAL-8f2994139b97,圣诞夜惊魂 南瓜头之王,Tim Borton's The Nightmare Before Christmas: The Pumkin King,Tim Burton's The Nightmare Before Christmas: The Pumpkin King,GBA,v2 (REF36 p260),原名拼写错误（Borton与Pumkin两处拼错）,https://www.ign.com/games/tim-burtons-the-nightmare-before-christmas-the-pumpkin-king,高,确认错误
+CAL-461c4481e077,露娜2永恒蔚蓝,LUNAR2 エターナルプルー,ルナ2 エターナルブルー（或 LUNAR2 ETERNAL BLUE）,PS,v2 (REF36 p73),原名假名浊音/半浊音错误（プ误代ブ）,https://www.gamearts.co.jp/ja/products/psn-lunar2-eternal-blue.html,高,确认错误
+CAL-835934cf81be,口袋妖怪 水晶,Monster Pocket Crystal,ポケットモンスター クリスタルバージョン（英文：Pokémon Crystal）,GBC,v2 (REF02 p18),原名词序与非官方拼写错误,https://www.pokemon.co.jp/ex/VCCR/,高,确认错误
+CAL-e7981ff5a840,西游记,ソンソン,ソンソン（拆分work_key W-942c26cac8c2：FC《SonSon》与PS光荣《西遊記》系不同作品）,FC,v2 (REF01 p105),同名异作误合并（work_key W-942c26cac8c2）,https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%B3%E3%82%BD%E3%83%B3,高,确认错误
+CAL-b9565f250fa3,西游记,西游记,西遊記（拆分work_key W-942c26cac8c2，且原名简体误作日文）,PS,v2 (REF36 p82),同名异作误合并（work_key W-942c26cac8c2）且原名简中混用,https://www.gamecity.ne.jp/products/products/ee/new/saiyou/saiyou_01.htm,高,确认错误
+CAL-e62cd12a2474,西游记,西遊記,西遊記（拆分work_key W-942c26cac8c2，与FC《ソンソン》分离）,PS,v2 (REF38 p54),同名异作误合并（work_key W-942c26cac8c2）,https://www.gamecity.ne.jp/products/products/ee/new/saiyou/saiyou_01.htm,高,确认错误
+CAL-37ba96adee2a,龙战士,ドラゴンファイター,ドラゴンファイター（拆分work_key W-93916cf7638a：FC《Dragon Fighter》与SFC/GBA《Breath of Fire》系不同作品）,FC,v2 (REF01 p171),同名异作误合并（work_key W-93916cf7638a）,https://w.atwiki.jp/gcmatome/pages/9973.html,高,确认错误
+CAL-fc67d0507fb3,龙战士,ブレスオブファイア竜の戦士,ブレス オブ ファイア 竜の戦士（拆分work_key W-93916cf7638a，与FC《ドラゴンファイター》分离）,SFC,v2 (REF01 p233),同名异作误合并（work_key W-93916cf7638a）,https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2_%E7%AB%9C%E3%81%AE%E6%88%A6%E5%A3%AB,高,确认错误
+CAL-052ef4e26fdf,龙战士,ブレス オブ ファイア ～竜の戦士～,ブレス オブ ファイア 竜の戦士（拆分work_key W-93916cf7638a，与FC《ドラゴンファイター》分离）,GBA,v2 (REF36 p119),同名异作误合并（work_key W-93916cf7638a）,https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2_%E7%AB%9C%E3%81%AE%E6%88%A6%E5%A3%AB,高,确认错误
+CAL-c0261f5351cc,龙战士,ブレス オブ ファイア 竜の戦士,ブレス オブ ファイア 竜の戦士（拆分work_key W-93916cf7638a，与FC《ドラゴンファイター》分离）,GBA,v2 (REF38 p95),同名异作误合并（work_key W-93916cf7638a）,https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%B9_%E3%82%AA%E3%83%96_%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2_%E7%AB%9C%E3%81%AE%E6%88%A6%E5%A3%AB,高,确认错误
+CAL-819cbac3a351,拿破仑,ランペルール,ランペルール（拆分work_key W-bfb4ee75888a：FC光荣《L'Empereur》与GBA任天堂《ナポレオン》系不同作品）,FC,v2 (REF01 p191),同名异作误合并（work_key W-bfb4ee75888a）,https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B3%E3%83%9A%E3%83%AB%E3%83%BC%E3%83%AB,高,确认错误
+CAL-29687d966cc0,拿破仑,ナポレオン,ナポレオン（拆分work_key W-bfb4ee75888a，与FC《ランペルール》分离）,GBA,v2 (REF03 p7),同名异作误合并（work_key W-bfb4ee75888a）,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%AA%E3%83%B3_(%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%82%B2%E3%83%BC%E3%83%A0),高,确认错误
+CAL-32a25013006a,拿破仑,ナポレオン,ナポレオン（拆分work_key W-bfb4ee75888a，与FC《ランペルール》分离）,GBA,v2 (REF36 p111),同名异作误合并（work_key W-bfb4ee75888a）,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%AA%E3%83%B3_(%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%82%B2%E3%83%BC%E3%83%A0),高,确认错误
+CAL-38ef6bb30e4a,拿破仑,ナポレオン,ナポレオン（拆分work_key W-bfb4ee75888a，与FC《ランペルール》分离）,GBA,v2 (REF38 p86),同名异作误合并（work_key W-bfb4ee75888a）,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%AA%E3%83%B3_(%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%82%B2%E3%83%BC%E3%83%A0),高,确认错误
+CAL-0d67e0fe0dba,天旋地转,DESCENT,DESCENT（拆分work_key W-09ba9aa9839d：1996年PS《Descent》与2012年PS3/X360《Inversion》系不同作品）,PS,v2 (REF01 p294),同名异作误合并（work_key W-09ba9aa9839d）,https://en.wikipedia.org/wiki/Descent_(video_game),高,确认错误
+CAL-419fd784c44f,天旋地转,Inversion,Inversion（拆分work_key W-09ba9aa9839d，与PS《DESCENT》分离）,PS3/X360,v2 (REF25 p22),同名异作误合并（work_key W-09ba9aa9839d）,https://en.wikipedia.org/wiki/Inversion_(video_game),高,确认错误
+CAL-d85a2c0b28fd,口袋妖怪竞技场,ポケモンスタジアム,ポケモンスタジアム（拆分work_key W-3b662d979bd2：N64《Pokémon Stadium》与NGC《Pokémon Colosseum》系不同作品）,N64,v2 (REF36 p58),同名异作误合并（work_key W-3b662d979bd2）,https://ja.wikipedia.org/wiki/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA,高,确认错误
+CAL-d007eaa5b318,口袋妖怪竞技场,ポケットモンスター コロシアム,ポケットモンスター コロシアム（拆分work_key W-3b662d979bd2，与N64《ポケモンスタジアム》分离）,NGC,v2 (REF05 p43),同名异作误合并（work_key W-3b662d979bd2）,https://tr.wikipedia.org/wiki/Pok%C3%A9mon_Colosseum,高,确认错误
+CAL-7daadab98587,口袋妖怪竞技场,ポケットモンスターコロシアム,ポケットモンスター コロシアム（拆分work_key W-3b662d979bd2，与N64《ポケモンスタジアム》分离）,NGC,v2 (REF36 p193),同名异作误合并（work_key W-3b662d979bd2）,https://tr.wikipedia.org/wiki/Pok%C3%A9mon_Colosseum,高,确认错误
+CAL-6a8c06cbfce6,龙珠Z 传奇,Dragon Ball Z Legend,Dragon Ball Z: Sagas（待目视核对原刊 REF36 p244 后最终定性）,PS2,v2 (REF36 p244),疑似名称不符（2005年PS2无Legend，疑似Sagas，待核原刊）,https://www.ign.com/games/dragon-ball-z-sagas,中,疑似错误（待核原刊）
+CAL-19372cb903e4,星之海洋5 忠诚与背叛,STAR OCEAN 5 Integrity and Faithlessness,スターオーシャン5 -Integrity and Faithlessness-（日版）或 STAR OCEAN: Integrity and Faithlessness（欧美版不含5）,PS4,v4 (REF32 p232),疑似日欧美原名混拼（建议按日版或欧美版统一规范）,https://www.jp.square-enix.com/so5/,中,疑似错误（建议规范）
+CAL-64697058ec74,魔洞战记川勇士之旅,ディープダンジョンⅢ勇士ヘの旅,原名正确；中文名“川”疑似罗马数字Ⅲ的OCR错字，需依据原刊 REF01 p132 页面定性,FC,v2 (REF01 p132),疑似中文名OCR错字（待核原刊）,需核对原刊页面 REF01 p132,低（待核）,疑似错误（待核原刊）
+CAL-fcc28c69595c,梦幻之星川时之继承者,時の継承者ファンタシースターⅢ,原名正确；中文名“川”疑似罗马数字Ⅲ的OCR错字，需依据原刊 REF01 p165 页面定性,MD,v2 (REF01 p165),疑似中文名OCR错字（待核原刊）,需核对原刊页面 REF01 p165,低（待核）,疑似错误（待核原刊）
+CAL-c58e7bf60150,口袋妖怪蓝红宝石·红宝石,ポケットモンスター ルビー・サファイア,原名正确；中文名“蓝红宝石·红宝石”疑似OCR或原刊排版错字，需依据原刊 REF04 p34 页面定性,GBA,v2 (REF04 p34),疑似中文名OCR错字（待核原刊）,需核对原刊页面 REF04 p34,低（待核）,疑似错误（待核原刊）
+CAL-88be2371243b,SD高达G世纪 创世纪,SDガンダム ジージェネレーション ジェネシス,SDガンダム ジージェネレーション ジェネシス（移除已取消的PS3平台，修正为PS4/PSV）,PS3/PS4/PSV,v4 (REF32 p4),平台错误（含已取消平台）,https://gundam-official.com/news/i/news/games/news_games_20160721_16082p ; https://www.famitsu.com/game/title/33206/page/1,高,确认错误
+CAL-94f439ed7907,DQX,ドラゴンクエストX 目覚めし五つの種族 オンライン,ドラゴンクエストX 目覚めし五つの種族 オンライン（注明2008为发表年，Wii版实际发售为2012-08-02）,Wii,v4 (REF15 p7),年代/发售年份不匹配,https://www.famitsu.com/news/201208/02018658.html,高,确认错误
+CAL-eb462f920cdf,铁拳6,TEKKEN 6,TEKKEN 6（若指2008年街机升级版应为鉄拳6 BLOODLINE REBELLION；原版街机为2007-11-26）,街机,v4 (REF15 p6),版本/年代不精确,https://ja.wikipedia.org/wiki/%E9%89%84%E6%8B%B36,高,确认错误
+CAL-66fdfd1b9b6c,ICO 古堡谜踪,ICO,ICO（核实国行PS2版发售日：2003-12-20，原刊录为2004-01-01）,PS2,v4 (REF06 p4),发售年份/地区版本偏差,https://www.famitsu.com/news/202112/06243009.html,中,疑似错误（建议规范）
+CAL-b3488f91f3ce,怪物猎人4,モンスターハンター 4,モンスターハンター4（去空格，并注明2011为发表年，3DS版实际发售为2013-09-14）,3DS,v3 (REF23 p3),年代/发售年份不匹配,https://www.capcom.co.jp/ir/news/html/130603a.html ; https://www.4gamer.net/games/140/G014036/20130823101/,高,确认错误
+CAL-6498e5962471,质量效应2,Mass Effect 2,Mass Effect 2（修正/备注PS3版实际发售年份为2011-01-18）,PS3,v3 (REF20 p3),平台与年代不匹配,https://www.ign.com/articles/2010/12/09/mass-effect-2-ps3-release-date,高,确认错误
+CAL-d8195aac0d2e,亚克传承 精灵之黄昏,ARC THE LAD 精霊の黄昏,アークザラッド 精霊の黄昏,PS2,v3 (REF31 p208),原名日英混拼不规范,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%82%AF%E3%82%B6%E3%83%A9%E3%83%83%E3%83%89,中,疑似错误（建议规范）
+CAL-d8bf8ee57f16,超级忍,SHINOBI忍,SHINOBI 忍（拆分work_key，与1989 MD续作分离）,SEGAMARKIII,v2 (REF01 p133),同名异作误合并,https://archives.sega.jp/segaages/shinobi/,高,确认错误
+CAL-09c92dd55f63,超级忍,ザ・スーパー忍,ザ・スーパー忍（拆出独立work_key）,MD,v2 (REF01 p155),同名异作误合并,https://www.sega.jp/mdmini/soft/the-revenge-of-shinobi.html,高,确认错误
+CAL-a454bdc3f7ab,忍者龙剑传,忍者龍剣伝,忍者龍剣伝（拆分work_key，保留1988 FC初代）,FC,v2 (REF01 p141),同名异作误合并,https://ja.wikipedia.org/wiki/%E5%BF%8D%E8%80%85%E9%BE%8D%E5%89%A3%E4%BC%9D,高,确认错误
+CAL-269188c2132b,忍者龙剑传,Ninja Gaiden,NINJA GAIDEN（拆出独立work_key，2004 Xbox重启作）,XBOX,v2 (REF06 p10),同名异作误合并（重启作与原作混淆）,https://w.atwiki.jp/gcmatome/pages/3447.html,高,确认错误
+CAL-b576b1b2f4c3,忍者龙剑传,Ninja Gaiden,NINJA GAIDEN（拆出独立work_key，2004 Xbox重启作）,XBOX,v2 (REF36 p204),同名异作误合并（重启作与原作混淆）,https://w.atwiki.jp/gcmatome/pages/3447.html,高,确认错误
+CAL-7ab1cc48fe2a,忍者龙剑传,Ninja Gaiden,NINJA GAIDEN（拆出独立work_key，2004 Xbox重启作）,XBOX,v2 (REF38 p186),同名异作误合并（重启作与原作混淆）,https://w.atwiki.jp/gcmatome/pages/3447.html,高,确认错误
+CAL-1952d4a8bc9e,腐尸之屋,スプラッターハウス,スプラッターハウス（拆分work_key，保留1990 PCE版）,PCE,v2 (REF01 p163),同名异作误合并,https://w.atwiki.jp/gcmatome/pages/3214.html,高,确认错误
+CAL-9afd1df0c60c,腐尸之屋,Splatterhouse,Splatterhouse（拆出独立work_key，2010重启作）,PS3/X360,v2 (REF19 p51),同名异作误合并（重启作与原作混淆）,https://www.ign.com/games/splatterhouse,高,确认错误
+CAL-a1c68aeef7b0,捉鬼敢死队,ゴーストバスターズ,ゴーストバスターズ（拆分work_key，保留1990 MD版）,MD,v2 (REF01 p168),同名异作误合并,https://en.wikipedia.org/wiki/Ghostbusters_(1990_video_game),高,确认错误
+CAL-c3b8ea2010e6,捉鬼敢死队,Ghostbusters The Video Game,Ghostbusters: The Video Game（拆出独立work_key，补冒号）,PS3/X360,v2 (REF17 p23),同名异作误合并,https://www.ign.com/games/ghostbusters-the-video-game,高,确认错误
+CAL-10dede7220f3,捉鬼敢死队,Ghostbusters The Video Game,Ghostbusters: The Video Game（拆出独立work_key，补冒号）,PS3/X360,v2 (REF37 p55),同名异作误合并,https://www.ign.com/games/ghostbusters-the-video-game,高,确认错误
+CAL-484a6d510af3,索尼克,ソニック・ザ・ヘッジホッグ,ソニック・ザ・ヘッジホッグ（拆分work_key，保留1991 MD初代）,MD,v2 (REF01 p193),同名异作误合并,https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B6%E3%83%BB%E3%83%98%E3%83%83%E3%82%B8%E3%83%9B%E3%83%83%E3%82%B0_(1991%E5%B9%B4%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0),高,确认错误
+CAL-9467ed8383b1,索尼克,Sonic the Hedgehog,Sonic the Hedgehog（拆出独立work_key，2006重启作）,X360,v2 (REF08 p65),同名异作误合并（重启作与原作混淆）,https://www.ign.com/games/sonic-the-hedgehog-2006,高,确认错误
+CAL-a69301f99640,索尼克,Sonic the Hedgehog,Sonic the Hedgehog（拆出独立work_key，2006重启作）,PS3/X360,v2 (REF36 p295),同名异作误合并（重启作与原作混淆）,https://www.ign.com/games/sonic-the-hedgehog-2006,高,确认错误
+CAL-b82297f90d53,波斯王子,プリンスオブペルシャ,プリンス・オブ・ペルシャ（拆分work_key，保留1992 SFC版）,SFC,v2 (REF01 p214),同名异作误合并,https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%83%9A%E3%83%AB%E3%82%B7%E3%83%A3,高,确认错误
+CAL-47b4b769b331,波斯王子,Prince of Persia,Prince of Persia（拆出独立work_key，2008重启作）,PS3/X360,v2 (REF14 p57),同名异作误合并（重启作与原作混淆）,https://www.ign.com/games/prince-of-persia,高,确认错误
+CAL-e1914eec0b85,阿拉丁,Aladdin,Disney's Aladdin（拆分work_key，保留1993 Virgin MD版）,MD,v2 (REF01 p243),同名异作误合并,https://disney.fandom.com/wiki/Aladdin_(video_game),高,确认错误
+CAL-81f1c4742897,阿拉丁,ALADIN,Disney's Aladdin（修正ALADIN拼写错误，并拆出独立work_key归入Capcom版）,GBA,v2 (REF05 p25),英文拼写错误+同名异作误合并,https://www.ign.com/games/disneys-aladdin,高,确认错误
+CAL-ee4cd7333a1f,极品飞车,The Need for Speed,The Need for Speed（拆分work_key，保留1994 3DO初代）,3DO,v2 (REF01 p267),同名异作误合并,https://en.wikipedia.org/wiki/The_Need_for_Speed,高,确认错误
+CAL-2e5865356cb4,极品飞车,Need For Speed,Need for Speed（拆出独立work_key，2015重启作）,PS4/XOne,v2 (REF32 p50),同名异作误合并（重启作与原作混淆）,https://www.ign.com/games/need-for-speed-2015,高,确认错误
+CAL-9c4faf69ced0,极品飞车,Need for Speed,Need for Speed（拆出独立work_key，2015重启作）,PS4/XOne,v2 (REF37 p189),同名异作误合并（重启作与原作混淆）,https://www.ign.com/games/need-for-speed-2015,高,确认错误
+CAL-e605c9c813ca,恐龙猎人,Turok: Dinosaur Hunter,Turok: Dinosaur Hunter（拆分work_key，保留1997 N64初代）,N64,v2 (REF01 p319),同名异作误合并,https://en.wikipedia.org/wiki/Turok:_Dinosaur_Hunter,高,确认错误
+CAL-ec81159e069b,恐龙猎人,Turok,Turok（拆出独立work_key，2008重启作）,PS3/X360,v2 (REF14 p8),同名异作误合并（重启作与原作混淆）,https://en.wikipedia.org/wiki/Turok_(video_game),高,确认错误
+CAL-10f0d5e71532,古惑狼 嘉年华,CRASH BANDIT CARNIVAL,クラッシュ・バンディクー カーニバル（英文Crash Bash）,PS,v2 (REF02 p16),原名非官方误拼,https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%83%BB%E3%83%90%E3%83%B3%E3%83%87%E3%82%A3%E3%82%AF%E3%83%BC_%E3%82%AB%E3%83%BC%E3%83%8B%E3%83%90%E3%83%AB,高,确认错误
+CAL-bbed919e558f,沙滩排球,ビーチスバイカーズ,ビーチスパイカーズ,NGC,v2 (REF36 p150),日文假名OCR错字（バ→パ）,https://en.wikipedia.org/wiki/Beach_Spikers ; https://vgmdb.net/release/11553,高,确认错误
+CAL-2d64deadfb21,瑞奇与叮当,Ratchet and Clank,Ratchet & Clank（拆分work_key，保留2002 PS2初代）,PS2,v2 (REF04 p36),同名异作误合并,https://blog.playstation.com/2015/06/10/ratchet-clank-on-ps4-where-past-and-future-meet/,高,确认错误
+CAL-0d063887c501,瑞奇与叮当,Ratchet and Clank,Ratchet & Clank（拆分work_key，保留2002 PS2初代）,PS2,v2 (REF36 p163),同名异作误合并,https://blog.playstation.com/2015/06/10/ratchet-clank-on-ps4-where-past-and-future-meet/,高,确认错误
+CAL-0e6bb87f7ec9,瑞奇与叮当,Ratchet & Clank,Ratchet & Clank（拆分work_key，保留2002 PS2初代）,PS2,v2 (REF38 p141),同名异作误合并,https://blog.playstation.com/2015/06/10/ratchet-clank-on-ps4-where-past-and-future-meet/,高,确认错误
+CAL-8536e895f9ac,瑞奇与叮当,Ratchet & Clank,Ratchet & Clank（拆出独立work_key，2016 PS4重构版）,PS4,v3 (REF32 p232),同名异作误合并（重制/重构与原作混淆）,https://www.ign.com/games/ratchet-clank,高,确认错误
+CAL-25d6bf0db251,瑞奇与叮当,Ratchet & Clank,Ratchet & Clank（拆出独立work_key，2016 PS4重构版）,PS4,v2 (REF37 p200),同名异作误合并（重制/重构与原作混淆）,https://www.ign.com/games/ratchet-clank,高,确认错误
+CAL-b888ba874db3,杰克Ⅱ 背叛者,Jak II Renigade,Jak II: Renegade,PS2,v2 (REF05 p32),英文拼写错误,https://en.wikipedia.org/wiki/Jak_II,高,确认错误
+CAL-01a651a00d47,杰克Ⅱ 背叛者,Jak II Renigade,Jak II: Renegade,PS2,v2 (REF36 p186),英文拼写错误,https://en.wikipedia.org/wiki/Jak_II,高,确认错误
+CAL-4db578ba1918,忍者神龟,Teenage Mutant Ninja Turtles,Teenage Mutant Ninja Turtles（拆分work_key，保留2003 Konami版）,NGC/PS2/XBOX,v2 (REF05 p33),同名异作误合并（三作混并）,https://www.ign.com/games/teenage-mutant-ninja-turtles-2003,高,确认错误
+CAL-cebbcdbc8432,忍者神龟,Teenage Mutant Ninja Turtles,Teenage Mutant Ninja Turtles（拆分work_key，保留2003 Konami版）,GBA,v2 (REF05 p33),同名异作误合并（三作混并）,https://www.ign.com/games/teenage-mutant-ninja-turtles-2003,高,确认错误
+CAL-ddc1a5f9570e,忍者神龟,Teenage Mutant Ninja Turtles,Teenage Mutant Ninja Turtles（拆分work_key，保留2003 Konami版）,PS2,v2 (REF36 p187),同名异作误合并（三作混并）,https://www.ign.com/games/teenage-mutant-ninja-turtles-2003,高,确认错误
+CAL-15652bee6e4d,忍者神龟,Teenage Mutant Ninja Turtles,Teenage Mutant Ninja Turtles（拆分work_key，保留2003 Konami版）,NGC/PS2/XBOX,v2 (REF38 p168),同名异作误合并（三作混并）,https://www.ign.com/games/teenage-mutant-ninja-turtles-2003,高,确认错误
+CAL-72eaaf9f9bbc,忍者神龟,TMNT,TMNT（拆出独立work_key，2007 Ubisoft版；移除已取消未发售的PS3平台）,NDS/PS3/PSP/X360,v2 (REF11 p12),同名异作误合并+平台错误（含未发售PS3）,https://en.wikipedia.org/wiki/TMNT_(video_game),高,确认错误
+CAL-6ef0ce81da3a,忍者神龟,TMNT,TMNT（拆出独立work_key，2007 Ubisoft版；移除已取消未发售的PS3平台）,PS3/X360,v2 (REF36 p308),同名异作误合并+平台错误（含未发售PS3）,https://en.wikipedia.org/wiki/TMNT_(video_game),高,确认错误
+CAL-9230a2a51e6d,忍者神龟,Teenage Mutant Ninja Turtles,Teenage Mutant Ninja Turtles（拆出独立work_key，2013 Activision版）,3DS/Wii/X360,v2 (REF29 p38),同名异作误合并（三作混并）,https://en.wikipedia.org/wiki/List_of_Teenage_Mutant_Ninja_Turtles_video_games,高,确认错误
+CAL-c828166afa19,新世纪福音战士2,新世紀Evangelions2,新世紀エヴァンゲリオン2,PS2,v2 (REF05 p42),原名非官方混拼/拼写错误,https://www.famitsu.com/news/202311/20324256.html,高,确认错误
+CAL-a9c78c062a98,新世纪福音战士2,新世紀Evangelions2,新世紀エヴァンゲリオン2,PS2,v2 (REF36 p193),原名非官方混拼/拼写错误,https://www.famitsu.com/news/202311/20324256.html,高,确认错误
+CAL-b05a352e4ec8,灵异恐惧,F·E·A·R: First Encounter Asssault Recon,F.E.A.R.: First Encounter Assault Recon,X360,v2 (REF36 p293),英文拼写错误,https://www.ign.com/articles/2006/10/25/fear-review-2,高,确认错误
+CAL-614583534bea,御伽,O・TO・GI ～御伽～,O・TO・GI ～御伽～（拆分work_key，保留2002初代）,XBOX,v2 (REF36 p165),同名异作/续作误合并,https://www.fromsoftware.jp/jp/products.html,高,确认错误
+CAL-facad5231727,御伽,O・TO・GI ～百鬼討伐絵巻～,O・TO・GI ～百鬼討伐絵巻～（拆出独立work_key作为御伽2；发售年份应为2003-12-25非2002）,XBOX,v2 (REF38 p144),续作误合并+发售年份错误,https://www.fromsoftware.jp/jp/detail.html?csm=029,高,确认错误
+CAL-cb6f03eb4e03,拳皇XII,The King of Fighters X II,THE KING OF FIGHTERS XII,PS3/X360,v2 (REF37 p57),罗马数字OCR断字空格,https://www.snk-corp.co.jp/us/games/kof-portal/series/xii/,高,确认错误
+CAL-6093866ddb9f,拳皇XIII,THE KING OF FIGHTERS X III,THE KING OF FIGHTERS XIII,PS3/X360,v2 (REF37 p108),罗马数字OCR断字空格,https://en.wikipedia.org/wiki/The_King_of_Fighters_XIII,高,确认错误
+CAL-e6a0d325b2a3,最终幻想XI,Final Fantasy X I,FINAL FANTASY XI,PS2,v2 (REF38 p123),罗马数字OCR断字空格,https://finalfantasy.com/titles/finalfantasy11/,高,确认错误
+CAL-622582f1a1cd,三年级2班金八老师 屹立在传说的讲台前！,3年B組金八先生 伝説の教壇に立て！,3年B組金八先生 伝説の教壇に立て！（原名无误；中文名“2班”疑为B→2 OCR错字，待核原刊REF36 p213）,PS2,v2 (REF36 p213),中文名疑似OCR错字（待核原刊）,https://www.spike-chunsoft.co.jp/pages/games/3b/,中,疑似错误（待核原刊）
+CAL-71672d4e407d,山脊赛车7,Ridge Racer7,同页重复条目（建议与 CAL-7cc1faeb9c04 合并去重，保留一条正式记录）,PS3,v2 (REF36 p295),同刊同页重复提取,内部数据核验：与 CAL-7cc1faeb9c04 同处 REF36 p295 重叠bbox,高,确认错误
+CAL-cd8f5e63c12d,抵抗 灭绝人类,Resistance: Fall of Man,同页重复条目（建议与 CAL-06d560e379ba 合并去重，保留一条正式记录）,PS3,v2 (REF36 p295),同刊同页重复提取,内部数据核验：与 CAL-06d560e379ba 同处 REF36 p295 重叠bbox,高,确认错误
+CAL-0538d5334051,机动战士高达 锁定目标,機動戦士ガンダム ターゲット イン サイト,同页重复条目（建议与 CAL-d97e4d99ba43 合并去重，保留一条正式记录）,PS3,v2 (REF36 p295),同刊同页重复提取,内部数据核验：与 CAL-d97e4d99ba43 同处 REF36 p295 重叠bbox,高,确认错误
+CAL-74935f114dbe,源氏 神威奏乱,GENJI 神威奏乱,同页重复条目（建议与 CAL-ec1efa8b5c96 合并去重，保留一条正式记录）,PS3,v2 (REF36 p295),同刊同页重复提取,内部数据核验：与 CAL-ec1efa8b5c96 同处 REF36 p295 重叠bbox,高,确认错误
+CAL-6593845a9d3f,机车风暴,MotorStorm,同页重复条目（建议与 CAL-8043cdf6b81e 合并去重，保留一条正式记录）,PS3,v2 (REF36 p299),同刊同页重复提取,内部数据核验：与 CAL-8043cdf6b81e 同处 REF36 p299 重叠bbox,高,确认错误
+CAL-c7a898f3805a,装甲核心4,アーマード・コア4,同页重复条目（建议与 CAL-b19e36032ee8 合并去重，保留一条正式记录）,PS3/X360,v2 (REF36 p301),同刊同页重复提取,内部数据核验：与 CAL-b19e36032ee8 同处 REF36 p301 重叠bbox,高,确认错误
+CAL-a6f6d6656f4b,铁拳5 暗之复苏,鉄拳5 DARK RESURRECTION,同页重复条目（建议与 CAL-f85036e032b2 合并去重，保留一条正式记录）,PS3,v2 (REF36 p301),同刊同页重复提取,内部数据核验：与 CAL-f85036e032b2 同处 REF36 p301 重叠bbox,高,确认错误
+CAL-45502e4e1c2e,赋法战争,【eM】 -eNCHANT arM-,同页重复条目（建议与 CAL-7758699aa646 合并去重，保留一条正式记录）,PS3,v2 (REF36 p303),同刊同页重复提取,内部数据核验：与 CAL-7758699aa646 同处 REF36 p303 重叠bbox,高,确认错误
+CAL-def1d30afbd7,VR战士5,Virtua Fighter 5,同页重复条目（建议与 CAL-ae876ba63ab5 合并去重，保留一条正式记录）,PS3,v2 (REF36 p305),同刊同页重复提取,内部数据核验：与 CAL-ae876ba63ab5 同处 REF36 p305 重叠bbox,高,确认错误
+CAL-adcbb7dc3b8d,VR网球3,Power Smash 3,同页重复条目（建议与 CAL-f90e03948988 合并去重，保留一条正式记录）,PS3/PSP/X360,v2 (REF36 p307),同刊同页重复提取,内部数据核验：与 CAL-f90e03948988 同处 REF36 p307 重叠bbox,高,确认错误
+CAL-fb49bd270fdb,高达无双,ガンダム無双,同页重复条目（建议与 CAL-40995e1a949f 合并去重，保留一条正式记录）,PS3/X360,v2 (REF36 p307),同刊同页重复提取,内部数据核验：与 CAL-40995e1a949f 同处 REF36 p307 重叠bbox,高,确认错误
+CAL-fe1a834be216,忍者龙剑传Σ,NINJA GAIDEN Σ,同页重复条目（建议与 CAL-0790163e7edc 合并去重，保留一条正式记录）,PS3,v2 (REF36 p314),同刊同页重复提取,内部数据核验：与 CAL-0790163e7edc 同处 REF36 p314 重叠bbox,高,确认错误
+CAL-a1f0b2138c79,先祖之魂失落的传承,FolksSoul -失われた伝承-,同页重复条目（建议与 CAL-f4e1708322ba 合并去重，保留一条正式记录）,PS3,v2 (REF36 p315),同刊同页重复提取,内部数据核验：与 CAL-f4e1708322ba 同处 REF36 p315 重叠bbox,高,确认错误
+CAL-9b2e5a2f1ca3,彩虹六号维加斯,Tom Clancy's Rainbow Six Vegas,同页重复条目（建议与 CAL-3d3fac3726ab 合并去重，保留一条正式记录）,PS3,v2 (REF36 p315),同刊同页重复提取,内部数据核验：与 CAL-3d3fac3726ab 同处 REF36 p315 重叠bbox,高,确认错误
+CAL-009f1b06dd32,我的暑假3 北国篇 小男孩的大草原,ぼくのなつやすみ3 -北国篇- 小さなボクの大草原,同页重复条目（建议与 CAL-9dc9b283cd38 合并去重，保留一条正式记录）,PS3,v2 (REF36 p316),同刊同页重复提取,内部数据核验：与 CAL-9dc9b283cd38 同处 REF36 p316 重叠bbox,高,确认错误
+CAL-9eb66120d449,旋风女战士,エル・ヴィエント,エル・ヴィエント（平台应为 MD，非 SFC）,SFC,v2 (REF01 p196),平台错误（MD独占，从未发售SFC版）,https://en.wikipedia.org/wiki/El_Viento,高,确认错误
+CAL-44ee0be401e9,007黄金眼,GoldenEye 007,GoldenEye 007（平台应为 N64，非 PS）,PS,v2 (REF01 p328),平台错误（N64独占，从未发售PS版）,https://en.wikipedia.org/wiki/GoldenEye_007,高,确认错误
+CAL-06f0a6560b62,星际火狐 ASSAULT,Star Fox ASSAULT,Star Fox: Assault（平台应为 NGC，非 PS2）,PS2,v2 (REF07 p10),平台错误（NGC独占，从未发售PS2版）,https://en.wikipedia.org/wiki/Star_Fox:_Assault,高,确认错误
+CAL-e156293ed0a3,永恒的黑暗,Eternal Darkness: Sanity's Requiem,Eternal Darkness: Sanity's Requiem（平台应为 NGC，非 PS2）,PS2,v2 (REF38 p125),平台错误（NGC独占，从未发售PS2版）,https://en.wikipedia.org/wiki/Eternal_Darkness,高,确认错误
+CAL-2e65d4885712,EVE 致命的魅力,EVE The Fatal Attraction,EVE The Fatal Attraction（平台应为 PS，非 DC）,DC,v2 (REF03 p23),平台错误（仅发售PS1与PC版，从未发售DC版）,https://ja.wikipedia.org/wiki/EVE_The_Fatal_Attraction,高,确认错误
+CAL-db54a9be9a6e,彩虹岛 进化,Rainbow Islands Revolution,Rainbow Islands Evolution,PSP,v2 (REF14 p5),名称不符（误填2005年NDS版Revolution，PSP版应为Evolution）,https://en.wikipedia.org/wiki/Rainbow_Islands_Evolution,高,确认错误
+CAL-b139993d1908,最终幻想战略版 狮子战争,ファイナルファンタジータクティクス,ファイナルファンタジータクティクス 獅子戦争,PSP,v2 (REF11 p18),副标题缺失（PSP重制版漏写副标题「獅子戦争」）,https://en.wikipedia.org/wiki/Final_Fantasy_Tactics:_The_War_of_the_Lions,高,确认错误
+CAL-23cf6ab664de,朋友聚会 新生活,トモダチコレクション,トモダチコレクション 新生活,3DS,v2 (REF29 p16),副标题缺失（3DS版漏写副标题「新生活」）,https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A2%E3%83%80%E3%83%81%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3,高,确认错误
+CAL-53ca05ae5c8b,小小大星球 PSV,Little Big Planet,LittleBigPlanet PlayStation Vita,PSV,v2 (REF25 p34),副标题/后缀缺失（PSV独占作漏写PlayStation Vita后缀）,https://en.wikipedia.org/wiki/LittleBigPlanet_PS_Vita,高,确认错误
+CAL-f29728472416,极速赛车手 起跑点,GRID,Race Driver: GRID,PS3/X360,v2 (REF14 p22),前缀缺失（初代正式名为Race Driver: GRID）,https://en.wikipedia.org/wiki/Race_Driver:_Grid,高,确认错误
+CAL-524b83ec11f3,火球,ピンボール,Fire Ball !!（ファイアボール / 欧美版 Real Pinball）,3DO,v2 (REF01 p254),名称错误（以「ピンボール」泛称替代实际原名）,https://en.wikipedia.org/wiki/Real_Pinball,高,确认错误
+CAL-461c0931561b,横行霸道：罪都故事,Grand Theft Auto: Liberty City Stories,Grand Theft Auto: Vice City Stories,PSP,v2 (REF08 p61),名称不符（张冠李戴，误填自由城故事Liberty City Stories）,https://www.rockstargames.com/games/VICECITYSTORIES,高,确认错误
+CAL-79ae045d6734,横行霸道罪都故事,Grand Theft Auto: Liberty City Stories,Grand Theft Auto: Vice City Stories,PSP,v2 (REF36 p292),名称不符（张冠李戴，误填自由城故事Liberty City Stories）,https://www.rockstargames.com/games/VICECITYSTORIES,高,确认错误
+CAL-0db56b226a7c,横行霸道 罪都故事,Grand Theft Auto:Liberty City Stories,Grand Theft Auto: Vice City Stories,PSP,v2 (REF38 p288),名称不符（张冠李戴，误填自由城故事Liberty City Stories）,https://www.rockstargames.com/games/VICECITYSTORIES,高,确认错误
+CAL-3a42b73f4884,GT赛车5,Grane Tursimo5,Gran Turismo 5,PS3,v2 (REF37 p86),原名拼写错误（Grane Tursimo5）,https://www.gran-turismo.com/us/news/02_0005233.html,高,确认错误
+CAL-36a92016bea0,刺客信条 起源,Assassin's Creed Origin,Assassin's Creed Origins,PC/PS4/XOne,v2 (REF37 p230),原名拼写错误（漏字母s：Origin -> Origins）,https://www.ubisoft.com/en-ca/game/assassins-creed/origins,高,确认错误
+CAL-d840081281db,宝可梦XD 暗之旋风 黑暗洛奇亚,ポケモンXD 闇やみの旋風かぜダーク・ルギア,ポケモンXD 闇の旋風ダーク・ルギア,NGC,v2 (REF38 p247),原名注音假名混入（闇やみの旋風かぜ）,https://www.pokemon.co.jp/game/other/xd/,高,确认错误
+CAL-0ac49df5ea0b,罪与罚 宇宙的继承者,罪と罰 宇宙の継承者,罪と罰 宇宙の後継者,Wii,v2 (REF17 p45),原名汉字错误（継承者 -> 後継者）,https://www.treasure-inc.co.jp/products/products_main.html,高,确认错误
+CAL-974429f5687c,樱大战物语 神秘的巴黎,サクラ大戦 ミステリアス巴里,サクラ大戦物語 ～ミステリアス巴里～,PS2,v2 (REF06 p13),原名漏字（漏写「物語」）,https://sakura-taisen.com/archives/monogatari/paris/,高,确认错误
+CAL-33e22f19c530,樱大战物语 神秘的巴黎,サクラ大戦 ミステリアス巴里,サクラ大戦物語 ～ミステリアス巴里～,PS2,v2 (REF36 p206),原名漏字（漏写「物語」）,https://sakura-taisen.com/archives/monogatari/paris/,高,确认错误
+CAL-5fbf9af8d79b,国王的领地IV,KING’S FILEDS IV,KING'S FIELD IV,PS2,v2 (REF03 p24),原名拼写错误（KING’S FILEDS IV）,https://www.fromsoftware.jp/jp/static/pdf/019_KING_S_FIELD_IV.pdf,高,确认错误
+CAL-1b8b8a1168b5,铁甲飞龙 ORTA,PANZER DRAGON ORTA,Panzer Dragoon Orta,XBOX,v2 (REF04 p39),原名拼写错误（DRAGON -> Dragoon）,https://www.xbox.com/en-US/games/store/panzer-dragoon-orta/c3lnp2q4422j,高,确认错误
+CAL-383b70a55b2d,玉茧物语2 毁灭之虫,玉繭物語2 ～滅びの虫,玉繭物語2 ～滅びの蟲～,PS2,v2 (REF03 p20),原名异体字/漏符号（虫 -> 蟲，漏右波浪号）,https://ja.wikipedia.org/wiki/%E7%8E%89%E7%B9%AD%E7%89%A9%E8%AA%9E2_%E3%80%9C%E6%BB%85%E3%81%B3%E3%81%AE%E8%9F%B2%E3%80%9C,高,确认错误
+CAL-164a631b7aa7,桃太郎电铁X 九州篇,桃太郎電鉄X ～九州篇もあるばい～,桃太郎電鉄X ～九州編もあるばい～,PS2,v2 (REF03 p30),原名汉字错误（九州篇 -> 九州編）,https://dengekionline.com/data/news/2001/9/12/ddad4092facb22d09012c84d16f34d89.html,高,确认错误
+CAL-74932a068f13,强力扣杀 职业挑战赛,SMASH COURT PRO TOURNAMENT,スマッシュコート プロトーナメント（欧美版 Smash Court Tennis Pro Tournament）,PS2,v2 (REF04 p5),原名漏词（英文名漏写Tennis，日版为片假名）,https://www.bandainamcoent.co.jp/cs/list/smashcourtpro/staff/main.html,高,确认错误
+CAL-d01718f2465f,扣杀球场 职业挑战赛,SMASH COURT PRO TOURNAMENT,スマッシュコート プロトーナメント（欧美版 Smash Court Tennis Pro Tournament）,PS2,v2 (REF36 p137),原名漏词（英文名漏写Tennis，日版为片假名）,https://www.bandainamcoent.co.jp/cs/list/smashcourtpro/staff/main.html,高,确认错误
+CAL-09ec6f00adf9,激斗ADVANCE 金太郎的复仇,Gekido: Kintaro Revenge,Gekido Advance: Kintaro's Revenge,GBA,v2 (REF04 p31),原名漏词/所有格错误（漏Advance及's）,https://www.ign.com/games/gekido-advance-kintaros-revenge,高,确认错误
+CAL-6fa8f4d023f2,激斗ADVANCE 金太郎的复仇,Gekido: Kintaro's Revenge,Gekido Advance: Kintaro's Revenge,GBA,v2 (REF36 p159),原名漏词（漏Advance）,https://www.ign.com/games/gekido-advance-kintaros-revenge,高,确认错误
+CAL-5c2a6b76862a,东京异境,東京ザナドゥ,東亰ザナドゥ,PSV,v2 (REF32 p45),原名官方异体字错误（東京 -> 東亰）,https://www.falcom.co.jp/games-data/txana,高,确认错误
+CAL-fb7616e18af0,东京异景,東京ザナドゥ,東亰ザナドゥ,PSV,v2 (REF37 p186),原名官方异体字错误（東京 -> 東亰）,https://www.falcom.co.jp/games-data/txana,高,确认错误
+CAL-7f3c2ac41f91,小小大星球3,小小大星球3,LittleBigPlanet 3,PS3/PS4,v2 (REF31 p50),原名误填为中文,https://www.playstation.com/en-us/games/littlebigplanet-3/,高,确认错误
+CAL-9d4a208c4cd9,神鬼寓言,神鬼寓言,Fable,XBOX,v2 (REF36 p223),原名误填为中文,https://www.ign.com/games/fable-2004,高,确认错误
+CAL-5c7ac7a90ca2,茶茶丸忍法帐,じゃじゃ丸忍法帐,じゃじゃ丸忍法帳,FC,v2 (REF01 p145),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/JaJaMaru:_Ninp%C5%8D_Ch%C5%8D,高,确认错误
+CAL-e1f8a9429770,突击！垃圾坦克,突击!ポンコツタンク,突撃!ポンコツタンク,GB,v2 (REF01 p182),原名混入简体/非日标汉字,https://w.atwiki.jp/gcmatome/pages/9617.html,高,确认错误
+CAL-371163f09328,巴哈姆特战记,バハムート战记,バハムート戦記,MD,v2 (REF01 p185),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Bahamut_Senki,高,确认错误
+CAL-41a6cd1604fc,吞食天地Ⅱ诸葛孔明传,天地を喰らうⅡ諸葛孔明传,天地を喰らうII 諸葛孔明伝,FC,v2 (REF01 p187),原名混入简体/非日标汉字,https://hiroshimotomiya.fandom.com/ja/wiki/%E5%A4%A9%E5%9C%B0%E3%82%92%E5%96%B0%E3%82%89%E3%81%86II_%E8%AB%B8%E8%91%9B%E5%AD%94%E6%98%8E%E4%BC%9D,高,确认错误
+CAL-87639acfba1c,Parodius 从神话到喜剧,パロディウスだ!~神话からお笑いへ~,パロディウスだ! 〜神話からお笑いへ〜,GB,v2 (REF01 p187),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Parodius_(1990_video_game),高,确认错误
+CAL-a4efc993509e,游戏小主人莱克班传说,リトルマスターライクバーンの传说,リトルマスター ライクバーンの伝説,GB,v2 (REF01 p188),原名混入简体/非日标汉字,https://w.atwiki.jp/gcmatome/pages/8584.html,高,确认错误
+CAL-a8c38313a5ab,水管大作战,ゴルビーのパイプライン大作战,ゴルビーのパイプライン大作戦,FC,v2 (REF01 p188),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Gorby_no_Pipeline_Daisakusen,高,确认错误
+CAL-e7ace590879d,超级机器人大战,スーパーロボット大战,スーパーロボット大戦,GB,v2 (REF01 p188),原名混入简体/非日标汉字,https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E5%A4%A7%E6%88%A6,高,确认错误
+CAL-37feff5d682d,忍者龙剑传III 黄泉的方船,忍者龙剑传Ⅲ~黄泉の方船~,忍者龍剣伝III 黄泉の方船,FC,v2 (REF01 p192),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Ninja_Gaiden_III:_The_Ancient_Ship_of_Doom,高,确认错误
+CAL-1a5cd17f8b7c,圣剑传说最终幻想外传,圣剑传说～ Final Fantasy 外传～,聖剣伝説 〜ファイナルファンタジー外伝〜,GB,v2 (REF01 p193),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Final_Fantasy_Adventure,高,确认错误
+CAL-abd8d7744fe0,德古拉传说Ⅱ,ドラキュラ传说Ⅱ,ドラキュラ伝説II,GB,v2 (REF01 p194),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Castlevania_II:_Belmont%27s_Revenge,高,确认错误
+CAL-57a45b038236,战场之狼II,战场の狼Ⅱ,戦場の狼II,MD,v2 (REF01 p197),原名混入简体/非日标汉字,https://ja.wikipedia.org/wiki/%E6%88%A6%E5%A0%B4%E3%81%AE%E7%8B%BCII,高,确认错误
+CAL-cc23d59d0421,ONI2 隐忍传说,ONI2隠忍伝說,ONI II 隠忍伝説,GB,v2 (REF01 p207),原名混入简体/非日标汉字（說 U+8AAA -> 説 U+8AAC）,https://w.atwiki.jp/gcmatome/pages/528.html,高,确认错误
+CAL-fed100ec00ee,月花雾幻谭Torico,月花雾幻谭~TORICO~,月花霧幻譚〜TORICO〜,SS,v2 (REF01 p303),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Lunacy_(video_game),高,确认错误
+CAL-828820bc6dbb,魔牙灵,魔牙灵 Magatama,魔牙霊 -magatama-,XBOX,v2 (REF05 p46),原名混入简体/非日标汉字,https://xbox.fandom.com/wiki/Magatama,高,确认错误
+CAL-a3ae41b5df35,樱花大战 Episode 0 ～荒野的少女武士（中文版）,樱花大战 Episode 0 ～荒野的少女武士,サクラ大戦V EPISODE 0〜荒野のサムライ娘〜（中文版作 櫻花大戰V Episode 0 ～荒野的少女武士～）,PS2,v2 (REF06 p38),原名误填为中文（且漏写代数V）,https://sakurawars.fandom.com/wiki/Sakura_Wars_V_Episode_0,中,确认错误
+CAL-f9ca87ecb97c,机动战士高达 SEED 联合VS.扎夫特,机动战士高达SEED 联合VS.Z.A.F.T,機動戦士ガンダムSEED 連合vs.Z.A.F.T.,PS2,v2 (REF07 p51),原名混入简体/非日标汉字,https://ja.wikipedia.org/wiki/%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0SEED_%E9%80%A3%E5%90%88vs.Z.A.F.T.,高,确认错误
+CAL-245ccd21c108,限界凸骑 怪物卡片对决,限界凸骑 モンスターモンピース,限界凸騎 モンスターモンピース,PSV,v2 (REF29 p5),原名混入简体/非日标汉字,https://w.atwiki.jp/gcmatome/pages/3424.html,高,确认错误
+CAL-4018c3e0695c,魔法与科学的群奏活剧,とある魔术と科学の群奏活剧,とある魔術と科学の群奏活劇,PSP,v2 (REF29 p8),原名混入简体/非日标汉字,https://toaru-project.com/index_1_2/news/index01170000.html,高,确认错误
+CAL-de74cedcee64,Z/X 绝界的圣战,Z/X 绝界の圣战,Z/X 絶界の聖戦,PS3,v2 (REF29 p19),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Z/X,高,确认错误
+CAL-ad4b4eb191e9,魔女与百骑兵,魔女と百骑兵,魔女と百騎兵,PS3,v2 (REF29 p26),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/The_Witch_and_the_Hundred_Knight,高,确认错误
+CAL-38ee8ff971e0,AKB1/149 恋爱总选举,AKB1/149 恋爱总选举,AKB1/149 恋愛総選挙,PS3,v2 (REF29 p32),原名混入简体/非日标汉字,https://ja.wikipedia.org/wiki/AKB1/149_%E6%81%8B%E6%84%9B%E7%B7%8F%E9%81%B8%E6%8C%99,高,确认错误
+CAL-2e74ab639e4c,圣斗士星矢 勇士,圣斗士星矢 ブレイブ・ソルジャーズ,聖闘士星矢 ブレイブ・ソルジャーズ,PS3,v2 (REF29 p37),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Saint_Seiya:_Brave_Soldiers,高,确认错误
+CAL-039c4be8f531,假面骑士 旅行者战记,仮面ライダー トラベラーズ战记,仮面ライダー トラベラーズ戦記,3DS,v2 (REF29 p46),原名混入简体/非日标汉字,https://ja.wikipedia.org/wiki/%E4%BB%AE%E9%9D%A2%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC_%E3%83%88%E3%83%A9%E3%83%99%E3%83%A9%E3%83%BC%E3%82%BA%E6%88%A6%E8%A8%98,高,确认错误
+CAL-9dc943df8b4b,真·三国无双7 with 猛将传,真・三国无双7 with 猛将传,真・三國無双7 with 猛将伝,PS3/PS4/PSV,v2 (REF29 p47),原名混入简体/非日标汉字,https://ja.wikipedia.org/wiki/%E7%9C%9F%E3%83%BB%E4%B8%89%E5%9C%8B%E7%84%A1%E5%8F%8C7,高,确认错误
+CAL-e3210b4d5a87,信长的野望 创造,信长の野望・创造,信長の野望・創造,PS3,v2 (REF29 p49),原名混入简体/非日标汉字,https://ja.wikipedia.org/wiki/%E4%BF%A1%E9%95%B7%E3%81%AE%E9%87%8E%E6%9C%9B%E3%83%BB%E5%89%B5%E9%80%A0,高,确认错误
+CAL-64f5e3a4b762,战国BASARA4,战国BASARA4,戦国BASARA4,PS3,v2 (REF31 p16),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Sengoku_Basara_4,高,确认错误
+CAL-99a3d229dec0,月极兰子最漫长的一天,SHORT PEACE 月极兰子のいちばん长い日,SHORT PEACE 月極蘭子のいちばん長い日,PS3,v2 (REF31 p16),原名混入简体/非日标汉字,https://w.atwiki.jp/gcmatome/pages/9158.html,高,确认错误
+CAL-b9d0240a3d4a,机动战士高达 EXTREME VS. 完全爆发,机动战士ガンダム EXTREME VS. FULL BOOST,機動戦士ガンダム EXTREME VS. FULL BOOST,PS3,v2 (REF31 p17),原名混入简体/非日标汉字,https://ja.wikipedia.org/wiki/%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0_%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%A0%E3%83%90%E3%83%BC%E3%82%B5%E3%82%B9,高,确认错误
+CAL-35f191cf1d7a,如龙 维新,龙が如く 维新!,龍が如く 維新!,PS3/PS4,v2 (REF31 p19),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Like_a_Dragon:_Ishin!,高,确认错误
+CAL-0106afb32d89,机动战士高达 外传合集,机动战士ガンダム サイドストーリーズ,機動戦士ガンダム サイドストーリーズ,PS3,v2 (REF31 p30),原名混入简体/非日标汉字,https://w.atwiki.jp/gcmatome/pages/6170.html,高,确认错误
+CAL-4e7c275bfbb1,火影忍者 终极忍者风暴 变革,NARUTO－ナルト－疾风传 ナルティメットストームレボリューション,NARUTO -ナルト- 疾風伝 ナルティメットストームレボリューション,PS3/X360,v2 (REF31 p41),原名混入简体/非日标汉字,https://ja.wikipedia.org/wiki/NARUTO_-%E3%83%8A%E3%83%AB%E3%83%88-_(%E3%82%B2%E3%83%BC%E3%83%A0),高,确认错误
+CAL-23b12247fdff,神明与命运觉醒的交叉命题,神様と运命覚醒のクロステーゼ,神様と運命覚醒のクロステーゼ,PS3,v2 (REF31 p42),原名混入简体/非日标汉字,https://guidedfate.fandom.com/wiki/The_Awakened_Fate_Ultimatum,高,确认错误
+CAL-b5d0f2c56f15,英雄传说 闪之轨迹II,英雄传说 闪の轨迹II,英雄伝説 閃の軌跡II,PS3/PSV,v2 (REF31 p42),原名混入简体/非日标汉字,https://ja.wikipedia.org/wiki/%E8%8B%B1%E9%9B%84%E4%BC%9D%E8%AA%AC_%E9%96%83%E3%81%AE%E8%BB%8C%E8%B7%A1,高,确认错误
+CAL-2595c0e543a7,电击文库 格斗巅峰,电击文库 FIGHTING CLIMAX,電撃文庫 FIGHTING CLIMAX,PS3/PSV,v2 (REF31 p49),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Dengeki_Bunko:_Fighting_Climax,高,确认错误
+CAL-772e66ca78f5,战国无双4-II,战国无双4-II,戦国無双4-II,PS3/PS4/PSV,v2 (REF32 p23),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Samurai_Warriors_4,高,确认错误
+CAL-e1951af6abce,夏色高校 青春白皮书,夏色ハイスクル★青春白书(略),夏色ハイスクル★青春白書(略),PS3/PS4,v2 (REF32 p34),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Natsuiro_High_School:_Seishun_Hakusho,高,确认错误
+CAL-44202ec6ce2b,电击文库 战斗巅峰 再燃,电击文库 FIGHTING CLIMAX IGNITION,電撃文庫 FIGHTING CLIMAX IGNITION,PS3/PS4/PSV,v2 (REF32 p58),原名混入简体/非日标汉字,https://climax.sega.jp/,高,确认错误
+CAL-1545d48d4518,阿兰多拉2,アランドラ2 魔进化の谜,アランドラ2 魔進化の謎,PS,v2 (REF36 p82),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Alundra_2,高,确认错误
+CAL-71e7e646ee0c,魔剑X,魔剑X,魔剣X,DC,v2 (REF36 p82),原名混入简体/非日标汉字,https://en.wikipedia.org/wiki/Maken_X,高,确认错误
+CAL-af396b071d5c,.hack//侵食污染 Vol.3,.hack//侵食污染 Vol.3,.hack//侵食汚染 Vol.3,PS2,v2 (REF36 p164),原名混入简体/非日标汉字,https://dothack.fandom.com/wiki/OUTBREAK,高,确认错误
+CAL-059dee575cb1,XIGO 骰子热爆,XIGO 骰子热爆,XIゴ（亚版作 XI [sái]: XI-Go 骰子熱爆）,PS2,v2 (REF36 p166),原名误填为中文,https://w.atwiki.jp/gcmatome/pages/5130.html,高,确认错误
+CAL-7c3412fdddc9,樱大战V Episode 0 荒野的少女武士,樱花大战 V Episode 0 荒野的少女武士,サクラ大戦V EPISODE 0〜荒野のサムライ娘〜,PS2,v2 (REF36 p221),原名误填为中文,https://sakurawars.fandom.com/wiki/Sakura_Wars_V_Episode_0,高,确认错误
+CAL-46ba1ec421ea,三国志大战DS,三国志大战DS,三国志大戦DS,NDS,v2 (REF36 p304),原名混入简体/非日标汉字,https://ja.wikipedia.org/wiki/%E4%B8%89%E5%9B%BD%E5%BF%97%E5%A4%A7%E6%88%A6,高,确认错误
+CAL-37b6922636f2,Der 梦幻模拟战,デアラングリッサー,デア ラングリッサー（平台应为 SFC，非 NEOGEO）,NEOGEO,v2 (REF01 p279),平台错误（1995-06-30 SFC发售，后续移植PC-FX/PS/SS，从未发售NEOGEO版）,https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B3%E3%82%B0%E3%83%AA%E3%83%83%E3%82%B5%E3%83%BCII,高,确认错误
+CAL-d3c3a56917b3,R-TYPE II,R-TYPE II,R-TYPE II（平台应为 PCE，非 FC）,FC,v2 (REF01 p133),平台错误（1988年PC Engine HuCard发售，从未发售FC版）,https://en.wikipedia.org/wiki/R-Type,高,确认错误
+CAL-13a64e99d820,星际悍将2,Star Gladiator 2: Nightmare of Bilsten,Star Gladiator 2: Nightmare of Bilstein,DC,v2 (REF38 p57),原名拼写错误（Bilsten -> Bilstein）,https://gamefaqs.gamespot.com/arcade/564849-plasma-sword-nightmare-of-bilstein/faqs/275,高,确认错误
+CAL-9ef40fdddfa3,GT赛车概念版 2001 东京,GRANT TURISMO Concept 2001 TOKYO,Gran Turismo Concept 2001 Tokyo,PS2,v2 (REF04 p4),原名拼写错误（GRANT -> Gran）,https://en.wikipedia.org/wiki/Gran_Turismo_Concept,高,确认错误
+CAL-fc88b0ba13f8,罪恶装备X ADVANCE EDITION,GUILTY GEAR ADVANCE EDITION,Guilty Gear X: Advance Edition,GBA,v2 (REF04 p4),原名漏词（漏写 X）,https://en.wikipedia.org/wiki/Guilty_Gear_X,高,确认错误
+CAL-fd1e08471d4b,迷宫探索者2 王立魔法图书馆与魔物的封印,ダンジョントラベラー2 王立図書館とマモノの封印,ダンジョントラベラーズ2 王立図書館とマモノの封印,PSP,v2 (REF29 p15),原名漏假名（漏写 ズ）,https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%88%E3%83%A9%E3%83%99%E3%83%A9%E3%83%BC%E3%82%BA2_%E7%8E%8B%E7%AB%8B%E5%9B%B3%E6%9B%B8%E9%A4%A8%E3%81%A8%E3%83%9E%E3%83%A2%E3%83%8E%E3%81%AE%E5%B0%81%E5%8D%B0,高,确认错误
+CAL-73d32f0b1c2f,右脑达人 爽解！找碴博物馆2,右脳達人 爽解！まちがいミュージアム2,右脳の達人 爽解！まちがいミュージアム2,NDS,v2 (REF11 p10),原名漏假名（漏写 の）,https://www.bandainamco.co.jp/releases/images/3/36768.pdf,高,确认错误
+CAL-bc12fc5bf36f,快打旋风 适者生存,Final Fight X Streetwise,Final Fight: Streetwise,PS2,v2 (REF36 p277),原名符号/多字错误（多出 X，应为冒号 Final Fight: Streetwise）,https://en.wikipedia.org/wiki/Final_Fight:_Streetwise,高,确认错误

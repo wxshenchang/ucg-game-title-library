@@ -1,0 +1,33 @@
+{
+  "generated_date": "2026-12-29",
+  "v4_baseline_sha256": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789",
+  "v4_sha256_actual_before": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789",
+  "v5_db_sha256": "7b4f3b7bed1aa3b587df169637de957e90d2e0e3ff0e2296ee98af2e413e7640",
+  "v5_all_records": 9760,
+  "v5_primary_active": 9744,
+  "v5_excluded_records": 16,
+  "excluded_by_type": {
+    "cancelled_no_release": 1,
+    "duplicate_merged": 15
+  },
+  "v5_work_platforms": 6298,
+  "original_overrides": 173,
+  "platform_overrides": 11,
+  "work_key_migrations": 53,
+  "year_facts": 6,
+  "notes": 87,
+  "audit_rows": 235,
+  "audit_confirmed": 227,
+  "audit_pending": 5,
+  "audit_suggested": 3,
+  "evidence_status_counts": {
+    "verified_live_title": 94,
+    "verified_recovered_title": 87,
+    "verified_evidence_page_accessible": 25,
+    "verified_bbox_overlap": 15,
+    "verified_wikidata_fallback": 6
+  },
+  "effective_missing": 1,
+  "effective_covered": 9743,
+  "final_note": "Updated after P1/P2 apply; see v5-counts.json for final counts."
+}

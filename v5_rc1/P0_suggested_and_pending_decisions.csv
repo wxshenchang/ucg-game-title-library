@@ -1,0 +1,9 @@
+﻿record_id,title_zh_csv,conclusion,error_type,clean_original,note_text,decision,evidence_status,evidence_url
+CAL-6a8c06cbfce6,龙珠Z 传奇,疑似错误（待核原刊）,疑似名称不符（2005年PS2无Legend，疑似Sagas，待核原刊）,Dragon Ball Z: Sagas,（待目视核对原刊 REF36 p244 后最终定性）,manual_scan_hold,manual_scan_hold,
+CAL-19372cb903e4,星之海洋5 忠诚与背叛,疑似错误（建议规范）,疑似日欧美原名混拼（建议按日版或欧美版统一规范）,スターオーシャン5 -Integrity and Faithlessness-,（日版）或 STAR OCEAN: Integrity and Faithlessness（欧美版不含5）,suggested_accepted,not_required_suggested,https://www.jp.square-enix.com/so5/
+CAL-64697058ec74,魔洞战记川勇士之旅,疑似错误（待核原刊）,疑似中文名OCR错字（待核原刊）,原名正确；中文名“川”疑似罗马数字Ⅲ的OCR错字，需依据原刊 REF01 p132 页面定性,,manual_scan_hold,manual_scan_hold,
+CAL-fcc28c69595c,梦幻之星川时之继承者,疑似错误（待核原刊）,疑似中文名OCR错字（待核原刊）,原名正确；中文名“川”疑似罗马数字Ⅲ的OCR错字，需依据原刊 REF01 p165 页面定性,,manual_scan_hold,manual_scan_hold,
+CAL-c58e7bf60150,口袋妖怪蓝红宝石·红宝石,疑似错误（待核原刊）,疑似中文名OCR错字（待核原刊）,原名正确；中文名“蓝红宝石·红宝石”疑似OCR或原刊排版错字，需依据原刊 REF04 p34 页面定性,,manual_scan_hold,manual_scan_hold,
+CAL-66fdfd1b9b6c,ICO 古堡谜踪,疑似错误（建议规范）,发售年份/地区版本偏差,ICO,（核实国行PS2版发售日：2003-12-20，原刊录为2004-01-01）,suggested_accepted,not_required_suggested,https://www.famitsu.com/news/202112/06243009.html
+CAL-d8195aac0d2e,亚克传承 精灵之黄昏,疑似错误（建议规范）,原名日英混拼不规范,アークザラッド 精霊の黄昏,,suggested_accepted,not_required_suggested,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%82%AF%E3%82%B6%E3%83%A9%E3%83%83%E3%83%89
+CAL-622582f1a1cd,三年级2班金八老师 屹立在传说的讲台前！,疑似错误（待核原刊）,中文名疑似OCR错字（待核原刊）,3年B組金八先生 伝説の教壇に立て！,（原名无误；中文名“2班”疑为B→2 OCR错字，待核原刊REF36 p213）,manual_scan_hold,manual_scan_hold,

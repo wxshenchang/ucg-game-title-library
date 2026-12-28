@@ -1,0 +1,125 @@
+{
+  "all_passed": true,
+  "passed": 20,
+  "total": 20,
+  "checks": [
+    {
+      "check": "v4_baseline_unchanged_sha256",
+      "ok": true,
+      "detail": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789"
+    },
+    {
+      "check": "v5_integrity_check_ok",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "check": "v5_foreign_key_check_zero",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "check": "v4_v3_tables_preserved_inside_v5_copy",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "title_zh_zero_changes_vs_v4_all_9760",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "check": "active_9744_excluded_16_all_9760",
+      "ok": true,
+      "detail": "(9744, 16, 9760)"
+    },
+    {
+      "check": "only_missing_original_CAL_dfa4cab0c8bc_ambiguous_hold_and_multi_sku_tag",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "check": "p0_diff_report_227_all_closed",
+      "ok": true,
+      "detail": "Counter({'closed': 210, 'closed_canonical_retained': 17})"
+    },
+    {
+      "check": "manual_scan_rows_6_present_and_pending_5_frozen_title_zh_unchanged",
+      "ok": true,
+      "detail": "(6, [])"
+    },
+    {
+      "check": "kana_or_latin_mixed_non_cp932_simplified_zero",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "roman_numeral_broken_space_zero",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "REF36_same_page_overlapping_bbox_duplicate_zero",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cancelled_or_exclusive_mismatch_platform_errors_zero",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "MightyNo9_3DS_excluded_SD_Gundam_TMNT2007_no_PS3",
+      "ok": true,
+      "detail": "('excluded_cancelled', 'PS4/PSV', 'NDS/PSP/X360', 'X360')"
+    },
+    {
+      "check": "work_key_migration_53_rows_17_groups",
+      "ok": true,
+      "detail": "(53, 17)"
+    },
+    {
+      "check": "candidate_disposition_197_all_rows",
+      "ok": true,
+      "detail": "197"
+    },
+    {
+      "check": "unmatched_review_actual_rows_and_no_false_zero_claim",
+      "ok": true,
+      "detail": "2831"
+    },
+    {
+      "check": "year_gap_review_1066_rows_82_filled_984_not_printed",
+      "ok": true,
+      "detail": "(1066, Counter({'not_printed_in_source': 984, 'filled_from_date_as_printed': 82}))"
+    },
+    {
+      "check": "p0_evidence_verification_227_no_failed",
+      "ok": true,
+      "detail": "{'verified_live_title': 94, 'verified_evidence_page_accessible': 25, 'verified_recovered_title': 87, 'verified_wikidata_fallback': 6, 'verified_bbox_overlap': 15}"
+    },
+    {
+      "check": "v4_master_sha_unchanged_constant",
+      "ok": true,
+      "detail": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789"
+    }
+  ],
+  "counts": {
+    "active": 9744,
+    "excluded": 16,
+    "all_records": 9760,
+    "missing_effective": 1,
+    "evidence_status": {
+      "verified_live_title": 94,
+      "verified_evidence_page_accessible": 25,
+      "verified_recovered_title": 87,
+      "verified_wikidata_fallback": 6,
+      "verified_bbox_overlap": 15
+    },
+    "manual_scan_rows": 6,
+    "p0_rows": 227,
+    "candidate_dispositions": 197,
+    "unmatched_rows": 2831,
+    "year_gap_rows": 1066
+  }
+}

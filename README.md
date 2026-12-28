@@ -10,3 +10,9 @@
 数据库 SHA-256：`E5D83359C66F77FFAC23C6BFCB3134AD149E93FAB970E5C0E1C64A4460348789`。
 
 所有正式条目、辅助证据、复核报告及完整查询脚本均保留。原数据库因 GitHub 单文件限制以无损 ZIP 形式存储。原始 PDF、历史工程、中间文件不在本仓库。
+
+
+## v5_rc1 整改候选（分支 v5-rc1-remediation）
+
+- v5 整改候选与审计产物见 `v5_rc1/`，说明见 `v5_rc1/README.md`，回滚见 `v5_rc1/ROLLBACK.md`。
+- v4 主库未改动；Wikidata 参考库见 `reference/wikidata_console_games_28951.csv`。

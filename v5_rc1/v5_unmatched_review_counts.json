@@ -1,0 +1,20 @@
+{
+  "actual_unmatched_count": 2831,
+  "conclusions": {
+    "no_issue_found_semantic_translation": 2443,
+    "hold_unverified": 388
+  },
+  "risk_flags": {
+    "title_latin_absent_in_original": 115,
+    "title_equals_original": 64,
+    "original_may_contain_simplified": 68,
+    "title_number_absent_in_original": 42,
+    "numeric_serial_mismatch": 14,
+    "latin_token_mismatch": 77,
+    "numeric_serial_mismatch,title_latin_absent_in_original": 1,
+    "title_number_absent_in_original,title_latin_absent_in_original": 2,
+    "title_latin_absent_in_original,original_may_contain_simplified": 3,
+    "latin_token_mismatch,original_may_contain_simplified": 1,
+    "title_number_absent_in_original,original_may_contain_simplified": 1
+  }
+}

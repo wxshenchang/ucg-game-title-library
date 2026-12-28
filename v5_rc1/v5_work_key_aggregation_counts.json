@@ -1,0 +1,9 @@
+{
+  "works_scanned": 6298,
+  "trigger_rows": 469,
+  "triggers": {
+    "year_span_ge_6_non_port_manual_review": 53,
+    "normalized_original_title_inconsistency": 442,
+    "chinese_title_variant_original_consistent_info": 6
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "generated_date": "2026-12-29",
+  "v4_baseline_sha256": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789",
+  "v4_baseline_unchanged": true,
+  "v5_db_sha256": "7b4f3b7bed1aa3b587df169637de957e90d2e0e3ff0e2296ee98af2e413e7640",
+  "v5_all_records": 9760,
+  "v5_primary_active": 9744,
+  "v5_excluded_total": 16,
+  "v5_excluded_by_type": {
+    "cancelled_no_release": 1,
+    "duplicate_merged": 15
+  },
+  "effective_missing_active": 1,
+  "effective_covered_active": 9743,
+  "p0_audit_rows": {
+    "total": 235,
+    "confirmed": 227,
+    "pending_manual": 5,
+    "suggested": 3
+  },
+  "p0_diff_report": {
+    "total": 227,
+    "closed": 227,
+    "closed_canonical_retained": 17,
+    "no_change": 0
+  },
+  "p0_field_diff_rows": 285,
+  "p0_evidence_status": {
+    "verified_bbox_overlap": 15,
+    "verified_evidence_page_accessible": 25,
+    "verified_live_title": 94,
+    "verified_recovered_title": 87,
+    "verified_wikidata_fallback": 6
+  },
+  "manual_scan_review_rows": 6,
+  "original_overrides_total": 205,
+  "original_overrides_by_batch": {
+    "V5_P0_confirmed": 165,
+    "V5_P1_candidate_fix": 32,
+    "V5_P0_inheritance_sync": 6,
+    "V5_P0_suggested": 2
+  },
+  "platform_overrides": 11,
+  "work_key_migrations": {
+    "rows": 53,
+    "groups": 17,
+    "changed_rows": 31
+  },
+  "year_facts": 6,
+  "record_notes": 87,
+  "candidate_dispositions": {
+    "same_form_legal_keep": 71,
+    "fixed_official_japanese_from_wikidata": 32,
+    "hold_unverified": 15,
+    "not_duplicate_keep": 48,
+    "official_chinese_version_keep": 27,
+    "resolved_by_P0": 3,
+    "hold_unverified_non_cp932": 1
+  },
+  "unmatched_review": {
+    "actual_unmatched_count": 2831,
+    "conclusions": {
+      "no_issue_found_semantic_translation": 2443,
+      "hold_unverified": 388
+    },
+    "risk_flags": {
+      "title_latin_absent_in_original": 115,
+      "title_equals_original": 64,
+      "original_may_contain_simplified": 68,
+      "title_number_absent_in_original": 42,
+      "numeric_serial_mismatch": 14,
+      "latin_token_mismatch": 77,
+      "numeric_serial_mismatch,title_latin_absent_in_original": 1,
+      "title_number_absent_in_original,title_latin_absent_in_original": 2,
+      "title_latin_absent_in_original,original_may_contain_simplified": 3,
+      "latin_token_mismatch,original_may_contain_simplified": 1,
+      "title_number_absent_in_original,original_may_contain_simplified": 1
+    }
+  },
+  "year_gap_review": {
+    "rows": 1066,
+    "filled_from_date_as_printed": 82,
+    "not_printed_in_source": 984,
+    "note": "brief says 817 but actual v4 missing year rows = 1066; code reads actual 1066"
+  },
+  "work_key_aggregation_audit": {
+    "works_scanned": 6298,
+    "trigger_rows": 469,
+    "triggers": {
+      "year_span_ge_6_non_port_manual_review": 53,
+      "normalized_original_title_inconsistency": 442,
+      "chinese_title_variant_original_consistent_info": 6
+    }
+  },
+  "regression_report": {
+    "passed": 20,
+    "total": 20,
+    "all_passed": true
+  },
+  "validation_report": {
+    "total_checks": 23,
+    "passed": 23,
+    "failed": 0,
+    "cli_tests_passed": 13,
+    "cli_tests_total": 13,
+    "all_passed": true
+  }
+}

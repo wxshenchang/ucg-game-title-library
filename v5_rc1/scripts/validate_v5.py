@@ -1,0 +1,135 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""v5_rc1 final validation: baseline immutability, overlays, counts, reports, regression, CLI tests."""
+import argparse, csv, hashlib, json, os, sqlite3, subprocess, sys
+from collections import Counter
+HERE=os.path.dirname(os.path.abspath(__file__)); V5_DIR=os.path.dirname(HERE); REPO=os.path.dirname(V5_DIR)
+DB=os.path.join(V5_DIR,'ucg_v5_rc1.sqlite')
+V4=r'E:\ai\前田寻之\UCG-游戏译名库-最终交付-v4\ucg_v4_candidates.sqlite'
+V4_SHA='e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789'
+
+def sha(p):
+    h=hashlib.sha256(); h.update(open(p,'rb').read()); return h.hexdigest()
+def main():
+    ck=[]
+    def add(name,ok,detail=''): ck.append({'name':name,'ok':bool(ok),'detail':str(detail)})
+    add('v4_baseline_sha256_unchanged', sha(V4)==V4_SHA, sha(V4))
+    db=sqlite3.connect(DB); db.row_factory=sqlite3.Row
+    try:
+        add('v5_db_integrity_ok', db.execute('PRAGMA integrity_check').fetchone()[0]=='ok', db.execute('PRAGMA integrity_check').fetchone()[0])
+        add('v5_fk_zero', len(db.execute('PRAGMA foreign_key_check').fetchall())==0, len(db.execute('PRAGMA foreign_key_check').fetchall()))
+        def cnt(q): return db.execute(q).fetchone()[0]
+        add('v5_counts_9760_9744_16_missing1', (cnt('SELECT COUNT(*) FROM v5_all_records_search'),cnt('SELECT COUNT(*) FROM v5_primary_search'),cnt('SELECT COUNT(*) FROM v5_excluded_records'),cnt("SELECT COUNT(*) FROM v5_primary_search WHERE effective_original_title=''"))==(9760,9744,16,1), (cnt('SELECT COUNT(*) FROM v5_primary_search'),cnt('SELECT COUNT(*) FROM v5_excluded_records')))
+        add('v5_audit_235_227_5_3', (cnt('SELECT COUNT(*) FROM v5_audit_rows'),cnt("SELECT COUNT(*) FROM v5_audit_rows WHERE conclusion='确认错误'"),cnt("SELECT COUNT(*) FROM v5_audit_rows WHERE conclusion='疑似错误（待核原刊）'"),cnt("SELECT COUNT(*) FROM v5_audit_rows WHERE conclusion='疑似错误（建议规范）'"))==(235,227,5,3), cnt('SELECT COUNT(*) FROM v5_audit_rows'))
+        # P0 diff report
+        p0=list(csv.DictReader(open(os.path.join(V5_DIR,'P0_diff_report.csv'),encoding='utf-8-sig',newline='')))
+        add('P0_diff_report_227_all_closed', len(p0)==227 and all(r['status'].startswith('closed') for r in p0), Counter(r['status'] for r in p0))
+        pf=list(csv.DictReader(open(os.path.join(V5_DIR,'P0_field_diff.csv'),encoding='utf-8-sig',newline='')))
+        add('P0_field_diff_present_285', len(pf)==285, len(pf))
+        # evidence verified 227
+        ev=Counter(r[0] for r in db.execute('SELECT validation_status FROM v5_evidence_verification'))
+        add('evidence_verification_227_all_verified', sum(ev.values())==227 and not any(k.startswith('fetch_failed') or k=='no_evidence_url' for k in ev), dict(ev))
+        # manual scan
+        man=list(csv.DictReader(open(os.path.join(V5_DIR,'manual_scan_review.csv'),encoding='utf-8-sig',newline='')))
+        add('manual_scan_review_6_rows_redline', len(man)==6 and {r['record_id'] for r in man}=={'CAL-6a8c06cbfce6','CAL-64697058ec74','CAL-fcc28c69595c','CAL-c58e7bf60150','CAL-622582f1a1cd','CAL-0812e84d8102'}, [r['record_id'] for r in man])
+        # dfa hold
+        dfa=db.execute("SELECT effective_original_title,v5_record_status,v5_record_status,v5_note FROM v5_all_records_search WHERE record_id='CAL-dfa4cab0c8bc'").fetchone()
+        tags=db.execute("SELECT tags FROM v5_record_notes WHERE record_id='CAL-dfa4cab0c8bc'").fetchone()
+        add('CAL_dfa4cab0c8bc_empty_ambiguous_hold_multi_sku', dfa and dfa['effective_original_title']=='' and 'multi_sku_combined_entry' in ((tags['tags'] if tags else '') or ''), dict(dfa) if dfa else None)
+        # title_zh unchanged
+        tz=cnt("SELECT COUNT(*) FROM v5_all_records_search v JOIN v4_primary_search b ON b.record_id=v.record_id WHERE v.title_zh!=b.title_zh")
+        add('title_zh_zero_changes', tz==0, tz)
+        # P1 dispositions
+        disp=list(csv.DictReader(open(os.path.join(V5_DIR,'candidates_197_disposition.csv'),encoding='utf-8-sig',newline='')))
+        dc=Counter(r['disposition'] for r in disp)
+        add('candidates_197_all_and_fixed32', len(disp)==197 and dc['fixed_official_japanese_from_wikidata']==32, dict(dc))
+        # unmatched, year, work key, regression
+        un=list(csv.DictReader(open(os.path.join(V5_DIR,'unmatched_499_review.csv'),encoding='utf-8-sig',newline='')))
+        add('unmatched_review_actual_2831', len(un)==2831, len(un))
+        yg=list(csv.DictReader(open(os.path.join(V5_DIR,'v5_year_gap_review.csv'),encoding='utf-8-sig',newline='')))
+        add('year_gap_1066_82_984', len(yg)==1066 and sum(1 for x in yg if x['status']=='filled_from_date_as_printed')==82, Counter(x['status'] for x in yg))
+        wkm=list(csv.DictReader(open(os.path.join(V5_DIR,'v5_work_key_migrations.csv'),encoding='utf-8-sig',newline='')))
+        add('work_key_splits_53_rows_17_groups_31_changed', len(wkm)==53 and len({r['group_id'] for r in wkm})==17 and sum(1 for r in wkm if r['old_work_key']!=r['new_work_key'])==31, (len(wkm),len({r['group_id'] for r in wkm}),sum(1 for r in wkm if r['old_work_key']!=r['new_work_key'])))
+        wka=list(csv.DictReader(open(os.path.join(V5_DIR,'v5_work_key_aggregation_audit.csv'),encoding='utf-8-sig',newline='')))
+        add('work_key_aggregation_audit_469_triggers', len(wka)==469, len(wka))
+        reg=json.load(open(os.path.join(V5_DIR,'v5_regression_report.json'),encoding='utf-8'))
+        add('regression_all_pass', reg['all_passed'] and reg['passed']==reg['total'], (reg['passed'],reg['total']))
+        # P1 override URLs direct
+        p1bad=[r[0] for r in db.execute("SELECT record_id FROM v5_original_overrides WHERE batch_id='V5_P1_candidate_fix' AND (evidence_url NOT LIKE 'https://www.wikidata.org/wiki/Q%' OR new_original='')")]
+        add('P1_32_overrides_have_wikidata_url', cnt("SELECT COUNT(*) FROM v5_original_overrides WHERE batch_id='V5_P1_candidate_fix'")==32 and not p1bad, p1bad[:5])
+        # P0 source propagation check
+        src=db.execute("SELECT COUNT(*) FROM v5_original_overrides WHERE batch_id='V5_P0_inheritance_sync'").fetchone()[0]
+        add('P0_inherited_source_sync_6', src==6, src)
+        # layered auxiliary preserved
+        add('layers_preserved_primary_aux_unknown', cnt('SELECT COUNT(*) FROM v_auxiliary_search')==31696 and cnt('SELECT COUNT(*) FROM v_unknown_search')==458, (cnt('SELECT COUNT(*) FROM v_auxiliary_search'),cnt('SELECT COUNT(*) FROM v_unknown_search')))
+        # check no active wrong platforms specific
+        spec={'CAL-88be2371243b':'PS4/PSV','CAL-72eaaf9f9bbc':'NDS/PSP/X360','CAL-6ef0ce81da3a':'X360','CAL-9eb66120d449':'MD','CAL-44ee0be401e9':'N64','CAL-06f0a6560b62':'NGC','CAL-e156293ed0a3':'NGC','CAL-2e65d4885712':'PS','CAL-37b6922636f2':'SFC','CAL-d3c3a56917b3':'PCE'}
+        badp=[(rid,db.execute('SELECT platform_printed FROM v5_primary_search WHERE record_id=?',(rid,)).fetchone()) for rid,exp in spec.items() if (db.execute('SELECT platform_printed FROM v5_primary_search WHERE record_id=?',(rid,)).fetchone() or [''])[0]!=exp]
+        add('platform_exclusive_fixes_10_applied', not badp, badp)
+        add('mighty_no9_3ds_excluded', db.execute("SELECT v5_record_status FROM v5_all_records_search WHERE record_id='CAL-a3b51063386b'").fetchone()[0]!='active', '')
+    finally:
+        db.close()
+    # CLI tests
+    tests=[]
+    def cli(*a):
+        p=subprocess.run([sys.executable,'-B',os.path.join(V5_DIR,'query_v5.py'),*a],cwd=V5_DIR,capture_output=True,text=True,encoding='utf-8',errors='replace')
+        if p.returncode!=0: raise RuntimeError(f'{a} rc={p.returncode}: {p.stderr[:200]}')
+        return json.loads(p.stdout)
+    def addt(name,ok,detail=''): tests.append({'test':name,'ok':bool(ok),'detail':str(detail)})
+    try:
+        r=cli('primary','铁拳6','--platform','街机','--limit','0','--json')
+        hit=[x for x in r['results'] if x['record_id']=='CAL-eb462f920cdf']
+        addt('primary_铁拳6_街机_TEKKEN_6', r['total_records']==1 and hit and hit[0]['effective_original_title']=='TEKKEN 6' and hit[0]['v4_original_status']=='verified_fill_official', f"total={r['total_records']}")
+        r=cli('primary','--original-filter','v5_filled','--limit','0','--json')
+        addt('primary_filter_v5_filled_205', r['total_records']==205 and all(x['effective_original_source']=='v5_remediation' for x in r['results']), f"total={r['total_records']}")
+        r=cli('primary','--original-filter','missing','--limit','0','--json')
+        addt('primary_filter_missing_1_dfa4', r['total_records']==1 and r['results'][0]['record_id']=='CAL-dfa4cab0c8bc', f"total={r['total_records']}")
+        r=cli('gaps','--json')
+        addt('gaps_1_dfa4', r['total']==1 and r['results'][0]['record_id']=='CAL-dfa4cab0c8bc', f"total={r['total']}")
+        r=cli('primary','捉猴啦！2','--platform','PS2','--limit','0','--json')
+        hits={x['record_id']:x for x in r['results']}
+        addt('P0_inherited_sync_捉猴啦_all_sarugetchu2', all(x in hits and hits[x]['effective_original_title']=='サルゲッチュ2' for x in ['CAL-1d5a77ed3f29','CAL-22feaa4f34fe','CAL-ac4cce47c562','CAL-4cd63bd3507c']), f"total={r['total_records']}")
+        r=cli('primary','SD高达G世纪 创世纪','--platform','PSV','--limit','0','--json')
+        hit=[x for x in r['results'] if x['record_id']=='CAL-88be2371243b']
+        addt('P0_SD高达_platform_PS4_PSV', hit and hit[0]['platform_printed']=='PS4/PSV' and 'PS3' not in hit[0]['platform_printed'], f"hits={len(hit)}")
+        r=cli('primary','神威9号','--platform','3DS','--limit','0','--json')
+        addt('cancelled_MightyNo9_3DS_not_in_primary', r['total_records']==0, f"total={r['total_records']}")
+        r=cli('primary','妖怪俱乐部','--platform','FC','--limit','0','--json')
+        hit=[x for x in r['results'] if x['record_id']=='CAL-6cdb6290d14c']
+        addt('P1_妖怪俱乐部_妖怪倶楽部', hit and hit[0]['effective_original_title']=='妖怪倶楽部' and hit[0]['v5_original_source_type']=='v5_candidate_fix_wikidata', f"hits={len(hit)}")
+        r=cli('primary','魔方终止符','--platform','PSV','--limit','0','--json')
+        hit=[x for x in r['results'] if x['record_id']=='CAL-1e6d6ceb7679']
+        addt('v4_魔方终止符_PeriodCube_preserved', hit and hit[0]['effective_original_title']=='ピリオドキューブ ～鳥籠のアマデウス～', f"hits={len(hit)}")
+        r=cli('primary','巫师3 狂猎','--platform','PS3','--limit','0','--json')
+        addt('layers_witch3_PS3_zero_primary_aux_hint', r['total_records']==0 and r['auxiliary_hints']['by_type'].get('index_or_toc_entry',0)>=1, f"total={r['total_records']}")
+        r=cli('stats','--json')
+        pc=r['platform_original_coverage']
+        addt('stats_platform_active_sums_9744_rem1', sum(x['primary_records'] for x in pc)==9744 and sum(x['remaining_missing'] for x in pc)==1, f"sum={sum(x['primary_records'] for x in pc)}")
+        r=cli('primary','--original-filter','v2_original','--limit','0','--json')
+        addt('primary_filter_v2_original_9493', r['total_records']==9493, f"total={r['total_records']}")
+        r=cli('primary','--original-filter','v3_filled','--limit','0','--json')
+        addt('primary_filter_v3_filled_139', r['total_records']==139, f"total={r['total_records']}")
+    except Exception as e:
+        addt('cli_runtime',False,str(e))
+    add('v5_cli_tests_all_pass', all(t['ok'] for t in tests) and len(tests)>=12, f"passed={sum(t['ok'] for t in tests)}/{len(tests)} failed={[t['test'] for t in tests if not t['ok']]}")
+    failed=[x for x in ck if not x['ok']]
+    summary={'total_checks':len(ck),'passed':len(ck)-len(failed),'failed':len(failed),'cli_tests_passed':sum(t['ok'] for t in tests),'cli_tests_total':len(tests),'all_passed':not failed}
+    report={'v5':'UCG-v5_rc1','summary':summary,'v4_sha256':V4_SHA,'v5_db_sha256':sha(DB),'checks':ck,'query_tests':tests}
+    open(os.path.join(V5_DIR,'v5_validation_report.json'),'w',encoding='utf-8').write(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+    md=['# UCG v5_rc1 验证报告','',f"- 检查: {summary['passed']}/{summary['total_checks']} 通过，失败 {summary['failed']}",f"- CLI 测试: {summary['cli_tests_passed']}/{summary['cli_tests_total']} 通过",f"- v4 基线 SHA-256: `{V4_SHA}`",f"- v5 库 SHA-256: `{sha(DB)}`",'','| 检查 | 结果 | 详情 |','|---|---|---|']
+    for x in ck:
+        d=x['detail'].replace('|','\\|').replace('\n',' ')
+        if len(d)>320: d=d[:317]+'...'
+        md.append(f"| `{x['name']}` | {'PASS' if x['ok'] else 'FAIL'} | {d} |")
+    md.append('\n| CLI 测试 | 结果 | 详情 |\n|---|---|---|')
+    for t in tests:
+        d=t['detail'].replace('|','\\|').replace('\n',' ')
+        if len(d)>260: d=d[:257]+'...'
+        md.append(f"| `{t['test']}` | {'PASS' if t['ok'] else 'FAIL'} | {d} |")
+    open(os.path.join(V5_DIR,'v5_validation_report.md'),'w',encoding='utf-8').write('\n'.join(md)+'\n')
+    print(f"V5 QA: {summary['passed']}/{summary['total_checks']} PASS | CLI {summary['cli_tests_passed']}/{summary['cli_tests_total']}")
+    if failed:
+        for x in failed: print('FAIL',x['name'],x['detail'])
+    else: print('ALL CHECKS PASSED')
+    return 0 if not failed else 1
+if __name__=='__main__': raise SystemExit(main())
