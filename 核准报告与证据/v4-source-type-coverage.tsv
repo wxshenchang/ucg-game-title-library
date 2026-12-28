@@ -1,0 +1,8 @@
+source_type	batch_id	records	filled	held
+reliable_public_db_bangumi	V4_B3_bangumi_public_db	72	72	0
+publisher_official	V4_B2_official_public_pages	25	25	0
+reliable_press	V4_B4_reliable_press	7	7	0
+publisher_official	V4_B1_named_official	6	6	0
+platform_store_official	V4_B2_official_public_pages	1	1	0
+reliable_public_db_indienova	V4_B4_reliable_public_db	1	1	0
+	V4_B5_hold_combined_versions	1	0	1

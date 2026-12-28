@@ -1,0 +1,6 @@
+batch_id	scope	records	source_type	sources	rule
+V4_B1_named_official	用户点名优先核验的4案（ICO PS2 / 东京异境 PSV / 铁拳6 街机 / 脑锻炼 Switch）	4 个标题 / 6 个 record（ICO 2、东京异境 2、铁拳6 1、脑锻炼 Switch 1）	publisher_official	PlayStation Blog+PlayStation History / Falcom 官方 / Bandai Namco 官方新闻稿+英文街机页 / 任天堂官方商品页	对原条目 platform+edition+date 重新匹配；不照搬候选
+V4_B2_official_public_pages	其余官方商品页/官方新闻稿/官方商店核验	v3 hold 中的 1 部分	publisher_official / platform_store_official	任天堂、Bandai Namco/GUNDAM、SEGA、Koei Tecmo、Furyu、Otomate、MAGES.、Xbox Wire/Xbox Store 等	逐条读取标题/平台/发售日与版本；冲突以官方为准
+V4_B3_bangumi_public_db	Bangumi 公开条目复核	v3 hold 中公开库可对应项	reliable_public_db_bangumi	Bangumi API v0 条目 name/name_cn/platform/date/aliases	中文译名非逐字相同者人工判定同作并记录理由；要求平台交集；未命中者不留空猜测
+V4_B4_reliable_press	可靠游戏媒体/公开资料辅助（官方页不可直接读取或需补充平台）	少量条目	reliable_press / reliable_public_db_indienova	GameSpot、Gematsu、GAME Watch、4Gamer、indienova	仅记录标题/平台/日期与原文；不替代官方优先
+V4_B5_hold_combined_versions	仍不能单义确认的条目	1 条	hold	官方分版本商品页已分别核验单版本条目	合并两版本条目无单一官方原名，继续留空并说明原因

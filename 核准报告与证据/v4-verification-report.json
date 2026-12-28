@@ -1,0 +1,316 @@
+{
+  "v4": "独立复核-DeepSeek/v4原名复核",
+  "summary": {
+    "total_checks": 32,
+    "passed": 32,
+    "failed": 0,
+    "cli_tests_passed": 18,
+    "cli_tests_total": 18,
+    "all_passed": true
+  },
+  "counts": {
+    "generated_date": "2026-12-28",
+    "master_sha256_before": "67739c43cebf0cd2b9d2add70bded353b8fdbb894cbb9c9aeb9e7c33a075d0a9",
+    "master_sha256_after": "67739c43cebf0cd2b9d2add70bded353b8fdbb894cbb9c9aeb9e7c33a075d0a9",
+    "v2_sha256_before": "61995497d70b2eb14d63e807c54eb7a681b892f3bb3c5e953143694fe6f59f5a",
+    "v2_sha256_after": "61995497d70b2eb14d63e807c54eb7a681b892f3bb3c5e953143694fe6f59f5a",
+    "v3_sha256_before": "91b244ae4052a607abed622ba978c7d7f7d978ff763b1991030df78386f6fde6",
+    "v3_sha256_after": "91b244ae4052a607abed622ba978c7d7f7d978ff763b1991030df78386f6fde6",
+    "master_unchanged": true,
+    "v2_unchanged": true,
+    "v3_unchanged": true,
+    "v4_db_sha256": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789",
+    "primary_total": 9760,
+    "v2_has_original": 9508,
+    "v2_missing_original": 252,
+    "v3_filled_total": 139,
+    "v3_remaining_holds": 113,
+    "v4_held_input_total": 113,
+    "v4_filled_total": 112,
+    "v4_holds_remaining": 1,
+    "v4_fill_by_review_status": {
+      "verified_fill_bangumi": 72,
+      "verified_fill_official": 32,
+      "verified_fill_press": 7,
+      "verified_fill_public_db": 1
+    },
+    "v4_fill_by_source_type": {
+      "reliable_public_db_bangumi": 72,
+      "publisher_official": 31,
+      "reliable_press": 7,
+      "reliable_public_db_indienova": 1,
+      "platform_store_official": 1
+    },
+    "v4_fill_by_batch": {
+      "V4_B3_bangumi_public_db": 72,
+      "V4_B2_official_public_pages": 26,
+      "V4_B4_reliable_press": 7,
+      "V4_B1_named_official": 6,
+      "V4_B4_reliable_public_db": 1
+    },
+    "v4_hold_by_status": {
+      "ambiguous_hold": 1
+    },
+    "effective_covered_after_v4": 9759,
+    "effective_coverage_after_v4": 0.999898,
+    "remaining_missing_after_v4": 1,
+    "v4_original_candidates_rows": 113,
+    "v4_original_evidence_rows": 112,
+    "staging_integrity": "ok",
+    "staging_fk_violations": 0
+  },
+  "checks": [
+    {
+      "name": "master_unchanged_sha256",
+      "ok": true,
+      "detail": "67739c43cebf0cd2b9d2add70bded353b8fdbb894cbb9c9aeb9e7c33a075d0a9"
+    },
+    {
+      "name": "v2_staging_unchanged_sha256",
+      "ok": true,
+      "detail": "61995497d70b2eb14d63e807c54eb7a681b892f3bb3c5e953143694fe6f59f5a"
+    },
+    {
+      "name": "v3_candidate_unchanged_sha256",
+      "ok": true,
+      "detail": "91b244ae4052a607abed622ba978c7d7f7d978ff763b1991030df78386f6fde6"
+    },
+    {
+      "name": "v4_db_exists",
+      "ok": true,
+      "detail": "E:\\ai\\前田寻之\\年鉴-译名资料库\\独立复核-DeepSeek\\v4原名复核\\ucg_v4_candidates.sqlite"
+    },
+    {
+      "name": "v4_integrity_check_ok",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "v4_foreign_key_check_zero",
+      "ok": true,
+      "detail": "n=0"
+    },
+    {
+      "name": "v4_counts_json_hashes_match",
+      "ok": true,
+      "detail": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789"
+    },
+    {
+      "name": "v4_counts_json_baseline_hashes_actual",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4_preserves_all_v3_tables_rows_exact_no_v3_record_modified",
+      "ok": true,
+      "detail": "bad=[]"
+    },
+    {
+      "name": "v4_keeps_v3_counts_9760_31516_252_139_113",
+      "ok": true,
+      "detail": "v3 counts inside v4 copy"
+    },
+    {
+      "name": "v4_candidates_ids_equal_v3_hold_113_ids",
+      "ok": true,
+      "detail": "v3_holds=113 v4=113"
+    },
+    {
+      "name": "v4_all_v3_hold_titles_and_platforms_match_candidates",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4_primary_9760_v2_9508_v3_139_v4_112_covered_9759_missing_1",
+      "ok": true,
+      "detail": "primary=9760 v2=9508 v3fill=139 v4fill=112 covered=9759 missing=1"
+    },
+    {
+      "name": "v4_candidate_status_counts_112_fills_1_hold",
+      "ok": true,
+      "detail": "{'verified_fill_official': 32, 'verified_fill_bangumi': 72, 'verified_fill_press': 7, 'verified_fill_public_db': 1, 'ambiguous_hold': 1}"
+    },
+    {
+      "name": "v4_evidence_source_type_counts",
+      "ok": true,
+      "detail": "{'publisher_official': 31, 'reliable_public_db_bangumi': 72, 'reliable_press': 7, 'reliable_public_db_indienova': 1, 'platform_store_official': 1}"
+    },
+    {
+      "name": "v4_evidence_table_112_rows_exact_matching_filled_candidates",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4_fills_112_all_have_url_quote_platform_match_note_language_and_view_updated",
+      "ok": true,
+      "detail": "bad=[]"
+    },
+    {
+      "name": "v4_hold_1_combined_versions_left_empty_with_reason",
+      "ok": true,
+      "detail": "holds=['CAL-dfa4cab0c8bc'] bad=[]"
+    },
+    {
+      "name": "v4_bangumi_fills_72_all_source_url_detail_name_platform_intersection_quote_verified",
+      "ok": true,
+      "detail": "bad=[]"
+    },
+    {
+      "name": "v4_manual_40_fills_original_title_present_in_evidence_quote_normalized",
+      "ok": true,
+      "detail": "bad=[]"
+    },
+    {
+      "name": "v4_specific_named_and_high_risk_values_verified_by_record",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "v4_no_fill_has_empty_platform_match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "v4_platform_coverage_sums_match_9760_9508_252_139_112_1_9759",
+      "ok": true,
+      "detail": "{'primary_records': 9760, 'v2_has_original': 9508, 'v2_missing': 252, 'v3_filled_total': 139, 'v4_filled_total': 112, 'remaining_missing': 1, 'covered_after_v4': 9759}"
+    },
+    {
+      "name": "v4_era_coverage_sums_match",
+      "ok": true,
+      "detail": "{'primary_records': 9760, 'v2_missing': 252, 'v3_filled_total': 139, 'v4_filled_total': 112, 'remaining_missing': 1, 'covered_after_v4': 9759}"
+    },
+    {
+      "name": "v4_platform_era_coverage_510_rows_sums_match",
+      "ok": true,
+      "detail": "{'primary_records': 9760, 'v2_missing': 252, 'v3_filled_total': 139, 'v4_filled_total': 112, 'remaining_missing': 1, 'covered_after_v4': 9759}"
+    },
+    {
+      "name": "v4_work_coverage_6280_and_sums_match_1_missing_work",
+      "ok": true,
+      "detail": "works=6280 remaining=1"
+    },
+    {
+      "name": "v4_source_type_coverage_sums_113_112_1",
+      "ok": true,
+      "detail": "[('', 1, 0, 1), ('platform_store_official', 1, 1, 0), ('publisher_official', 6, 6, 0), ('publisher_official', 25, 25, 0), ('reliable_press', 7, 7, 0), ('reliable_public_db_bangumi', 72, 72, 0), ('reliable_public_db_indienova', 1, 1, 0)]"
+    },
+    {
+      "name": "v4_layers_kept_primary_9760_aux_31696_unknown_458_no_index_in_primary",
+      "ok": true,
+      "detail": "idx=0 aux=31696 unk=458"
+    },
+    {
+      "name": "v4_chinese_titles_v2_original_and_layers_untouched",
+      "ok": true,
+      "detail": "bad=0"
+    },
+    {
+      "name": "v4_tsv_exports_12_files_row_counts_exact",
+      "ok": true,
+      "detail": "bad=[]"
+    },
+    {
+      "name": "v4_before_after_overall_252_to_113_to_1",
+      "ok": true,
+      "detail": "[('v2_baseline', '9508', '252'), ('v3_after', '9647', '113'), ('v4_after', '9759', '1')]"
+    },
+    {
+      "name": "v4_cli_query_tests_all_pass",
+      "ok": true,
+      "detail": "passed=18/18 failed=[]"
+    }
+  ],
+  "query_tests": [
+    {
+      "test": "primary_铁拳6_街机_TEKKEN_6_official",
+      "ok": true,
+      "detail": "total=1 hit=[{'record_id': 'CAL-eb462f920cdf', 'work_key': 'W-643435e7e8bc', 'title_zh': '铁拳6', 'title_original': '', 'v2_original_title': '', 'v3_original_title': '', 'v3_original_status': 'unresolved_missing', 'v3_original_source_type': '', 'v3_original_source_url': '', 'v3_original_language': '', 'v3_original_alt_ja': '', 'v4_original_title': 'TEKKEN 6', 'v4_original_status': 'verified_fill_official', 'v4_original_source_type': 'publisher_official', 'v4_original_source_url': 'https://www.bandainamcoent.co.jp/corporate/press/pdf/53-025.pdf', 'v4_original_evidence': 'アーケード用 3D格闘ゲーム機「鉄拳６」を発売；製品名 鉄拳 6；稼働日 2007年11月26日（月）（バンダイナムコゲームス 2007-11-26 新闻稿）。官方英文街机页 https://bandainamco-am.co.jp/am/english/aa/tekken6 列 TEKKEN6 / Arcade / DECEMBER 2007。', 'v4_original_language': 'en', 'v4_original_alt_ja': '鉄拳6', 'effective_original_title': 'TEKKEN 6', 'effective_original_source': 'v4_verified_fill_official', 'effective_original_level': 'v4', 'platform_printed': '街机', 'platform_set': 'PS3/PSP/X360/街机', 'platform_count': 4, 'ref_id': 'REF15', 'page_no': 6, 'source_row_no': 10819, 'bbox_norm': '[0.167268,0.311818,0.327918,0.361364]', 'date_as_printed': '', 'region': '', 'year_as_printed': '2008', 'evidence_type': 'formal_card_entry', 'evidence_tier': 'primary', 'tier_reason': 'row_note_formal_card_with_clear_platform', 'title_search_key': '铁拳6', 'original_title_search_key': '', 'platform_norm': '街机', 'note': '原PDF标题条直接目视；OCR锚点line28；年份为年鉴年度', 'revision_state': 'unchanged', 'revision_note': '', 'platform_status': 'clear', 'v3_original_evidence': '同 work 本地唯一原名（TEKKEN 6）来源平台与本条无 token 重叠，且无公开平台元数据核验；保留空值待核。', 'v4_match_note': 'REF15 p6“铁拳6”街机：本地 console 候选 TEKKEN 6 与官方英文街机名 TEKKEN6 对应，官方日文题名 鉄拳6/鉄拳６；本轮补的是官方街机原名，不是把 PS3/X360 平台硬套到街机。'}]"
+    },
+    {
+      "test": "primary_东京异境_PSV_v4_two_records_東亰ザナドゥ",
+      "ok": true,
+      "detail": "total=4 ids=['CAL-65e610bf2ac9', 'CAL-5c2a6b76862a', 'CAL-a88c409ffc0f', 'CAL-fe543fad9c7d']"
+    },
+    {
+      "test": "primary_脑锻炼_Switch_NS_full_official_title",
+      "ok": true,
+      "detail": "total=1"
+    },
+    {
+      "test": "primary_ICO_PS2_two_v4_records_ICO",
+      "ok": true,
+      "detail": "total=5"
+    },
+    {
+      "test": "primary_filter_v4_filled_112_all_v4",
+      "ok": true,
+      "detail": "total=112"
+    },
+    {
+      "test": "primary_filter_missing_1_combined_versions_empty",
+      "ok": true,
+      "detail": "total=1"
+    },
+    {
+      "test": "gaps_total_1_combined_versions_ambiguous_hold",
+      "ok": true,
+      "detail": "total=1"
+    },
+    {
+      "test": "primary_filter_v3_filled_139_preserved",
+      "ok": true,
+      "detail": "total=139"
+    },
+    {
+      "test": "primary_filter_v2_original_9508_preserved",
+      "ok": true,
+      "detail": "total=9508"
+    },
+    {
+      "test": "v3_血源诅咒_PS4_Bloodborne_preserved",
+      "ok": true,
+      "detail": "hits=1"
+    },
+    {
+      "test": "primary_魔方终止符_PSV_Period_Cube",
+      "ok": true,
+      "detail": "hits=1"
+    },
+    {
+      "test": "primary_幸运奇迹R_PSV_Wand_of_Fortune_R",
+      "ok": true,
+      "detail": "hits=1"
+    },
+    {
+      "test": "primary_海贼王热血沸腾_PS4_ONE_PIECE_BURNING_BLOOD",
+      "ok": true,
+      "detail": "hits=2"
+    },
+    {
+      "test": "primary_大乱斗3DS_v4_two_records_official_title",
+      "ok": true,
+      "detail": "total=4"
+    },
+    {
+      "test": "v4_keeps_layers_witch3_PS3_primary_zero_aux_hint",
+      "ok": true,
+      "detail": "records=0 aux=2"
+    },
+    {
+      "test": "v4_auxiliary_witch3_REF31_PS3_index_preserved",
+      "ok": true,
+      "detail": "total=2"
+    },
+    {
+      "test": "stats_platform_and_source_coverage_sums",
+      "ok": true,
+      "detail": "platforms=287 remaining=1"
+    },
+    {
+      "test": "primary_生化危机0重制版_PS4_v4_biohazard0_HD",
+      "ok": true,
+      "detail": "hits=1"
+    }
+  ]
+}

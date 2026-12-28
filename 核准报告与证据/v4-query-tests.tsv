@@ -1,0 +1,19 @@
+test	ok	detail
+primary_铁拳6_街机_TEKKEN_6_official	PASS	total=1 hit=[{'record_id': 'CAL-eb462f920cdf', 'work_key': 'W-643435e7e8bc', 'title_zh': '铁拳6', 'title_original': '', 'v2_original_title': '', 'v3_original_title': '', 'v3_original_status': 'unresolved_missing', 'v3_original_source_type': '', 'v3_original_source_url': '', 'v3_original_language': '', 'v3_original_alt_ja': '', 'v4_original_title': 'TEKKEN 6', 'v4_original_status': 'verified_fill_official', 'v4_original_source_type': 'publisher_official', 'v4_original_source_url': 'https://www.bandainamcoent.co.jp/corporate/press/pdf/53-025.pdf', 'v4_original_evidence': 'アーケード用 3D格闘ゲーム機「鉄拳６」を発売；製品名 鉄拳 6；稼働日 2007年11月26日（月）（バンダイナムコゲームス 2007-11-26 新闻稿）。官方英文街机页 https://bandainamco-am.co.jp/am/english/aa/tekken6 列 TEKKEN6 / Arcade / DECEMBER 2007。', 'v4_original_language': 'en', 'v4_original_alt_ja': '鉄拳6', 'effective_original_title': 'TEKKEN 6', 'effective_original_source': 'v4_verified_fill_official', 'effective_original_level': 'v4', 'platform_printed': '街机', 'platform_set': 'PS3/PSP/X360/街机', 'platform_count': 4, 'ref_id': 'REF15', 'page_no': 6, 'source_row_no': 10819, 'bbox_norm': '[0.167268,0.311818,0.327918,0.361364]', 'date_as_printed': '', 'region': '', 'year_as_printed': '2008', 'evidence_type': 'formal_card_entry', 'evidence_tier': 'primary', 'tier_reason': 'row_note_formal_card_with_clear_platform', 'title_search_key': '铁拳6', 'original_title_search_key': '', 'platform_norm': '街机', 'note': '原PDF标题条直接目视；OCR锚点line28；年份为年鉴年度', 'revision_state': 'unchanged', 'revision_note': '', 'platform_status': 'clear', 'v3_original_evidence': '同 work 本地唯一原名（TEKKEN 6）来源平台与本条无 token 重叠，且无公开平台元数据核验；保留空值待核。', 'v4_match_note': 'REF15 p6“铁拳6”街机：本地 console 候选 TEKKEN 6 与官方英文街机名 TEKKEN6 对应，官方日文题名 鉄拳6/鉄拳６；本轮补的是官方街机原名，不是把 PS3/X360 平台硬套到街机。'}]
+primary_东京异境_PSV_v4_two_records_東亰ザナドゥ	PASS	total=4 ids=['CAL-65e610bf2ac9', 'CAL-5c2a6b76862a', 'CAL-a88c409ffc0f', 'CAL-fe543fad9c7d']
+primary_脑锻炼_Switch_NS_full_official_title	PASS	total=1
+primary_ICO_PS2_two_v4_records_ICO	PASS	total=5
+primary_filter_v4_filled_112_all_v4	PASS	total=112
+primary_filter_missing_1_combined_versions_empty	PASS	total=1
+gaps_total_1_combined_versions_ambiguous_hold	PASS	total=1
+primary_filter_v3_filled_139_preserved	PASS	total=139
+primary_filter_v2_original_9508_preserved	PASS	total=9508
+v3_血源诅咒_PS4_Bloodborne_preserved	PASS	hits=1
+primary_魔方终止符_PSV_Period_Cube	PASS	hits=1
+primary_幸运奇迹R_PSV_Wand_of_Fortune_R	PASS	hits=1
+primary_海贼王热血沸腾_PS4_ONE_PIECE_BURNING_BLOOD	PASS	hits=2
+primary_大乱斗3DS_v4_two_records_official_title	PASS	total=4
+v4_keeps_layers_witch3_PS3_primary_zero_aux_hint	PASS	records=0 aux=2
+v4_auxiliary_witch3_REF31_PS3_index_preserved	PASS	total=2
+stats_platform_and_source_coverage_sums	PASS	platforms=287 remaining=1
+primary_生化危机0重制版_PS4_v4_biohazard0_HD	PASS	hits=1

@@ -1,0 +1,51 @@
+{
+  "generated_date": "2026-12-28",
+  "master_sha256_before": "67739c43cebf0cd2b9d2add70bded353b8fdbb894cbb9c9aeb9e7c33a075d0a9",
+  "master_sha256_after": "67739c43cebf0cd2b9d2add70bded353b8fdbb894cbb9c9aeb9e7c33a075d0a9",
+  "v2_sha256_before": "61995497d70b2eb14d63e807c54eb7a681b892f3bb3c5e953143694fe6f59f5a",
+  "v2_sha256_after": "61995497d70b2eb14d63e807c54eb7a681b892f3bb3c5e953143694fe6f59f5a",
+  "v3_sha256_before": "91b244ae4052a607abed622ba978c7d7f7d978ff763b1991030df78386f6fde6",
+  "v3_sha256_after": "91b244ae4052a607abed622ba978c7d7f7d978ff763b1991030df78386f6fde6",
+  "master_unchanged": true,
+  "v2_unchanged": true,
+  "v3_unchanged": true,
+  "v4_db_sha256": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789",
+  "primary_total": 9760,
+  "v2_has_original": 9508,
+  "v2_missing_original": 252,
+  "v3_filled_total": 139,
+  "v3_remaining_holds": 113,
+  "v4_held_input_total": 113,
+  "v4_filled_total": 112,
+  "v4_holds_remaining": 1,
+  "v4_fill_by_review_status": {
+    "verified_fill_bangumi": 72,
+    "verified_fill_official": 32,
+    "verified_fill_press": 7,
+    "verified_fill_public_db": 1
+  },
+  "v4_fill_by_source_type": {
+    "reliable_public_db_bangumi": 72,
+    "publisher_official": 31,
+    "reliable_press": 7,
+    "reliable_public_db_indienova": 1,
+    "platform_store_official": 1
+  },
+  "v4_fill_by_batch": {
+    "V4_B3_bangumi_public_db": 72,
+    "V4_B2_official_public_pages": 26,
+    "V4_B4_reliable_press": 7,
+    "V4_B1_named_official": 6,
+    "V4_B4_reliable_public_db": 1
+  },
+  "v4_hold_by_status": {
+    "ambiguous_hold": 1
+  },
+  "effective_covered_after_v4": 9759,
+  "effective_coverage_after_v4": 0.999898,
+  "remaining_missing_after_v4": 1,
+  "v4_original_candidates_rows": 113,
+  "v4_original_evidence_rows": 112,
+  "staging_integrity": "ok",
+  "staging_fk_violations": 0
+}

@@ -1,0 +1,2 @@
+record_id	ref_id	page_no	title_zh	platform_printed	category	v3_review_status	local_proposed	review_status	match_note	batch_id
+CAL-dfa4cab0c8bc	REF32	4	徽章机器人 少女任务 锹形虫版/甲虫版	3DS	no_local_original	unresolved_hold		ambiguous_hold	原刊将 3DS 的“锹形虫版/甲虫版”两个版本合并为一条，官方无单一合并商品名；同作的单版本条目 CAL-75716213151d（锹形虫版）与 CAL-e651d4cfffab（甲虫版）已在 v4 分别按官方名 メダロット ガールズミッション クワガタVer. / カブトVer. 核验。为避免构造不存在的组合原名，本合并条继续留空。	V4_B5_hold_combined_versions

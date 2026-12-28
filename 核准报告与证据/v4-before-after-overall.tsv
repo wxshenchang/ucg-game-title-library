@@ -1,0 +1,4 @@
+stage	primary_records	has_original	missing	coverage
+v2_baseline	9760	9508	252	0.97418
+v3_after	9760	9647	113	0.988422
+v4_after	9760	9759	1	0.999898
