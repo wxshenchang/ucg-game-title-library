@@ -3,10 +3,10 @@
 本目录是 UCG 游戏译名库基于 v4 的可回滚整改候选版本。**v4 基线与 `main` 未改动**；全部整改在独立分支 `v5-rc1-remediation` 的独立数据库副本 `ucg_v5_rc1.sqlite` 上，通过 `v5_*` 增量覆盖表/视图完成。
 
 - v4 基线库 SHA-256：`e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789`（未变）
-- v5_rc1 库 SHA-256：`7b4f3b7bed1aa3b587df169637de957e90d2e0e3ff0e2296ee98af2e413e7640`
+- v5_rc1 库 SHA-256：`ead82718df9671d1a5389d64eab8df8696ebe3e085e02f4641e5559b0ce522bc`
 - 数据库完整性：`PRAGMA integrity_check=ok`，外键 0 违规
 - 验证：`validate_v5.py` **23/23 检查 + 13/13 CLI 测试通过**；`regression_check.py` **20/20 通过**
-- **关键原貌保留**：9,760 条 `title_zh` 相对 v4 **零修改**；`CAL-dfa4cab0c8bc` 保持空值 + `ambiguous_hold` + `multi_sku_combined_entry`；5 条待核原刊整条冻结，仅进入 `manual_scan_review.csv`。
+- **原貌与人工确认**：9,760 条 `title_zh` 中 9,755 条与 v4 完全一致；**仅 5 条经用户人工对照原刊确认的 OCR 修正**写入 `v5_title_zh_overrides`（`manual_scan_review.csv` 有前后值）；原 v4 库未改。`CAL-dfa4cab0c8bc` 保持空值 + `ambiguous_hold` + `multi_sku_combined_entry`；6 条人工核验均已 resolved（其中 `CAL-6a8c06cbfce6` 确认原名无误）。
 
 ## 一、输入核对（与实际文件一致）
 
@@ -25,7 +25,14 @@
 - **证据逐条复核**：227 条对应 180 个唯一 URL；实际抓取/缓存 + 失败恢复（Wikipedia API、Wayback、Wikidata 回退）后 227 条全部有验证状态：
   - `verified_live_title` 94、`verified_recovered_title` 87、`verified_evidence_page_accessible` 25、`verified_bbox_overlap` 15、`verified_wikidata_fallback` 6。
   - 原始证据缓存/状态在 `audit/evidence_verification.json`（含抓取文本摘要与备用 URL）。
-- **5 条待核原刊整条冻结**：`CAL-6a8c06cbfce6`、`CAL-64697058ec74`、`CAL-fcc28c69595c`、`CAL-c58e7bf60150`、`CAL-622582f1a1cd` 不改 `title_zh`、原名、平台、年份等任何生效字段；另发现 `CAL-0812e84d8102` 中文名含异常 `ııı`，其原名按确认错误修正，但 `title_zh` 未改，一并进入 `manual_scan_review.csv`（共 6 行，均含 `ref_id/page_no/bbox_norm`）。
+- **人工对照原刊确认（6 条全部 resolved）**：用户对照原刊扫描页确认后更新 `manual_scan_review.csv` 与 `v5_human_confirmations.csv`：
+  - `CAL-64697058ec74`：`魔洞战记川勇士之旅` → `魔洞战记III勇士之旅`；
+  - `CAL-fcc28c69595c`：`梦幻之星川时之继承者` → `梦幻之星III时之继承者`；
+  - `CAL-c58e7bf60150`：`口袋妖怪蓝红宝石·红宝石` → `口袋妖怪红宝石·红宝石`；
+  - `CAL-622582f1a1cd`：`三年级2班金八老师 屹立在传说的讲台前！` → `三年级B班金八老师 屹立在传说的讲台前！`；
+  - `CAL-0812e84d8102`：`米老鼠ııı` → `米老鼠III`（原名此前已修正为 `ミッキーマウスIII 夢ふうせん`）；
+  - `CAL-6a8c06cbfce6`：人工确认 `Dragon Ball Z Legend` 与 `龙珠Z 传奇` 均无误，不改。
+  - 以上 5 条 `title_zh` 改动只存于 v5 覆盖表 `v5_title_zh_overrides`，其余 9,755 条 `title_zh` 与 v4 一致；原 v4 库和原始输入未动。
 - **3 条建议规范全部采纳并记录**：
   - `CAL-66fdfd1b9b6c` ICO：保留 `year_as_printed=2004`，新增 `v5_release_year=2003` / `v5_release_date=2003-12-20`；
   - `CAL-19372cb903e4` 星之海洋5：统一日版 `スターオーシャン5 -Integrity and Faithlessness-`，欧美写法存 `v5_original_variants`；
@@ -68,7 +75,7 @@
 
 - 活动正式条目：**9,744** = 9,760 − 15 重复 − 1 已取消；排除表 **16** 条。
 - 有效原名覆盖：活动条目 **9,743/9,744**（唯一缺口 `CAL-dfa4cab0c8bc` 保持空值）。
-- `title_zh` 相对 v4 零修改（9,760 条全量比对 = 0）。
+- `title_zh`：**5 条人工确认 OCR 修正**（其余 9,755 条与 v4 完全一致；原 v4 库未改）。
 - 假名/英文混排非日标 CJK 简体：**0**（唯一官方中文版 `CAL-4c06a176c69c` F-Zero X 中文版按红线保留并显式排除）。
 - REF36 同页同标题同平台重叠 bbox 重复：**0**。
 - 罗马数字断字空格：**0**。
@@ -82,11 +89,12 @@
 |---|---|
 | `ucg_v5_rc1.sqlite` | v5_rc1 独立数据库（含 v5_* 覆盖表/视图；v4/v3 原表保留） |
 | `query_v5.py` | v5 查询脚本（active 正式条目；`gaps`/`auxiliary`/`stats`） |
-| `scripts/` | `build_v5.py`、`apply_p1_p2.py`、`make_reports.py`、`analyze_unmatched.py`、`work_key_aggregation_v5.py`、`regression_check.py`、`validate_v5.py`、`verify_evidence.py`、`recover_evidence*.py` |
+| `scripts/` | `build_v5.py`、`apply_p1_p2.py`、`apply_manual_confirmations.py`、`make_reports.py`、`analyze_unmatched.py`、`work_key_aggregation_v5.py`、`regression_check.py`、`validate_v5.py`、`verify_evidence.py`、`recover_evidence*.py` |
 | `inputs/` | 本轮输入 brief/两份审计 CSV 副本（Wikidata 在仓库 `reference/`） |
 | `P0_diff_report.csv` `P0_field_diff.csv` | 227 条确认错误逐条闭环 + 285 条字段级 diff |
 | `P0_suggested_and_pending_decisions.csv` | 5 待核 + 3 建议规范的逐条记录 |
-| `manual_scan_review.csv` | 5 待核原刊 + 1 新发现中文 OCR 疑似，含 ref/page/bbox |
+| `manual_scan_review.csv` | 6 条人工原刊核验已全部 resolved，含修正前后值/ref/page/bbox |
+| `v5_human_confirmations.csv` | 6 条人工确认记录（1 条无需修改 + 5 条 title_zh OCR 修正） |
 | `candidates_197_disposition.csv` `v5_p1_field_diff.csv` | 197 候选池逐条处置 + 32 条 P1 字段 diff |
 | `unmatched_499_review.csv` | 实际 2,831 条长尾复核表 |
 | `v5_year_gap_review.csv` | 1,066 条缺年排查表 |
@@ -98,5 +106,5 @@
 ## 七、边界
 
 - 没有改 `main`、没有覆盖 v4 原库或原始输入文件；全部变更在本分支副本。
-- 没有重扫原始 38 份 PDF；`title_zh` 零修改；未猜测 5 条待核原刊及新发现 OCR 疑似。
+- 没有重扫原始 38 份 PDF；`title_zh` 仅按用户人工对照原刊确认修正 5 条 OCR 错字，其余 9,755 条与 v4 一致；未猜测任何未确认 OCR。
 - 未命中长尾实际为 2,831 条（brief 约 499 为原始审计估计）；未将其冒充已全部外部核验，388 条高风险标记仍待人工复核。P1 仍有 16 条 `hold_unverified`，P0 的 227 条已按外部证据/抓取恢复全部闭环。v5 仍是 `rc1` 候选版，待人工抽查后再决定合并。

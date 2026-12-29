@@ -8,11 +8,11 @@
 | `v5_integrity_check_ok` | PASS | ok |
 | `v5_foreign_key_check_zero` | PASS | 0 |
 | `v4_v3_tables_preserved_inside_v5_copy` | PASS | [] |
-| `title_zh_zero_changes_vs_v4_all_9760` | PASS | 0 |
+| `title_zh_5_human_confirmed_OCR_corrections_9755_unchanged` | PASS | {'changed': 5, 'bad': []} |
 | `active_9744_excluded_16_all_9760` | PASS | (9744, 16, 9760) |
 | `only_missing_original_CAL_dfa4cab0c8bc_ambiguous_hold_and_multi_sku_tag` | PASS | 1 |
 | `p0_diff_report_227_all_closed` | PASS | Counter({'closed': 210, 'closed_canonical_retained': 17}) |
-| `manual_scan_rows_6_present_and_pending_5_frozen_title_zh_unchanged` | PASS | (6, []) |
+| `manual_scan_rows_6_human_confirmed_resolutions` | PASS | (6, []) |
 | `kana_or_latin_mixed_non_cp932_simplified_zero` | PASS | [] |
 | `roman_numeral_broken_space_zero` | PASS | [] |
 | `REF36_same_page_overlapping_bbox_duplicate_zero` | PASS | [] |

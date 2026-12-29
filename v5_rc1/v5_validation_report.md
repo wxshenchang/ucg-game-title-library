@@ -3,7 +3,7 @@
 - 检查: 23/23 通过，失败 0
 - CLI 测试: 13/13 通过
 - v4 基线 SHA-256: `e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789`
-- v5 库 SHA-256: `7b4f3b7bed1aa3b587df169637de957e90d2e0e3ff0e2296ee98af2e413e7640`
+- v5 库 SHA-256: `ead82718df9671d1a5389d64eab8df8696ebe3e085e02f4641e5559b0ce522bc`
 
 | 检查 | 结果 | 详情 |
 |---|---|---|
@@ -15,9 +15,9 @@
 | `P0_diff_report_227_all_closed` | PASS | Counter({'closed': 210, 'closed_canonical_retained': 17}) |
 | `P0_field_diff_present_285` | PASS | 285 |
 | `evidence_verification_227_all_verified` | PASS | {'verified_live_title': 94, 'verified_evidence_page_accessible': 25, 'verified_recovered_title': 87, 'verified_wikidata_fallback': 6, 'verified_bbox_overlap': 15} |
-| `manual_scan_review_6_rows_redline` | PASS | ['CAL-6a8c06cbfce6', 'CAL-64697058ec74', 'CAL-fcc28c69595c', 'CAL-c58e7bf60150', 'CAL-622582f1a1cd', 'CAL-0812e84d8102'] |
+| `manual_scan_review_6_rows_all_human_confirmed` | PASS | [] |
 | `CAL_dfa4cab0c8bc_empty_ambiguous_hold_multi_sku` | PASS | {'effective_original_title': '', 'v5_record_status': 'active', 'v5_note': '原刊合并双版本报道：官方仅发售两个独立 SKU（カブトVer./クワガタVer.）；保持 ambiguous_hold，不构造合并原名'} |
-| `title_zh_zero_changes` | PASS | 0 |
+| `title_zh_5_human_confirmed_OCR_corrections_9755_unchanged` | PASS | {'changed': 5, 'bad': [], 'human_confirmations': 6, 'title_zh_overrides': 5} |
 | `candidates_197_all_and_fixed32` | PASS | {'same_form_legal_keep': 71, 'fixed_official_japanese_from_wikidata': 32, 'hold_unverified': 15, 'not_duplicate_keep': 48, 'official_chinese_version_keep': 27, 'resolved_by_P0': 3, 'hold_unverified_non_cp932': 1} |
 | `unmatched_review_actual_2831` | PASS | 2831 |
 | `year_gap_1066_82_984` | PASS | Counter({'not_printed_in_source': 984, 'filled_from_date_as_printed': 82}) |

@@ -29,16 +29,33 @@ def main():
         # evidence verified 227
         ev=Counter(r[0] for r in db.execute('SELECT validation_status FROM v5_evidence_verification'))
         add('evidence_verification_227_all_verified', sum(ev.values())==227 and not any(k.startswith('fetch_failed') or k=='no_evidence_url' for k in ev), dict(ev))
-        # manual scan
+        # manual scan human confirmations resolved
         man=list(csv.DictReader(open(os.path.join(V5_DIR,'manual_scan_review.csv'),encoding='utf-8-sig',newline='')))
-        add('manual_scan_review_6_rows_redline', len(man)==6 and {r['record_id'] for r in man}=={'CAL-6a8c06cbfce6','CAL-64697058ec74','CAL-fcc28c69595c','CAL-c58e7bf60150','CAL-622582f1a1cd','CAL-0812e84d8102'}, [r['record_id'] for r in man])
+        man_exp={
+            'CAL-6a8c06cbfce6':('龙珠Z 传奇','Dragon Ball Z Legend','human_confirmed_no_change'),
+            'CAL-64697058ec74':('魔洞战记III勇士之旅','ディープダンジョンⅢ勇士ヘの旅','human_confirmed_title_zh_corrected'),
+            'CAL-fcc28c69595c':('梦幻之星III时之继承者','時の継承者ファンタシースターⅢ','human_confirmed_title_zh_corrected'),
+            'CAL-c58e7bf60150':('口袋妖怪红宝石·红宝石','ポケットモンスター ルビー・サファイア','human_confirmed_title_zh_corrected'),
+            'CAL-622582f1a1cd':('三年级B班金八老师 屹立在传说的讲台前！','3年B組金八先生 伝説の教壇に立て！','human_confirmed_title_zh_corrected'),
+            'CAL-0812e84d8102':('米老鼠III','ミッキーマウスIII 夢ふうせん','human_confirmed_title_zh_corrected'),
+        }
+        man_bad=[]
+        for rid,exp in man_exp.items():
+            cur=db.execute("SELECT title_zh,effective_original_title FROM v5_all_records_search WHERE record_id=?",(rid,)).fetchone()
+            m=next((x for x in man if x['record_id']==rid),None)
+            if not cur or not m or cur['title_zh']!=exp[0] or cur['effective_original_title']!=exp[1] or m['resolution_status']!=exp[2]: man_bad.append((rid, dict(cur) if cur else None))
+        add('manual_scan_review_6_rows_all_human_confirmed', len(man)==6 and not man_bad, man_bad[:2])
         # dfa hold
         dfa=db.execute("SELECT effective_original_title,v5_record_status,v5_record_status,v5_note FROM v5_all_records_search WHERE record_id='CAL-dfa4cab0c8bc'").fetchone()
         tags=db.execute("SELECT tags FROM v5_record_notes WHERE record_id='CAL-dfa4cab0c8bc'").fetchone()
         add('CAL_dfa4cab0c8bc_empty_ambiguous_hold_multi_sku', dfa and dfa['effective_original_title']=='' and 'multi_sku_combined_entry' in ((tags['tags'] if tags else '') or ''), dict(dfa) if dfa else None)
-        # title_zh unchanged
-        tz=cnt("SELECT COUNT(*) FROM v5_all_records_search v JOIN v4_primary_search b ON b.record_id=v.record_id WHERE v.title_zh!=b.title_zh")
-        add('title_zh_zero_changes', tz==0, tz)
+        # title_zh: exactly 5 human-confirmed OCR corrections, 9755 unchanged
+        expected_tz={'CAL-64697058ec74':'魔洞战记III勇士之旅','CAL-fcc28c69595c':'梦幻之星III时之继承者','CAL-c58e7bf60150':'口袋妖怪红宝石·红宝石','CAL-622582f1a1cd':'三年级B班金八老师 屹立在传说的讲台前！','CAL-0812e84d8102':'米老鼠III'}
+        diffs=[dict(r) for r in db.execute("SELECT v.record_id,v.title_zh new_tz,b.title_zh old_tz FROM v5_all_records_search v JOIN v4_primary_search b ON b.record_id=v.record_id WHERE v.title_zh!=b.title_zh")]
+        tzbad=[] if len(diffs)==5 else [('count',len(diffs))]
+        for d in diffs:
+            if d['record_id'] not in expected_tz or d['new_tz']!=expected_tz[d['record_id']]: tzbad.append(d)
+        add('title_zh_5_human_confirmed_OCR_corrections_9755_unchanged', not tzbad, {'changed':len(diffs),'bad':tzbad[:3],'human_confirmations':cnt('SELECT COUNT(*) FROM v5_human_confirmations'),'title_zh_overrides':cnt('SELECT COUNT(*) FROM v5_title_zh_overrides')})
         # P1 dispositions
         disp=list(csv.DictReader(open(os.path.join(V5_DIR,'candidates_197_disposition.csv'),encoding='utf-8-sig',newline='')))
         dc=Counter(r['disposition'] for r in disp)

@@ -24,9 +24,9 @@
       "detail": "[]"
     },
     {
-      "check": "title_zh_zero_changes_vs_v4_all_9760",
+      "check": "title_zh_5_human_confirmed_OCR_corrections_9755_unchanged",
       "ok": true,
-      "detail": "0"
+      "detail": "{'changed': 5, 'bad': []}"
     },
     {
       "check": "active_9744_excluded_16_all_9760",
@@ -44,7 +44,7 @@
       "detail": "Counter({'closed': 210, 'closed_canonical_retained': 17})"
     },
     {
-      "check": "manual_scan_rows_6_present_and_pending_5_frozen_title_zh_unchanged",
+      "check": "manual_scan_rows_6_human_confirmed_resolutions",
       "ok": true,
       "detail": "(6, [])"
     },

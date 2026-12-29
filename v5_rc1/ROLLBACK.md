@@ -90,7 +90,7 @@ Copy-Item "UCG-游戏译名库-最终交付-v4\ucg_v4_candidates.sqlite" "v5_rc1
 
 ## 5. 不回滚/受保护项
 
-- `title_zh` 全部 9,760 条与 v4 完全一致（回归检查 `title_zh_zero_changes_vs_v4_all_9760`）。
+- `title_zh`：仅 5 条经人工对照原刊确认的 OCR 修正（`v5_title_zh_overrides` / `v5_human_confirmations`），其余 9,755 条与 v4 完全一致；原 v4 库未改。回归检查 `title_zh_5_human_confirmed_OCR_corrections_9755_unchanged`。
 - `CAL-dfa4cab0c8bc` 未填原名、保留 `ambiguous_hold` 与 `multi_sku_combined_entry`。
-- 5 条 `疑似错误（待核原刊）` 整条冻结；`manual_scan_review.csv` 供人工对照原刊扫描页后再决定是否另行修订。
+- 6 条人工原刊核验已 resolved：5 条按用户确认修正 `title_zh`，`CAL-6a8c06cbfce6` 确认原名/中文名无误未改；记录在 `manual_scan_review.csv` 与 `v5_human_confirmations.csv`。
 - 原始 v4 库、输入 CSV、Wikidata CSV 均保留；v5 仅为候选整改分支。

@@ -1,0 +1,7 @@
+﻿record_id,field,old_value,confirmed_value,decision,note,source
+CAL-0812e84d8102,title_zh,米老鼠ııı,米老鼠III,human_confirmed_title_zh_corrected,用户人工对照原刊 REF01 p217：中文名异常字符“ııı”实际是罗马数字 III，中文名修正为“米老鼠III”；原名此前已按确认错误修正为 ミッキーマウスIII 夢ふうせん。,user-human-scan-confirmation-2026-12-29
+CAL-622582f1a1cd,title_zh,三年级2班金八老师 屹立在传说的讲台前！,三年级B班金八老师 屹立在传说的讲台前！,human_confirmed_title_zh_corrected,用户人工对照原刊 REF36 p213：“2班”实际是“B班”，中文名修正为“三年级B班金八老师 屹立在传说的讲台前！”。,user-human-scan-confirmation-2026-12-29
+CAL-64697058ec74,title_zh,魔洞战记川勇士之旅,魔洞战记III勇士之旅,human_confirmed_title_zh_corrected,用户人工对照原刊 REF01 p132：中文名里的“川”是罗马数字 III，中文名修正为“魔洞战记III勇士之旅”。,user-human-scan-confirmation-2026-12-29
+CAL-6a8c06cbfce6,effective_original_title / title_zh,龙珠Z 传奇 / Dragon Ball Z Legend,龙珠Z 传奇 / Dragon Ball Z Legend,confirmed_no_change,用户人工对照原刊 REF36 p244：原名 Dragon Ball Z Legend 无误，中文名“龙珠Z 传奇”保持原样。,user-human-scan-confirmation-2026-12-29
+CAL-c58e7bf60150,title_zh,口袋妖怪蓝红宝石·红宝石,口袋妖怪红宝石·红宝石,human_confirmed_title_zh_corrected,用户人工对照原刊 REF04 p34：原刊中文名确认为“口袋妖怪红宝石·红宝石”，不是“蓝红宝石·红宝石”。,user-human-scan-confirmation-2026-12-29
+CAL-fcc28c69595c,title_zh,梦幻之星川时之继承者,梦幻之星III时之继承者,human_confirmed_title_zh_corrected,用户人工对照原刊 REF01 p165：中文名里的“川”是罗马数字 III，中文名修正为“梦幻之星III时之继承者”。,user-human-scan-confirmation-2026-12-29

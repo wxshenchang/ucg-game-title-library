@@ -2,7 +2,7 @@
   "generated_date": "2026-12-29",
   "v4_baseline_sha256": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789",
   "v4_baseline_unchanged": true,
-  "v5_db_sha256": "7b4f3b7bed1aa3b587df169637de957e90d2e0e3ff0e2296ee98af2e413e7640",
+  "v5_db_sha256": "ead82718df9671d1a5389d64eab8df8696ebe3e085e02f4641e5559b0ce522bc",
   "v5_all_records": 9760,
   "v5_primary_active": 9744,
   "v5_excluded_total": 16,
@@ -104,5 +104,15 @@
     "cli_tests_passed": 13,
     "cli_tests_total": 13,
     "all_passed": true
-  }
+  },
+  "title_zh_overrides_human_confirmed": 5,
+  "human_confirmations": {
+    "total": 6,
+    "no_change": 1,
+    "title_zh_corrected": 5,
+    "source": "user manual scan review 2026-12-29"
+  },
+  "manual_scan_resolved": 6,
+  "manual_scan_pending": 0,
+  "note_title_zh": "5 条经用户人工对照原刊确认的 title_zh OCR 修正已写入 v5；其余 9,755 条 title_zh 与 v4 一致；原 v4 库未修改。"
 }

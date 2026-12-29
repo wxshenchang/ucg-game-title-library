@@ -40,9 +40,20 @@ def main():
         h4=row_hash(v4,f'SELECT * FROM {t} ORDER BY {order}'); h5=row_hash(db,f'SELECT * FROM {t} ORDER BY {order}')
         if h4!=h5: preserved.append((t,h4[0],h5[0]))
     add('v4_v3_tables_preserved_inside_v5_copy', not preserved, preserved[:3])
-    # title_zh zero changes
-    tz_bad=db.execute("SELECT COUNT(*) FROM v5_all_records_search v JOIN v4_primary_search b ON b.record_id=v.record_id WHERE v.title_zh!=b.title_zh").fetchone()[0]
-    add('title_zh_zero_changes_vs_v4_all_9760', tz_bad==0, tz_bad)
+    # title_zh: exactly 5 human-confirmed OCR corrections, other 9755 unchanged
+    expected_tz={
+        'CAL-64697058ec74':'魔洞战记III勇士之旅',
+        'CAL-fcc28c69595c':'梦幻之星III时之继承者',
+        'CAL-c58e7bf60150':'口袋妖怪红宝石·红宝石',
+        'CAL-622582f1a1cd':'三年级B班金八老师 屹立在传说的讲台前！',
+        'CAL-0812e84d8102':'米老鼠III',
+    }
+    diffs=[dict(r) for r in db.execute("SELECT v.record_id,v.title_zh new_tz,b.title_zh old_tz FROM v5_all_records_search v JOIN v4_primary_search b ON b.record_id=v.record_id WHERE v.title_zh!=b.title_zh")]
+    tz_bad=[]
+    if len(diffs)!=5: tz_bad.append(('count',len(diffs)))
+    for d in diffs:
+        if d['record_id'] not in expected_tz or d['new_tz']!=expected_tz[d['record_id']]: tz_bad.append(d)
+    add('title_zh_5_human_confirmed_OCR_corrections_9755_unchanged', not tz_bad and 9760-len(diffs)==9755, {'changed':len(diffs),'bad':tz_bad[:3]})
     # active counts / coverage
     active=db.execute("SELECT COUNT(*) FROM v5_primary_search").fetchone()[0]
     excluded=db.execute("SELECT COUNT(*) FROM v5_excluded_records").fetchone()[0]
@@ -56,21 +67,23 @@ def main():
     # P0 closure
     p0=list(csv.DictReader(open(os.path.join(V5_DIR,'P0_diff_report.csv'),encoding='utf-8-sig',newline='')))
     add('p0_diff_report_227_all_closed', len(p0)==227 and all(r['status'].startswith('closed') for r in p0), Counter(r['status'] for r in p0))
-    # manual scan rows unchanged title_zh and fields
+    # manual scan rows: all 6 human-confirmed and recorded
     manual=list(csv.DictReader(open(os.path.join(V5_DIR,'manual_scan_review.csv'),encoding='utf-8-sig',newline='')))
+    man_exp={
+        'CAL-6a8c06cbfce6':('龙珠Z 传奇','Dragon Ball Z Legend','human_confirmed_no_change'),
+        'CAL-64697058ec74':('魔洞战记III勇士之旅','ディープダンジョンⅢ勇士ヘの旅','human_confirmed_title_zh_corrected'),
+        'CAL-fcc28c69595c':('梦幻之星III时之继承者','時の継承者ファンタシースターⅢ','human_confirmed_title_zh_corrected'),
+        'CAL-c58e7bf60150':('口袋妖怪红宝石·红宝石','ポケットモンスター ルビー・サファイア','human_confirmed_title_zh_corrected'),
+        'CAL-622582f1a1cd':('三年级B班金八老师 屹立在传说的讲台前！','3年B組金八先生 伝説の教壇に立て！','human_confirmed_title_zh_corrected'),
+        'CAL-0812e84d8102':('米老鼠III','ミッキーマウスIII 夢ふうせん','human_confirmed_title_zh_corrected'),
+    }
     man_bad=[]
-    for r in manual:
-        base=v4.execute("SELECT title_zh,title_original,v3_original_title FROM v4_primary_search WHERE record_id=?",(r['record_id'],)).fetchone()
-        cur=db.execute("SELECT title_zh,effective_original_title,pre_v5_effective_original_title FROM v5_all_records_search WHERE record_id=?",(r['record_id'],)).fetchone()
-        if base and cur:
-            # for 4 pending Chinese-OCR rows (not CAL-0812 confirmed original fix, not CAL-6a8c? CAL-6a8 is pending original too): all frozen
-            if r['record_id'] in ('CAL-6a8c06cbfce6','CAL-64697058ec74','CAL-fcc28c69595c','CAL-c58e7bf60150','CAL-622582f1a1cd'):
-                if cur['title_zh']!=base['title_zh'] or (cur['effective_original_title'] or '')!=(base['v3_original_title'] or base['title_original'] or ''):
-                    # base v4 effective may differ; compare v4 effective
-                    v4eff=v4.execute("SELECT effective_original_title FROM v4_primary_search WHERE record_id=?",(r['record_id'],)).fetchone()[0]
-                    if (cur['effective_original_title'] or '')!=v4eff: man_bad.append((r['record_id'],'field_changed'))
-            if cur['title_zh']!=base['title_zh']: man_bad.append((r['record_id'],'title_zh_changed'))
-    add('manual_scan_rows_6_present_and_pending_5_frozen_title_zh_unchanged', len(manual)==6 and not man_bad, (len(manual),man_bad[:3]))
+    for rid,exp in man_exp.items():
+        cur=db.execute("SELECT title_zh,effective_original_title FROM v5_all_records_search WHERE record_id=?",(rid,)).fetchone()
+        m=next((x for x in manual if x['record_id']==rid),None)
+        if not cur or not m or cur['title_zh']!=exp[0] or cur['effective_original_title']!=exp[1] or m['resolution_status']!=exp[2]:
+            man_bad.append((rid,dict(cur) if cur else None,m['resolution_status'] if m else None))
+    add('manual_scan_rows_6_human_confirmed_resolutions', len(manual)==6 and not man_bad, (len(manual),man_bad[:3]))
     # zero checks: kana/English mixed with non-CP932/simplified in active originals
     active_rows=list(db.execute("SELECT record_id,title_zh,effective_original_title,region FROM v5_primary_search"))
     mixed=[]; roman=[]; simp=[]
