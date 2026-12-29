@@ -1,15 +1,15 @@
 {
   "v5": "UCG-v5_rc1",
   "summary": {
-    "total_checks": 25,
-    "passed": 25,
+    "total_checks": 26,
+    "passed": 26,
     "failed": 0,
     "cli_tests_passed": 13,
     "cli_tests_total": 13,
     "all_passed": true
   },
   "v4_sha256": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789",
-  "v5_db_sha256": "1656e7e1d2f5d96834a2e03bb13b08798962fccbbbfdfcf10f734686b7646a5b",
+  "v5_db_sha256": "ab443e1c459bd4ad880e07a7e5eb0cdcfffbb72bc77735314ff923a9ae6a007a",
   "checks": [
     {
       "name": "v4_baseline_sha256_unchanged",
@@ -72,9 +72,14 @@
       "detail": "{'same_form_legal_keep': 71, 'official_chinese_version_keep': 27, 'fixed_official_japanese_from_wikidata': 32, 'not_duplicate_keep': 48, 'fixed_official_japanese_from_research': 13, 'fixed_user_confirmed_japanese': 2, 'resolved_by_P0': 3, 'human_confirmed_keep': 1}"
     },
     {
-      "name": "unmatched_review_actual_2831",
+      "name": "unmatched_review_actual_2831_12_fixed_87_hold",
       "ok": true,
-      "detail": "2831"
+      "detail": "Counter({'no_issue_found_semantic_translation': 2506, 'no_issue_found_translation_or_abbreviation': 226, 'hold_unverified': 87, 'fixed_resolved_by_review_round1': 12})"
+    },
+    {
+      "name": "longtail_round1_12_overrides_evidence",
+      "ok": true,
+      "detail": "12"
     },
     {
       "name": "year_gap_1066_82_984",
@@ -144,9 +149,9 @@
       "detail": "total=1"
     },
     {
-      "test": "primary_filter_v5_filled_220",
+      "test": "primary_filter_v5_filled_232",
       "ok": true,
-      "detail": "total=220"
+      "detail": "total=232"
     },
     {
       "test": "primary_filter_missing_1_dfa4",

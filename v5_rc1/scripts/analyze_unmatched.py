@@ -79,7 +79,7 @@ def main():
         # pure CJK original equal to title (possible Chinese title acting as original)
         if norm(t) and norm(t)==norm(o): flags.append('title_equals_original')
         # original contains simplified-only chars? quick set
-        simp=set('时说战转圣剑传极诛铁圆斩仪击红击队恶猎蓝龙马际尔达纸罗罚继实胜樱炽热优长词灵梦归龙国无发东关车门见长长')
+        simp=set('时说战转圣剑传极诛铁圆斩仪击红击队恶猎蓝龙马际尔达纸罗罚继实胜樱炽热优长词灵梦归无发东关车门见')
         if any(ch in simp for ch in o): flags.append('original_may_contain_simplified')
         if flags:
             conclusion='hold_unverified'

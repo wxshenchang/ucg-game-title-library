@@ -62,7 +62,8 @@ def main():
         add('candidates_197_all_fixed47_holds0', len(disp)==197 and dc['fixed_official_japanese_from_wikidata']==32 and dc['fixed_official_japanese_from_research']==13 and dc['fixed_user_confirmed_japanese']==2 and dc['human_confirmed_keep']==1 and sum(v for k,v in dc.items() if 'hold' in k)==0, dict(dc))
         # unmatched, year, work key, regression
         un=list(csv.DictReader(open(os.path.join(V5_DIR,'unmatched_499_review.csv'),encoding='utf-8-sig',newline='')))
-        add('unmatched_review_actual_2831', len(un)==2831, len(un))
+        add('unmatched_review_actual_2831_12_fixed_87_hold', len(un)==2831 and sum(1 for x in un if x['conclusion']=='fixed_resolved_by_review_round1')==12 and sum(1 for x in un if x['conclusion']=='hold_unverified')==87 and sum(1 for x in un if x['conclusion']=='no_issue_found_semantic_translation')==2506 and sum(1 for x in un if x['conclusion']=='no_issue_found_translation_or_abbreviation')==226, Counter(x['conclusion'] for x in un))
+        add('longtail_round1_12_overrides_evidence', cnt("SELECT COUNT(*) FROM v5_original_overrides WHERE batch_id='V5_P2_longtail_round1'")==12 and cnt("SELECT COUNT(*) FROM v5_original_overrides WHERE batch_id='V5_P2_longtail_round1' AND (evidence_url='' OR new_original='')")==0, cnt("SELECT COUNT(*) FROM v5_original_overrides WHERE batch_id='V5_P2_longtail_round1'"))
         yg=list(csv.DictReader(open(os.path.join(V5_DIR,'v5_year_gap_review.csv'),encoding='utf-8-sig',newline='')))
         add('year_gap_1066_82_984', len(yg)==1066 and sum(1 for x in yg if x['status']=='filled_from_date_as_printed')==82, Counter(x['status'] for x in yg))
         wkm=list(csv.DictReader(open(os.path.join(V5_DIR,'v5_work_key_migrations.csv'),encoding='utf-8-sig',newline='')))
@@ -100,7 +101,7 @@ def main():
         hit=[x for x in r['results'] if x['record_id']=='CAL-eb462f920cdf']
         addt('primary_铁拳6_街机_TEKKEN_6', r['total_records']==1 and hit and hit[0]['effective_original_title']=='TEKKEN 6' and hit[0]['v4_original_status']=='verified_fill_official', f"total={r['total_records']}")
         r=cli('primary','--original-filter','v5_filled','--limit','0','--json')
-        addt('primary_filter_v5_filled_220', r['total_records']==220 and all(x['effective_original_source']=='v5_remediation' for x in r['results']), f"total={r['total_records']}")
+        addt('primary_filter_v5_filled_232', r['total_records']==232 and all(x['effective_original_source']=='v5_remediation' for x in r['results']), f"total={r['total_records']}")
         r=cli('primary','--original-filter','missing','--limit','0','--json')
         addt('primary_filter_missing_1_dfa4', r['total_records']==1 and r['results'][0]['record_id']=='CAL-dfa4cab0c8bc', f"total={r['total_records']}")
         r=cli('gaps','--json')

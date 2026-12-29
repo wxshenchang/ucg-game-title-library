@@ -2,7 +2,7 @@
   "generated_date": "2026-12-29",
   "v4_baseline_sha256": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789",
   "v4_baseline_unchanged": true,
-  "v5_db_sha256": "1656e7e1d2f5d96834a2e03bb13b08798962fccbbbfdfcf10f734686b7646a5b",
+  "v5_db_sha256": "ab443e1c459bd4ad880e07a7e5eb0cdcfffbb72bc77735314ff923a9ae6a007a",
   "v5_all_records": 9760,
   "v5_primary_active": 9744,
   "v5_excluded_total": 16,
@@ -33,11 +33,12 @@
     "verified_wikidata_fallback": 6
   },
   "manual_scan_review_rows": 6,
-  "original_overrides_total": 220,
+  "original_overrides_total": 232,
   "original_overrides_by_batch": {
     "V5_P0_confirmed": 165,
     "V5_P1_candidate_fix": 32,
     "V5_P1_research_round2": 13,
+    "V5_P2_longtail_round1": 12,
     "V5_P0_inheritance_sync": 6,
     "V5_P1_user_confirm_round3": 2,
     "V5_P0_suggested": 2
@@ -63,21 +64,15 @@
   "unmatched_review": {
     "actual_unmatched_count": 2831,
     "conclusions": {
-      "no_issue_found_semantic_translation": 2443,
-      "hold_unverified": 388
+      "no_issue_found_semantic_translation": 2506,
+      "no_issue_found_translation_or_abbreviation": 226,
+      "hold_unverified": 87,
+      "fixed_resolved_by_review_round1": 12
     },
     "risk_flags": {
-      "title_latin_absent_in_original": 115,
-      "title_equals_original": 64,
-      "original_may_contain_simplified": 68,
-      "title_number_absent_in_original": 42,
+      "latin_token_mismatch": 72,
       "numeric_serial_mismatch": 14,
-      "latin_token_mismatch": 77,
-      "numeric_serial_mismatch,title_latin_absent_in_original": 1,
-      "title_number_absent_in_original,title_latin_absent_in_original": 2,
-      "title_latin_absent_in_original,original_may_contain_simplified": 3,
-      "latin_token_mismatch,original_may_contain_simplified": 1,
-      "title_number_absent_in_original,original_may_contain_simplified": 1
+      "numeric_serial_mismatch,title_latin_absent_in_original": 1
     }
   },
   "year_gap_review": {
@@ -101,8 +96,8 @@
     "all_passed": true
   },
   "validation_report": {
-    "total_checks": 25,
-    "passed": 25,
+    "total_checks": 26,
+    "passed": 26,
     "failed": 0,
     "cli_tests_passed": 13,
     "cli_tests_total": 13,
