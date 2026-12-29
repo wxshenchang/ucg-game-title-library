@@ -25,7 +25,7 @@ CAL-1f040d8b9579,same_ref_dup_suspect,油彩军团,Splatoon,WiiU,,REF32 p98,not_
 CAL-1f8109c9fb6c,zh_eq_orig,九怨,九怨,PS2,日版,REF06 p15,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
 CAL-219f32e541ae,same_ref_dup_suspect,沙加3 时空之霸者 影或光,サガ3 時空の覇者 Shadow or Light,NDS,日版,REF22 p2,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF22 p2, REF22 p4",keep
 CAL-21e6abc5aa10,zh_eq_orig,蚊,蚊,PS2,,REF03 p13,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
-CAL-2291f4b7741c,zh_eq_orig,零 Zero,零 Zero,PS2,日文版,REF38 p108,hold_unverified,,,PS2《零 Zero》官方日文题名与同 work ZERO 不一致，保留待核。,hold
+CAL-2291f4b7741c,zh_eq_orig,零 Zero,零 Zero,PS2,日文版,REF38 p108,fixed_user_confirmed_japanese,零 zero,https://ja.wikipedia.org/wiki/%E9%9B%B6_(%E3%82%B2%E3%83%BC%E3%83%A0),用户指定日文维基条目《零 (ゲーム)》；条目标题与正文作『零 zero』（PS2 2001 初代）。,update_original
 CAL-22feaa4f34fe,non_cp932(啦); zh_eq_orig,捉猴啦2,捉猴啦2,PS2,中国大陆版,REF06 p5,resolved_by_P0,サルゲッチュ2,,已在 P0 审计错误/继承源头/平台/工作键修正中处理,already_handled
 CAL-24d12acc7bfa,non_cp932(转); zh_eq_orig,真·女神转生,真·女神转生,PS,日版,REF36 p116,fixed_official_japanese_from_wikidata,真・女神転生,https://www.wikidata.org/wiki/Q1061937,简体「转」改日标「転」，间隔号规范；Wikidata ja_label 一致。,update_original
 CAL-264463f70ad7,zh_eq_orig,三国志VII,三国志VII,PS,,REF03 p3,fixed_official_japanese_from_research,三國志VII,https://ja.wikipedia.org/wiki/三國志VII,日文维基《三國志VII》：2000 年 Koei 作品，PS 移植；改用官方「三國志VII」。,update_original
@@ -50,7 +50,7 @@ CAL-41dfa36aae6e,same_ref_dup_suspect,血源诅咒,Bloodborne,PS4,,REF31 p97,not
 CAL-426921909c00,zh_eq_orig,真·三国无双7,真·三国无双7,PS3/X360,日版,REF29 p9,fixed_official_japanese_from_wikidata,真・三國無双7,https://www.wikidata.org/wiki/Q5319170,简体「真·三国无双7」改官方日文「真・三國無双7」；Wikidata ja_label 一致（PS3/X360 交集）。,update_original
 CAL-46694fc280be,non_cp932(传); zh_eq_orig,射雕英雄传,射雕英雄传,PS,中文版,REF38 p77,official_chinese_version_keep,,,官方中文/东亚区域发行版（中文版）；保留官方中文题名，不做繁简机械转换,keep
 CAL-4cd63bd3507c,non_cp932(啦); zh_eq_orig,捉猴啦2,捉猴啦2,PS2,日文版,REF38 p128,resolved_by_P0,サルゲッチュ2,,已在 P0 审计错误/继承源头/平台/工作键修正中处理,already_handled
-CAL-4e552d4287cc,non_cp932(斩圆); zh_eq_orig,斩夜叉圆舞曲,斩夜叉圆舞曲,MD,日版,REF01 p186,hold_unverified,,,「斬夜叉円舞曲」官方日文正字未能由外部来源确认，保留待核。,hold
+CAL-4e552d4287cc,non_cp932(斩圆); zh_eq_orig,斩夜叉圆舞曲,斩夜叉圆舞曲,MD,日版,REF01 p186,fixed_user_confirmed_japanese,斬 夜叉円舞曲,human-confirmed://user/2026-12-29,用户人工确认原名应为「斬 夜叉円舞曲」（斬后有空格）；MD 日版 1991。,update_original
 CAL-4e6715e20db3,zh_eq_orig,Shinobi忍,Shinobi 忍,PS2,日版,REF36 p163,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
 CAL-4f38f08c0342,same_ref_dup_suspect,热情传说,Tales of Zestiria,PS3,,REF31 p86,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF31 p78, REF31 p85, REF31 p86",keep
 CAL-5174d51da292,same_ref_dup_suspect,幽游白书 暗黑武术大会,Yu Yu Hakusho: Dark Tournament,PS2,美版,REF36 p221,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF36 p221, REF36 p262",keep
@@ -155,7 +155,7 @@ CAL-c0730481c8ac,zh_eq_orig,鬼武者2,鬼武者2,PS2,日版,REF36 p140,same_for
 CAL-c0d9f67d517f,zh_eq_orig,侍,侍,PS2,日文版,REF38 p114,fixed_official_japanese_from_research,侍 ～SAMURAI～,https://www.acquire.co.jp/product/samurai1,Acquire 官方产品页 / GAME Watch 评测：PS2 2002-02-07『侍～SAMURAI～』；补官方副标题。,update_original
 CAL-c2de0c311dc6,non_cp932(纸马); zh_eq_orig,纸片马力欧,纸片马力欧,神游机,中国大陆版,REF06 p32,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
 CAL-c517ab149636,non_cp932(罚继); zh_eq_orig,罪与罚 地球的继承者,罪与罚 地球的继承者,神游机,中国大陆版,REF06 p53,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
-CAL-c53cba869f0d,zh_eq_orig,三国志,三国志,GBA,,REF03 p29,hold_unverified,,,GBA《三國志》官方题名未能在 Wikidata 命中，保留待核。,hold
+CAL-c53cba869f0d,zh_eq_orig,三国志,三国志,GBA,,REF03 p29,human_confirmed_keep,三国志,human-confirmed://user/2026-12-29,用户人工确认 GBA《三国志》原名“三国志”没问题，保持原样。,keep
 CAL-c73535102604,zh_eq_orig,武刃街,武刃街,PS2,日文版,REF38 p179,same_form_legal_keep,,,中日同形/官方原名与中文题名一致，或同 work 亦使用该写法；保留,keep
 CAL-c89c6777ddab,zh_eq_orig,水上摩托,水上摩托,IQUE,中国大陆版,REF36 p192,official_chinese_version_keep,,,官方中文/东亚区域发行版（中国大陆版）；保留官方中文题名，不做繁简机械转换,keep
 CAL-c9142e07fb39,same_ref_dup_suspect,恶魔城 Castlevania 晓月圆舞曲,キャッスルヴァニア 暁月の円舞曲,GBA,日版,REF05 p2,not_duplicate_keep,,,"同刊不同页/不同栏目重复登记，未见同页重叠 bbox；按 Q22 保留原记录；涉及页：REF05 p16, REF05 p2",keep

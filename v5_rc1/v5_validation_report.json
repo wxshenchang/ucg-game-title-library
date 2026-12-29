@@ -1,15 +1,15 @@
 {
   "v5": "UCG-v5_rc1",
   "summary": {
-    "total_checks": 24,
-    "passed": 24,
+    "total_checks": 25,
+    "passed": 25,
     "failed": 0,
     "cli_tests_passed": 13,
     "cli_tests_total": 13,
     "all_passed": true
   },
   "v4_sha256": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789",
-  "v5_db_sha256": "794cf575ee680cf4f56fa692e8f159ac7472c8cf5fcee23efdcec9543e960e60",
+  "v5_db_sha256": "1656e7e1d2f5d96834a2e03bb13b08798962fccbbbfdfcf10f734686b7646a5b",
   "checks": [
     {
       "name": "v4_baseline_sha256_unchanged",
@@ -67,9 +67,9 @@
       "detail": "{'changed': 5, 'bad': [], 'human_confirmations': 6, 'title_zh_overrides': 5}"
     },
     {
-      "name": "candidates_197_all_fixed45_holds3",
+      "name": "candidates_197_all_fixed47_holds0",
       "ok": true,
-      "detail": "{'same_form_legal_keep': 71, 'official_chinese_version_keep': 27, 'fixed_official_japanese_from_wikidata': 32, 'not_duplicate_keep': 48, 'fixed_official_japanese_from_research': 13, 'hold_unverified': 3, 'resolved_by_P0': 3}"
+      "detail": "{'same_form_legal_keep': 71, 'official_chinese_version_keep': 27, 'fixed_official_japanese_from_wikidata': 32, 'not_duplicate_keep': 48, 'fixed_official_japanese_from_research': 13, 'fixed_user_confirmed_japanese': 2, 'resolved_by_P0': 3, 'human_confirmed_keep': 1}"
     },
     {
       "name": "unmatched_review_actual_2831",
@@ -107,6 +107,11 @@
       "detail": "13"
     },
     {
+      "name": "P1_user_confirm_round3_2_overrides_and_C53_keep",
+      "ok": true,
+      "detail": "2"
+    },
+    {
       "name": "P0_inherited_source_sync_6",
       "ok": true,
       "detail": "6"
@@ -139,9 +144,9 @@
       "detail": "total=1"
     },
     {
-      "test": "primary_filter_v5_filled_218",
+      "test": "primary_filter_v5_filled_220",
       "ok": true,
-      "detail": "total=218"
+      "detail": "total=220"
     },
     {
       "test": "primary_filter_missing_1_dfa4",
