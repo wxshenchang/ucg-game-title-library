@@ -3,9 +3,9 @@
 本目录是 UCG 游戏译名库基于 v4 的可回滚整改候选版本。**v4 基线与 `main` 未改动**；全部整改在独立分支 `v5-rc1-remediation` 的独立数据库副本 `ucg_v5_rc1.sqlite` 上，通过 `v5_*` 增量覆盖表/视图完成。
 
 - v4 基线库 SHA-256：`e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789`（未变）
-- v5_rc1 库 SHA-256：`5753bfba948397eb0b9e983cd740e88d898d1c17a6671f4548de56f7e719e9ec`
+- v5_rc1 库 SHA-256：`530547a3fffc2fd1eed5de6861dd1fc6996e5e28a691884f41b9e5077f0f0f24`
 - 数据库完整性：`PRAGMA integrity_check=ok`，外键 0 违规
-- 验证：`validate_v5.py` **26/26 检查 + 13/13 CLI 测试通过**；`regression_check.py` **20/20 通过**
+- 验证：`validate_v5.py` **29/29 检查 + 13/13 CLI 测试通过**；`regression_check.py` **20/20 通过**
 - **原貌与人工确认**：9,760 条 `title_zh` 中 9,755 条与 v4 完全一致；**仅 5 条经用户人工对照原刊确认的 OCR 修正**写入 `v5_title_zh_overrides`（`manual_scan_review.csv` 有前后值）；原 v4 库未改。`CAL-dfa4cab0c8bc` 保持空值 + `ambiguous_hold` + `multi_sku_combined_entry`；6 条人工核验均已 resolved（其中 `CAL-6a8c06cbfce6` 确认原名无误）。
 
 ## 一、输入核对（与实际文件一致）
@@ -40,7 +40,7 @@
 - **v3 继承 v2 源头修复**：`V5_P0_inheritance_sync` 额外同步修正 6 条同 work 的 v2 源头记录（如《捉猴啦2》3 条源头同步为 `サルゲッチュ2`，《智龙迷城》1 条同步官方格式等）。
 - **平台修正**：10 条独占/错配/已取消平台生效字段直接修正（MD/N64/NGC/SFC/PCE/PS 等）；`CAL-88be2371243b` 改 `PS4/PSV`；`CAL-a3b51063386b` 标 `cancelled_no_release` 并从活动正式条目排除（原行保留，`platform_status=cancelled`）。
 - **REF36 同页重复**：15 条冗余记录软排除（`v5_exclusions.duplicate_merged`，保留原行 + 关联正本；未物理删除），活动视图不含重复；15 条均验证与正本同页 bbox 重叠。
-- **同名异作 work_key 拆分**：17 组、53 条 work_key 映射（31 条实际换新 key；17 条正本保留旧 key），输出 `v5_work_key_migrations.csv`。
+- **同名异作 work_key 拆分**：P0 阶段 17 组、53 条 work_key 映射（31 条实际换新 key；17 条正本保留旧 key）；P2 work_key 触发复核阶段再拆 24 组、74 条映射（34 条实际换新 key、25 个新 work_key、24 条正本保留旧 key）；合计 41 组、127 条映射、65 条换新 key，输出 `v5_work_key_migrations.csv`。
 - **年份错误**：DQX 2012-08-02、铁拳6 2007-11-26、怪物猎人4 2013-09-14、质量效应2 PS3 2011-01-18、御伽2 2003-12-25、ICO 2003-12-20 均写入 `v5_year_facts`；`year_as_printed` 原印值保持。
 
 ## 三、阶段 2：P1 风险清理结果
@@ -72,7 +72,8 @@
 
 ## 四、阶段 3：P2 规则加固与年份排查
 
-- **`work_key_aggregation_v5.py`**：实现“同一 work_key 发售年份跨度 ≥ 6 年且非明确移植/复刻 → 触发人工核验”和“规范化原名一致性优先于中文译名聚类”两条规则；输出 `v5_work_key_aggregation_audit.csv`（469 个 work 触发：年份跨度规则 53、原名不一致 442、中文题名变体但原名一致提示 6；均为 `manual_review_no_auto_rekey`，未盲目全库重键）。
+- **`work_key_aggregation_v5.py`**：实现“同一 work_key 发售年份跨度 ≥ 6 年且非明确移植/复刻 → 触发人工核验”和“规范化原名一致性优先于中文译名聚类”两条规则；初筛输出 469 个 work 触发（年份跨度规则 53、原名不一致 442、中文题名变体但原名一致提示 6；均为 `manual_review_no_auto_rekey`，未盲目全库重键）。
+- **469 个触发组逐组人工复核**（`v5_work_key_review.csv`，469 行）：确认 **24 组同名异作误合并**并拆分（`split_false_merge`：日期/版本/西文同名但不同作品的记录，如《God of War》2005/2018、《Prey》2006/2017、《Medal of Honor》1999/2010、《King's Field / King's Quest》、《Monster Hunter / Monster Hunter Cross》、《三國志 FC / GBA(三國志IV base)》、《Tetris GB / PSP / 3DS》、《Derby Stallion FC / PS》等；拆出 34 条记录到 25 个确定性新 work_key，每条带 Wikidata/日文维基证据 URL）；其余 445 组逐组标记为同一作品（`keep_original_title_variant_same_work` 401、`keep_title_variant_and_port_or_remake` 23、`keep_port_remake_or_series_reissue` 15、`keep_chinese_title_variant_original_consistent` 6）。拆分后重跑规则剩余 **439 个触发**（年份跨度 38、原名不一致 418、中文变体提示 6），全部已覆盖复核，无待人工项。
 - **年份缺口**：`v5_year_gap_review.csv` 共 **1,066 条**（含 1 条被取消/重复排除记录；活动正式条目 1,065 条）；其中 **82 条** `date_as_printed` 明确含 4 位年份 → 填 `v5_year_printed_fills`（`filled_from_date_as_printed`）；**984 条**原刊未印年份，保留空值标 `not_printed_in_source`，`wikidata_min_year` 仅列在独立参考列，**未覆盖 `year_as_printed`**。
 
 ## 五、回归与验收（真实数字）
@@ -93,7 +94,7 @@
 |---|---|
 | `ucg_v5_rc1.sqlite` | v5_rc1 独立数据库（含 v5_* 覆盖表/视图；v4/v3 原表保留） |
 | `query_v5.py` | v5 查询脚本（active 正式条目；`gaps`/`auxiliary`/`stats`） |
-| `scripts/` | `build_v5.py`、`apply_p1_p2.py`、`apply_p1_research_round2.py`、`apply_p1_user_confirm_round3.py`、`apply_p2_longtail_round1.py`、`apply_manual_confirmations.py`、`make_reports.py`、`analyze_unmatched.py`、`work_key_aggregation_v5.py`、`regression_check.py`、`validate_v5.py`、`verify_evidence.py`、`recover_evidence*.py` |
+| `scripts/` | `build_v5.py`、`apply_p1_p2.py`、`apply_p1_research_round2.py`、`apply_p1_user_confirm_round3.py`、`apply_p2_longtail_round1.py`、`apply_p2_work_key_review.py`、`apply_manual_confirmations.py`、`make_reports.py`、`analyze_unmatched.py`、`work_key_aggregation_v5.py`、`regression_check.py`、`validate_v5.py`、`verify_evidence.py`、`recover_evidence*.py` |
 | `inputs/` | 本轮输入 brief/两份审计 CSV 副本（Wikidata 在仓库 `reference/`） |
 | `P0_diff_report.csv` `P0_field_diff.csv` | 227 条确认错误逐条闭环 + 285 条字段级 diff |
 | `P0_suggested_and_pending_decisions.csv` | 5 待核 + 3 建议规范的逐条记录 |
@@ -102,7 +103,7 @@
 | `candidates_197_disposition.csv` `v5_p1_field_diff.csv` | 197 候选池逐条处置 + 32 条 P1 字段 diff |
 | `unmatched_499_review.csv` | 实际 2,831 条长尾复核表 |
 | `v5_year_gap_review.csv` | 1,066 条缺年排查表 |
-| `v5_work_key_migrations.csv` `v5_work_key_aggregation_audit.csv` | work_key 拆分映射 + 规则触发审计 |
+| `v5_work_key_migrations.csv` `v5_work_key_aggregation_audit.csv` `v5_work_key_review.csv` | work_key 拆分映射（41 组/127 行）+ 规则触发审计（当前 439 触发）+ 469 触发组逐组复核处置 |
 | `v5_regression_report.md/.json` `v5_validation_report.md/.json` `v5_longtail_round1_field_diff.csv` | 回归自检、最终验证、长尾第1轮12条修正 diff |
 | `v5-counts.json` `v5_reports_summary.json` `audit/` | 最终计数、证据抓取状态 |
 | `README.md` `ROLLBACK.md` | 说明与回滚手册 |
@@ -111,4 +112,4 @@
 
 - 没有改 `main`、没有覆盖 v4 原库或原始输入文件；全部变更在本分支副本。
 - 没有重扫原始 38 份 PDF；`title_zh` 仅按用户人工对照原刊确认修正 5 条 OCR 错字，其余 9,755 条与 v4 一致；未猜测任何未确认 OCR。
-- 未命中长尾实际为 2,831 条（brief 约 499 为原始审计估计）；未将其冒充已全部外部核验，388 条高风险标记仍待人工复核。P1 已无 `hold_unverified`，P0 的 227 条已按外部证据/抓取恢复全部闭环。v5 仍是 `rc1` 候选版，待人工抽查后再决定合并。
+- 未命中长尾实际为 2,831 条（brief 约 499 为原始审计估计）；已逐条复核闭环（12 条修正、87 条人工复核保留、其余自动语义/缩写复核），无 `hold_unverified`。197 条候选池、469 个 work_key 触发组均已复核闭环；P0 的 227 条已按外部证据/抓取恢复全部闭环。v5 仍是 `rc1` 候选版，待人工抽查后再决定合并。

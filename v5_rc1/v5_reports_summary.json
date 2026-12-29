@@ -10,6 +10,8 @@
   "manual_scan_pending": 0,
   "human_confirmations": 6,
   "title_zh_overrides": 5,
-  "work_key_migration_rows": 53,
-  "work_key_changed_rows": 31
+  "work_key_migration_rows": 127,
+  "work_key_changed_rows": 65,
+  "work_key_review_groups": 469,
+  "work_key_review_split_groups": 24
 }

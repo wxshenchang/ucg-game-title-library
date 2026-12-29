@@ -74,9 +74,9 @@
       "detail": "('excluded_cancelled', 'PS4/PSV', 'NDS/PSP/X360', 'X360')"
     },
     {
-      "check": "work_key_migration_53_rows_17_groups",
+      "check": "work_key_migration_127_rows_41_groups",
       "ok": true,
-      "detail": "(53, 17)"
+      "detail": "(127, 41)"
     },
     {
       "check": "candidate_disposition_197_all_rows",

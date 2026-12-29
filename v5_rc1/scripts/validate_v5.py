@@ -67,9 +67,24 @@ def main():
         yg=list(csv.DictReader(open(os.path.join(V5_DIR,'v5_year_gap_review.csv'),encoding='utf-8-sig',newline='')))
         add('year_gap_1066_82_984', len(yg)==1066 and sum(1 for x in yg if x['status']=='filled_from_date_as_printed')==82, Counter(x['status'] for x in yg))
         wkm=list(csv.DictReader(open(os.path.join(V5_DIR,'v5_work_key_migrations.csv'),encoding='utf-8-sig',newline='')))
-        add('work_key_splits_53_rows_17_groups_31_changed', len(wkm)==53 and len({r['group_id'] for r in wkm})==17 and sum(1 for r in wkm if r['old_work_key']!=r['new_work_key'])==31, (len(wkm),len({r['group_id'] for r in wkm}),sum(1 for r in wkm if r['old_work_key']!=r['new_work_key'])))
+        add('work_key_splits_127_rows_41_groups_65_changed', len(wkm)==127 and len({r['group_id'] for r in wkm})==41 and sum(1 for r in wkm if r['old_work_key']!=r['new_work_key'])==65, (len(wkm),len({r['group_id'] for r in wkm}),sum(1 for r in wkm if r['old_work_key']!=r['new_work_key'])))
         wka=list(csv.DictReader(open(os.path.join(V5_DIR,'v5_work_key_aggregation_audit.csv'),encoding='utf-8-sig',newline='')))
-        add('work_key_aggregation_audit_469_triggers', len(wka)==469, len(wka))
+        add('work_key_aggregation_audit_439_remaining_triggers', len(wka)==439, len(wka))
+        wkr=list(csv.DictReader(open(os.path.join(V5_DIR,'v5_work_key_review.csv'),encoding='utf-8-sig',newline='')))
+        moved_rids=[x for r in wkr if r['disposition']=='split_false_merge' for x in r['moved_records'].split(',') if x]
+        newkeys={kv.split('=')[-1] for r in wkr if r['disposition']=='split_false_merge' for kv in r['new_work_keys'].split('; ') if kv}
+        add('work_key_review_469_24_splits_34_moved_25_newkeys', len(wkr)==469 and sum(1 for r in wkr if r['disposition']=='split_false_merge')==24 and len(moved_rids)==34 and len(newkeys)==25 and len(set(moved_rids))==34, (len(wkr),sum(1 for r in wkr if r['disposition']=='split_false_merge'),len(moved_rids),len(newkeys)))
+        keep_covered={r['work_key'] for r in wkr if r['disposition']!='split_false_merge'}
+        kept_after_split={x for r in wkr if r['disposition']=='split_false_merge' for x in r['kept_records'].split(',') if x}
+        keep_covered|={r['work_key'] for r in wkr}
+        keep_covered|=newkeys
+        for x in kept_after_split:
+            kw=db.execute('SELECT work_key FROM v5_all_records_search WHERE record_id=?',(x,)).fetchone()
+            if kw: keep_covered.add(kw[0])
+        uncovered=[r['work_key'] for r in wka if r['work_key'] not in keep_covered]
+        add('work_key_remaining_439_all_reviewed', not uncovered, uncovered[:5])
+        split_mig_bad=[r['record_id'] for r in wkr if r['disposition']=='split_false_merge' for x in r['moved_records'].split(',') if x and not any(m['record_id']==x and m['status']=='applied_work_key_split_p2_review' and m['old_work_key']!=m['new_work_key'] for m in wkm)]
+        add('work_key_split_migrations_applied', not split_mig_bad, split_mig_bad[:5])
         reg=json.load(open(os.path.join(V5_DIR,'v5_regression_report.json'),encoding='utf-8'))
         add('regression_all_pass', reg['all_passed'] and reg['passed']==reg['total'], (reg['passed'],reg['total']))
         # P1 override URLs direct

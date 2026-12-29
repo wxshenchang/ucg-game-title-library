@@ -17,6 +17,10 @@ python -B v5_rc1\scripts\build_v5.py          # 复制 v4 为 v5；写 v5_* 覆�
 python -B v5_rc1\scripts\apply_p1_p2.py       # 写 P1 32 条修正、197 候选处置、1,066 缺年复核、重建视图
 python -B v5_rc1\scripts\analyze_unmatched.py # 写 2,831 长尾复核
 python -B v5_rc1\scripts\work_key_aggregation_v5.py # work_key 规则触发审计
+python -B v5_rc1\scripts\apply_p2_longtail_round1.py # 长尾第1轮12条修正（同样按顺序应早于复审）
+python -B v5_rc1\scripts\apply_p1_research_round2.py # P1 round2 13条
+python -B v5_rc1\scripts\apply_p1_user_confirm_round3.py # P1 round3 3条
+python -B v5_rc1\scripts\apply_p2_work_key_review.py # 469触发组复核：拆24组误合并并重跑审计
 python -B v5_rc1\scripts\make_reports.py      # P0_diff_report / manual_scan_review / work_key exports
 python -B v5_rc1\scripts\regression_check.py  # 回归自检
 python -B v5_rc1\scripts\validate_v5.py       # 最终验证
@@ -37,7 +41,7 @@ python -B v5_rc1\scripts\validate_v5.py       # 最终验证
 | 长尾复核 | `v5_unmatched_review` | `unmatched_499_review.csv` |
 | 手动原刊核验清单 | `v5_audit_rows`、`v5_record_notes` | `manual_scan_review.csv` |
 | 证据验证状态 | `v5_evidence_verification` | `audit/evidence_verification.csv/.json` |
-| work_key 规则触发 | `v5_work_key_aggregation_audit` | `v5_work_key_aggregation_audit.csv` |
+| work_key 规则触发与人工复核 | `v5_work_key_aggregation_audit` | `v5_work_key_aggregation_audit.csv`、`v5_work_key_review.csv` |
 
 ## 4. 回滚方式
 

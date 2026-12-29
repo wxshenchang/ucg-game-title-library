@@ -1,15 +1,15 @@
 {
   "v5": "UCG-v5_rc1",
   "summary": {
-    "total_checks": 26,
-    "passed": 26,
+    "total_checks": 29,
+    "passed": 29,
     "failed": 0,
     "cli_tests_passed": 13,
     "cli_tests_total": 13,
     "all_passed": true
   },
   "v4_sha256": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789",
-  "v5_db_sha256": "5753bfba948397eb0b9e983cd740e88d898d1c17a6671f4548de56f7e719e9ec",
+  "v5_db_sha256": "530547a3fffc2fd1eed5de6861dd1fc6996e5e28a691884f41b9e5077f0f0f24",
   "checks": [
     {
       "name": "v4_baseline_sha256_unchanged",
@@ -87,14 +87,29 @@
       "detail": "Counter({'not_printed_in_source': 984, 'filled_from_date_as_printed': 82})"
     },
     {
-      "name": "work_key_splits_53_rows_17_groups_31_changed",
+      "name": "work_key_splits_127_rows_41_groups_65_changed",
       "ok": true,
-      "detail": "(53, 17, 31)"
+      "detail": "(127, 41, 65)"
     },
     {
-      "name": "work_key_aggregation_audit_469_triggers",
+      "name": "work_key_aggregation_audit_439_remaining_triggers",
       "ok": true,
-      "detail": "469"
+      "detail": "439"
+    },
+    {
+      "name": "work_key_review_469_24_splits_34_moved_25_newkeys",
+      "ok": true,
+      "detail": "(469, 24, 34, 25)"
+    },
+    {
+      "name": "work_key_remaining_439_all_reviewed",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "work_key_split_migrations_applied",
+      "ok": true,
+      "detail": "[]"
     },
     {
       "name": "regression_all_pass",

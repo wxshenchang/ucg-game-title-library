@@ -18,7 +18,7 @@
 | `REF36_same_page_overlapping_bbox_duplicate_zero` | PASS | [] |
 | `cancelled_or_exclusive_mismatch_platform_errors_zero` | PASS | [] |
 | `MightyNo9_3DS_excluded_SD_Gundam_TMNT2007_no_PS3` | PASS | ('excluded_cancelled', 'PS4/PSV', 'NDS/PSP/X360', 'X360') |
-| `work_key_migration_53_rows_17_groups` | PASS | (53, 17) |
+| `work_key_migration_127_rows_41_groups` | PASS | (127, 41) |
 | `candidate_disposition_197_all_rows` | PASS | 197 |
 | `unmatched_review_actual_rows_and_no_false_zero_claim` | PASS | 2831 |
 | `year_gap_review_1066_rows_82_filled_984_not_printed` | PASS | (1066, Counter({'not_printed_in_source': 984, 'filled_from_date_as_printed': 82})) |

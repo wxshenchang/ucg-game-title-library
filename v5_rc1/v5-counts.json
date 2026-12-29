@@ -2,7 +2,7 @@
   "generated_date": "2026-12-29",
   "v4_baseline_sha256": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789",
   "v4_baseline_unchanged": true,
-  "v5_db_sha256": "5753bfba948397eb0b9e983cd740e88d898d1c17a6671f4548de56f7e719e9ec",
+  "v5_db_sha256": "530547a3fffc2fd1eed5de6861dd1fc6996e5e28a691884f41b9e5077f0f0f24",
   "v5_all_records": 9760,
   "v5_primary_active": 9744,
   "v5_excluded_total": 16,
@@ -45,9 +45,9 @@
   },
   "platform_overrides": 11,
   "work_key_migrations": {
-    "rows": 53,
-    "groups": 17,
-    "changed_rows": 31
+    "rows": 127,
+    "groups": 41,
+    "changed_rows": 65
   },
   "year_facts": 6,
   "record_notes": 87,
@@ -78,11 +78,11 @@
     "note": "brief says 817 but actual v4 missing year rows = 1066; code reads actual 1066"
   },
   "work_key_aggregation_audit": {
-    "works_scanned": 6298,
-    "trigger_rows": 469,
+    "works_scanned": 6323,
+    "trigger_rows": 439,
     "triggers": {
-      "year_span_ge_6_non_port_manual_review": 53,
-      "normalized_original_title_inconsistency": 442,
+      "year_span_ge_6_non_port_manual_review": 38,
+      "normalized_original_title_inconsistency": 418,
       "chinese_title_variant_original_consistent_info": 6
     }
   },
@@ -92,8 +92,8 @@
     "all_passed": true
   },
   "validation_report": {
-    "total_checks": 26,
-    "passed": 26,
+    "total_checks": 29,
+    "passed": 29,
     "failed": 0,
     "cli_tests_passed": 13,
     "cli_tests_total": 13,
@@ -108,5 +108,17 @@
   },
   "manual_scan_resolved": 6,
   "manual_scan_pending": 0,
-  "note_title_zh": "5 条经用户人工对照原刊确认的 title_zh OCR 修正已写入 v5；其余 9,755 条 title_zh 与 v4 一致；原 v4 库未修改。"
+  "note_title_zh": "5 条经用户人工对照原刊确认的 title_zh OCR 修正已写入 v5；其余 9,755 条 title_zh 与 v4 一致；原 v4 库未修改。",
+  "work_key_review": {
+    "reviewed_groups": 469,
+    "split_groups": 24,
+    "split_moved_records": 34,
+    "dispositions": {
+      "keep_original_title_variant_same_work": 401,
+      "keep_title_variant_and_port_or_remake": 23,
+      "split_false_merge": 24,
+      "keep_port_remake_or_series_reissue": 15,
+      "keep_chinese_title_variant_original_consistent": 6
+    }
+  }
 }

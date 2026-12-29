@@ -1,9 +1,9 @@
 # UCG v5_rc1 验证报告
 
-- 检查: 26/26 通过，失败 0
+- 检查: 29/29 通过，失败 0
 - CLI 测试: 13/13 通过
 - v4 基线 SHA-256: `e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789`
-- v5 库 SHA-256: `5753bfba948397eb0b9e983cd740e88d898d1c17a6671f4548de56f7e719e9ec`
+- v5 库 SHA-256: `530547a3fffc2fd1eed5de6861dd1fc6996e5e28a691884f41b9e5077f0f0f24`
 
 | 检查 | 结果 | 详情 |
 |---|---|---|
@@ -22,8 +22,11 @@
 | `unmatched_review_actual_2831_12_fixed_87_reviewed_keep_0_hold` | PASS | Counter({'no_issue_found_semantic_translation': 2506, 'no_issue_found_translation_or_abbreviation': 226, 'reviewed_keep_translation_or_abbreviation': 87, 'fixed_resolved_by_review_round1': 12}) |
 | `longtail_round1_12_overrides_evidence` | PASS | 12 |
 | `year_gap_1066_82_984` | PASS | Counter({'not_printed_in_source': 984, 'filled_from_date_as_printed': 82}) |
-| `work_key_splits_53_rows_17_groups_31_changed` | PASS | (53, 17, 31) |
-| `work_key_aggregation_audit_469_triggers` | PASS | 469 |
+| `work_key_splits_127_rows_41_groups_65_changed` | PASS | (127, 41, 65) |
+| `work_key_aggregation_audit_439_remaining_triggers` | PASS | 439 |
+| `work_key_review_469_24_splits_34_moved_25_newkeys` | PASS | (469, 24, 34, 25) |
+| `work_key_remaining_439_all_reviewed` | PASS | [] |
+| `work_key_split_migrations_applied` | PASS | [] |
 | `regression_all_pass` | PASS | (20, 20) |
 | `P1_32_overrides_have_wikidata_url` | PASS | [] |
 | `P1_research_round2_13_overrides_have_url` | PASS | 13 |

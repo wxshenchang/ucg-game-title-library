@@ -147,7 +147,7 @@ def main():
     add('MightyNo9_3DS_excluded_SD_Gundam_TMNT2007_no_PS3', mn!='active' and sd=='PS4/PSV' and tm1=='NDS/PSP/X360' and tm2=='X360', (mn,sd,tm1,tm2))
     # work_key splits checks
     wkm=list(csv.DictReader(open(os.path.join(V5_DIR,'v5_work_key_migrations.csv'),encoding='utf-8-sig',newline='')))
-    add('work_key_migration_53_rows_17_groups', len(wkm)==53 and len({r['group_id'] for r in wkm})==17, (len(wkm),len({r['group_id'] for r in wkm})))
+    add('work_key_migration_127_rows_41_groups', len(wkm)==127 and len({r['group_id'] for r in wkm})==41, (len(wkm),len({r['group_id'] for r in wkm})))
     # P1 / P2 / year counts
     disp=list(csv.DictReader(open(os.path.join(V5_DIR,'candidates_197_disposition.csv'),encoding='utf-8-sig',newline='')))
     un=list(csv.DictReader(open(os.path.join(V5_DIR,'unmatched_499_review.csv'),encoding='utf-8-sig',newline='')))
