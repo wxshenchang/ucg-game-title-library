@@ -1,15 +1,15 @@
 {
   "v5": "UCG-v5_rc1",
   "summary": {
-    "total_checks": 23,
-    "passed": 23,
+    "total_checks": 24,
+    "passed": 24,
     "failed": 0,
     "cli_tests_passed": 13,
     "cli_tests_total": 13,
     "all_passed": true
   },
   "v4_sha256": "e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789",
-  "v5_db_sha256": "ead82718df9671d1a5389d64eab8df8696ebe3e085e02f4641e5559b0ce522bc",
+  "v5_db_sha256": "794cf575ee680cf4f56fa692e8f159ac7472c8cf5fcee23efdcec9543e960e60",
   "checks": [
     {
       "name": "v4_baseline_sha256_unchanged",
@@ -67,9 +67,9 @@
       "detail": "{'changed': 5, 'bad': [], 'human_confirmations': 6, 'title_zh_overrides': 5}"
     },
     {
-      "name": "candidates_197_all_and_fixed32",
+      "name": "candidates_197_all_fixed45_holds3",
       "ok": true,
-      "detail": "{'same_form_legal_keep': 71, 'fixed_official_japanese_from_wikidata': 32, 'hold_unverified': 15, 'not_duplicate_keep': 48, 'official_chinese_version_keep': 27, 'resolved_by_P0': 3, 'hold_unverified_non_cp932': 1}"
+      "detail": "{'same_form_legal_keep': 71, 'official_chinese_version_keep': 27, 'fixed_official_japanese_from_wikidata': 32, 'not_duplicate_keep': 48, 'fixed_official_japanese_from_research': 13, 'hold_unverified': 3, 'resolved_by_P0': 3}"
     },
     {
       "name": "unmatched_review_actual_2831",
@@ -100,6 +100,11 @@
       "name": "P1_32_overrides_have_wikidata_url",
       "ok": true,
       "detail": "[]"
+    },
+    {
+      "name": "P1_research_round2_13_overrides_have_url",
+      "ok": true,
+      "detail": "13"
     },
     {
       "name": "P0_inherited_source_sync_6",
@@ -134,9 +139,9 @@
       "detail": "total=1"
     },
     {
-      "test": "primary_filter_v5_filled_205",
+      "test": "primary_filter_v5_filled_218",
       "ok": true,
-      "detail": "total=205"
+      "detail": "total=218"
     },
     {
       "test": "primary_filter_missing_1_dfa4",

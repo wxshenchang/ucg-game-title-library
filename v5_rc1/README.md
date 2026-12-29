@@ -3,9 +3,9 @@
 本目录是 UCG 游戏译名库基于 v4 的可回滚整改候选版本。**v4 基线与 `main` 未改动**；全部整改在独立分支 `v5-rc1-remediation` 的独立数据库副本 `ucg_v5_rc1.sqlite` 上，通过 `v5_*` 增量覆盖表/视图完成。
 
 - v4 基线库 SHA-256：`e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789`（未变）
-- v5_rc1 库 SHA-256：`ead82718df9671d1a5389d64eab8df8696ebe3e085e02f4641e5559b0ce522bc`
+- v5_rc1 库 SHA-256：`794cf575ee680cf4f56fa692e8f159ac7472c8cf5fcee23efdcec9543e960e60`
 - 数据库完整性：`PRAGMA integrity_check=ok`，外键 0 违规
-- 验证：`validate_v5.py` **23/23 检查 + 13/13 CLI 测试通过**；`regression_check.py` **20/20 通过**
+- 验证：`validate_v5.py` **24/24 检查 + 13/13 CLI 测试通过**；`regression_check.py` **20/20 通过**
 - **原貌与人工确认**：9,760 条 `title_zh` 中 9,755 条与 v4 完全一致；**仅 5 条经用户人工对照原刊确认的 OCR 修正**写入 `v5_title_zh_overrides`（`manual_scan_review.csv` 有前后值）；原 v4 库未改。`CAL-dfa4cab0c8bc` 保持空值 + `ambiguous_hold` + `multi_sku_combined_entry`；6 条人工核验均已 resolved（其中 `CAL-6a8c06cbfce6` 确认原名无误）。
 
 ## 一、输入核对（与实际文件一致）
@@ -52,13 +52,13 @@
 | `same_form_legal_keep` 中日同形/合法保留 | 71 |
 | `not_duplicate_keep` 同刊不同页/非重复保留 | 48 |
 | `fixed_official_japanese_from_wikidata` 按 Wikidata 官方日文题名修正 | 32 |
+| `fixed_official_japanese_from_research` 按日文维基/官方页复核修正 | 13 |
 | `official_chinese_version_keep` 官方中文/区域版保留 | 27 |
 | `resolved_by_P0` 已由 P0 继承源头修正 | 3 |
-| `hold_unverified` 待人工/缺外部证据 | 15 |
-| `hold_unverified_non_cp932` 非日标字形待核 | 1 |
+| `hold_unverified` 待人工/缺外部证据 | 3 |
 
-- 32 条 P1 修正全部同时满足：Wikidata QID 存在、`ja_label`/别名匹配新原名、平台交集成立、`evidence_url=https://www.wikidata.org/wiki/Q...`；写入 `v5_original_overrides`（batch `V5_P1_candidate_fix`），字段 diff 见 `v5_p1_field_diff.csv`。
-- 官方中文版（iQue/神游机、中国大陆/港台中文版）保留原中文题名，不做机械繁简转换；48 条同刊疑似重复逐组核对来源页码，未发现同页 bbox 重叠，按 Q22 保留；未确认外部证据的 16 条单列保留。
+- 45 条 P1 修正：其中 32 条按 Wikidata 官方日文题名（`ja_label`/平台交集/URL 全部核对，batch `V5_P1_candidate_fix`）；另有 13 条按日文维基/官方发布页补充复核修正（桃太郎传说、银河英雄传说、史記英雄伝、三國志VII×2、サクラ大戦オンライン、三國志12、聖魔導物語、大航海時代外伝、仙剣奇侠伝、戦国夢幻、カムライ-神来-、侍～SAMURAI～；batch `V5_P1_research_round2`）。字段 diff 见 `v5_p1_field_diff.csv`。
+- 官方中文版（iQue/神游机、中国大陆/港台中文版）保留原中文题名，不做机械繁简转换；48 条同刊疑似重复逐组核对来源页码，未发现同页 bbox 重叠，按 Q22 保留；仍缺硬证据的 3 条保留（斩夜叉圆舞曲、三國志 GBA、零 Zero）。
 
 ### 三源未命中长尾复核（`unmatched_499_review.csv`）
 
@@ -89,7 +89,7 @@
 |---|---|
 | `ucg_v5_rc1.sqlite` | v5_rc1 独立数据库（含 v5_* 覆盖表/视图；v4/v3 原表保留） |
 | `query_v5.py` | v5 查询脚本（active 正式条目；`gaps`/`auxiliary`/`stats`） |
-| `scripts/` | `build_v5.py`、`apply_p1_p2.py`、`apply_manual_confirmations.py`、`make_reports.py`、`analyze_unmatched.py`、`work_key_aggregation_v5.py`、`regression_check.py`、`validate_v5.py`、`verify_evidence.py`、`recover_evidence*.py` |
+| `scripts/` | `build_v5.py`、`apply_p1_p2.py`、`apply_p1_research_round2.py`、`apply_manual_confirmations.py`、`make_reports.py`、`analyze_unmatched.py`、`work_key_aggregation_v5.py`、`regression_check.py`、`validate_v5.py`、`verify_evidence.py`、`recover_evidence*.py` |
 | `inputs/` | 本轮输入 brief/两份审计 CSV 副本（Wikidata 在仓库 `reference/`） |
 | `P0_diff_report.csv` `P0_field_diff.csv` | 227 条确认错误逐条闭环 + 285 条字段级 diff |
 | `P0_suggested_and_pending_decisions.csv` | 5 待核 + 3 建议规范的逐条记录 |
@@ -107,4 +107,4 @@
 
 - 没有改 `main`、没有覆盖 v4 原库或原始输入文件；全部变更在本分支副本。
 - 没有重扫原始 38 份 PDF；`title_zh` 仅按用户人工对照原刊确认修正 5 条 OCR 错字，其余 9,755 条与 v4 一致；未猜测任何未确认 OCR。
-- 未命中长尾实际为 2,831 条（brief 约 499 为原始审计估计）；未将其冒充已全部外部核验，388 条高风险标记仍待人工复核。P1 仍有 16 条 `hold_unverified`，P0 的 227 条已按外部证据/抓取恢复全部闭环。v5 仍是 `rc1` 候选版，待人工抽查后再决定合并。
+- 未命中长尾实际为 2,831 条（brief 约 499 为原始审计估计）；未将其冒充已全部外部核验，388 条高风险标记仍待人工复核。P1 仍有 3 条 `hold_unverified`，P0 的 227 条已按外部证据/抓取恢复全部闭环。v5 仍是 `rc1` 候选版，待人工抽查后再决定合并。

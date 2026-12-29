@@ -59,7 +59,7 @@ def main():
         # P1 dispositions
         disp=list(csv.DictReader(open(os.path.join(V5_DIR,'candidates_197_disposition.csv'),encoding='utf-8-sig',newline='')))
         dc=Counter(r['disposition'] for r in disp)
-        add('candidates_197_all_and_fixed32', len(disp)==197 and dc['fixed_official_japanese_from_wikidata']==32, dict(dc))
+        add('candidates_197_all_fixed45_holds3', len(disp)==197 and dc['fixed_official_japanese_from_wikidata']==32 and dc['fixed_official_japanese_from_research']==13 and dc['hold_unverified']==3, dict(dc))
         # unmatched, year, work key, regression
         un=list(csv.DictReader(open(os.path.join(V5_DIR,'unmatched_499_review.csv'),encoding='utf-8-sig',newline='')))
         add('unmatched_review_actual_2831', len(un)==2831, len(un))
@@ -74,6 +74,7 @@ def main():
         # P1 override URLs direct
         p1bad=[r[0] for r in db.execute("SELECT record_id FROM v5_original_overrides WHERE batch_id='V5_P1_candidate_fix' AND (evidence_url NOT LIKE 'https://www.wikidata.org/wiki/Q%' OR new_original='')")]
         add('P1_32_overrides_have_wikidata_url', cnt("SELECT COUNT(*) FROM v5_original_overrides WHERE batch_id='V5_P1_candidate_fix'")==32 and not p1bad, p1bad[:5])
+        add('P1_research_round2_13_overrides_have_url', cnt("SELECT COUNT(*) FROM v5_original_overrides WHERE batch_id='V5_P1_research_round2'")==13 and cnt("SELECT COUNT(*) FROM v5_original_overrides WHERE batch_id='V5_P1_research_round2' AND (evidence_url='' OR new_original='')")==0, cnt("SELECT COUNT(*) FROM v5_original_overrides WHERE batch_id='V5_P1_research_round2'"))
         # P0 source propagation check
         src=db.execute("SELECT COUNT(*) FROM v5_original_overrides WHERE batch_id='V5_P0_inheritance_sync'").fetchone()[0]
         add('P0_inherited_source_sync_6', src==6, src)
@@ -98,7 +99,7 @@ def main():
         hit=[x for x in r['results'] if x['record_id']=='CAL-eb462f920cdf']
         addt('primary_铁拳6_街机_TEKKEN_6', r['total_records']==1 and hit and hit[0]['effective_original_title']=='TEKKEN 6' and hit[0]['v4_original_status']=='verified_fill_official', f"total={r['total_records']}")
         r=cli('primary','--original-filter','v5_filled','--limit','0','--json')
-        addt('primary_filter_v5_filled_205', r['total_records']==205 and all(x['effective_original_source']=='v5_remediation' for x in r['results']), f"total={r['total_records']}")
+        addt('primary_filter_v5_filled_218', r['total_records']==218 and all(x['effective_original_source']=='v5_remediation' for x in r['results']), f"total={r['total_records']}")
         r=cli('primary','--original-filter','missing','--limit','0','--json')
         addt('primary_filter_missing_1_dfa4', r['total_records']==1 and r['results'][0]['record_id']=='CAL-dfa4cab0c8bc', f"total={r['total_records']}")
         r=cli('gaps','--json')

@@ -1,9 +1,9 @@
 # UCG v5_rc1 验证报告
 
-- 检查: 23/23 通过，失败 0
+- 检查: 24/24 通过，失败 0
 - CLI 测试: 13/13 通过
 - v4 基线 SHA-256: `e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789`
-- v5 库 SHA-256: `ead82718df9671d1a5389d64eab8df8696ebe3e085e02f4641e5559b0ce522bc`
+- v5 库 SHA-256: `794cf575ee680cf4f56fa692e8f159ac7472c8cf5fcee23efdcec9543e960e60`
 
 | 检查 | 结果 | 详情 |
 |---|---|---|
@@ -18,13 +18,14 @@
 | `manual_scan_review_6_rows_all_human_confirmed` | PASS | [] |
 | `CAL_dfa4cab0c8bc_empty_ambiguous_hold_multi_sku` | PASS | {'effective_original_title': '', 'v5_record_status': 'active', 'v5_note': '原刊合并双版本报道：官方仅发售两个独立 SKU（カブトVer./クワガタVer.）；保持 ambiguous_hold，不构造合并原名'} |
 | `title_zh_5_human_confirmed_OCR_corrections_9755_unchanged` | PASS | {'changed': 5, 'bad': [], 'human_confirmations': 6, 'title_zh_overrides': 5} |
-| `candidates_197_all_and_fixed32` | PASS | {'same_form_legal_keep': 71, 'fixed_official_japanese_from_wikidata': 32, 'hold_unverified': 15, 'not_duplicate_keep': 48, 'official_chinese_version_keep': 27, 'resolved_by_P0': 3, 'hold_unverified_non_cp932': 1} |
+| `candidates_197_all_fixed45_holds3` | PASS | {'same_form_legal_keep': 71, 'official_chinese_version_keep': 27, 'fixed_official_japanese_from_wikidata': 32, 'not_duplicate_keep': 48, 'fixed_official_japanese_from_research': 13, 'hold_unverified': 3, 'resolved_by_P0': 3} |
 | `unmatched_review_actual_2831` | PASS | 2831 |
 | `year_gap_1066_82_984` | PASS | Counter({'not_printed_in_source': 984, 'filled_from_date_as_printed': 82}) |
 | `work_key_splits_53_rows_17_groups_31_changed` | PASS | (53, 17, 31) |
 | `work_key_aggregation_audit_469_triggers` | PASS | 469 |
 | `regression_all_pass` | PASS | (20, 20) |
 | `P1_32_overrides_have_wikidata_url` | PASS | [] |
+| `P1_research_round2_13_overrides_have_url` | PASS | 13 |
 | `P0_inherited_source_sync_6` | PASS | 6 |
 | `layers_preserved_primary_aux_unknown` | PASS | (31696, 458) |
 | `platform_exclusive_fixes_10_applied` | PASS | [] |
@@ -34,7 +35,7 @@
 | CLI 测试 | 结果 | 详情 |
 |---|---|---|
 | `primary_铁拳6_街机_TEKKEN_6` | PASS | total=1 |
-| `primary_filter_v5_filled_205` | PASS | total=205 |
+| `primary_filter_v5_filled_218` | PASS | total=218 |
 | `primary_filter_missing_1_dfa4` | PASS | total=1 |
 | `gaps_1_dfa4` | PASS | total=1 |
 | `P0_inherited_sync_捉猴啦_all_sarugetchu2` | PASS | total=4 |
