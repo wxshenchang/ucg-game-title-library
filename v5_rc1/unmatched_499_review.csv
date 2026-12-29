@@ -5,7 +5,7 @@ CAL-006310928771,REF04,18,恐怖惊魂夜 ADVANCE,かまいたちの夜～アド
 CAL-006953c3be1a,REF29,5,杀手47 高清合集,Hitman HD Trilogy,X360/PS3,,1月29日,title_number_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_number_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-007f0ae8b203,REF01,162,魔神英雄传外传,魔神英雄伝ワタル外伝,FC,1990,3月23日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-00a32209b36f,REF07,42,靛青预言,Indigo Prophecy,PS2/Xbox,2005,9月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-0113fa4fa3e9,REF03,31,战网 洛克人EXE2,BATTLE NETWORK ROCKMANEXE2,GBA,2001,12月14日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-0113fa4fa3e9,REF03,31,战网 洛克人EXE2,BATTLE NETWORK ROCKMANEXE2,GBA,2001,12月14日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-016b1ecb6ff5,REF14,39,真・三国无双5 特别版,真・三國無双5 Special,PS2,2008,10月2日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-016e0d3a800d,REF22,54,拉比拉比外传 魔女的猫,ラビラビ外伝 Witch's Cat,3DS,2011,6月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-016f274b3939,REF36,107,喷射小子 豪华版,デ・ラ・ジェットセットラジオ,DC,2001,1月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -30,7 +30,7 @@ CAL-0316a2ffeab0,REF17,43,真・三国无双5 Special,真・三國無双5 Specia
 CAL-03796e3ed391,REF11,13,龙珠Z 真武道会2,Dragon Ball Z: Shin Budokai – Another Road,PSP,2007,3月20日,title_number_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_number_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-0388b26f8f0e,REF19,46,我的新娘,俺の嫁 ～あなただけの花嫁～,X360,2010,10月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-0389f61e1b68,REF03,6,ADVANCE GTA,ADVANCE GTA,GBA,2001,3月21日,title_equals_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_equals_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
-CAL-0394e486ee76,REF37,335,战锤40K 暗潮,"Warhammer 40,000: Darktide",PC/XOne/XS,2022,11月30日,numeric_serial_mismatch,hold_unverified,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核
+CAL-0394e486ee76,REF37,335,战锤40K 暗潮,"Warhammer 40,000: Darktide",PC/XOne/XS,2022,11月30日,numeric_serial_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-0396f1e15139,REF36,111,寂静岭互动小说版,PLAYABLE NOVEL SILENT HILL,GBA,2001,3月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-03995716686b,REF06,56,大金刚 丛林劲鼓,ドンキーコング ジャングルビート,NGC,2004,12月16日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-03dc1decfa59,REF08,55,思考 紧急出口,カンガエル EXIT,PSP,2006,9月7日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -63,15 +63,15 @@ CAL-06153ef2479a,REF07,56,网球王子 校庆王子,テニスの王子様 学園
 CAL-06681dd060d5,REF04,39,索尼克百万收藏集,ソニック メガコレクション,NGC,2002,12月19日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-068aa66a9850,REF01,225,46亿年物语前往遥远的伊甸,46 億年物語はるかなるエデンへ,SFC,1992,12月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-068bcba3b7f2,REF06,6,星灵迷云 回声之夜,NEBULA ECHONIGHT,PS2,2004,1月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-06d11a8fba5b,REF03,5,DDR 四度混音,DanceDanceRevolution 4th MIX,PS,2001,3月15日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-06d11a8fba5b,REF03,5,DDR 四度混音,DanceDanceRevolution 4th MIX,PS,2001,3月15日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-0731e3ae6a0e,REF38,310,科林麦克雷拉力 尘埃,Colin McRae:DiRT,PS3/X360,2007,6月15日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-0741b2765e06,REF22,14,最终幻想IV 完全收藏,ファイナルファンタジーIV コンプリートコレクション－ファイナルファンタジーIV＆ジ・アフターイヤーズ－,PSP,2011,3月24日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-07518302d40e,REF01,201,忍者武雷传说,忍者武雷伝説,MD,1991,12月6日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-075da30c2833,REF04,7,异度传说 一章 力的意志,XENOSAGA Episode I 力への意志,PS2,2002,2月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-077dbaa64a48,REF38,193,马力欧对咚奇刚,Mario vs. Donkey Kong,GBA,2004,5月24日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-0789f529b33e,REF29,54,猎人的战利品2 美国,Hunter's Trophy 2 – America,X360/PS3,,X360:5月17日、PS3:9月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-079ca9adbf24,REF02,14,DDR 迪斯尼音乐热浪,DanceDanceRevolution Disney’s Rave,PS,2000,11月30日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
-CAL-07a44aba182a,REF38,232,咚奇刚鼓3,ドンキーコンガ3 食べ放題! 春もぎたて50曲♪,NGC,2005,3月17日,numeric_serial_mismatch,hold_unverified,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核
+CAL-079ca9adbf24,REF02,14,DDR 迪斯尼音乐热浪,DanceDanceRevolution Disney’s Rave,PS,2000,11月30日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
+CAL-07a44aba182a,REF38,232,咚奇刚鼓3,ドンキーコンガ3 食べ放題! 春もぎたて50曲♪,NGC,2005,3月17日,numeric_serial_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-07b8f85d100f,REF36,286,梦幻骑士V 世代传承,グローランサーV ジェネレーションズ,PS2,2006,8月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-07dc2881a961,REF36,149,信长异闻,信長異聞,GBA,2002,7月4日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-07e452325ff2,REF01,325,心跳回忆剧场 vol.1 虹色青春,ときめきメモリアルドラマ vol.1 虹色の青春,PS/SS,1997,7月10日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -136,8 +136,8 @@ CAL-0ecd335848c3,REF19,17,英雄不再 英雄们的乐园,NO MORE HEROES 英雄�
 CAL-0ecf2176426c,REF31,168,激投战士,激投戦士 ナゲルンダー,3DS,2015,2015年1月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-0eddfe51672c,REF36,231,彩京射击收藏系列Vol.2 战国ACE&战国之刃,彩京シューティングコレクション Vol.2 戦国エース&戦国ブレード,PS2,2004,12月2日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-0ee655d9f131,REF25,42,光环4,Halo 4,X360,2012,11月4日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-0eef89fac931,REF38,131,J联赛创造球会 ADVANCE,J.LEAGUE プロサッカークラブをつくろう! アドバンス,GBA,2002,9月5日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
-CAL-0ef29c281c6c,REF17,37,神鬼寓言II 年度版,Fable 2: Game Of The Year Edition,X360,2009,9月17日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-0eef89fac931,REF38,131,J联赛创造球会 ADVANCE,J.LEAGUE プロサッカークラブをつくろう! アドバンス,GBA,2002,9月5日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
+CAL-0ef29c281c6c,REF17,37,神鬼寓言II 年度版,Fable 2: Game Of The Year Edition,X360,2009,9月17日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-0f00978b74f7,REF36,184,极速赛车 美国版,アウトモデリスタ ユーエスチューンド,PS2,2003,9月11日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-0f01e75c442e,REF36,170,RUNEⅡ 科尔丁之匙的秘密,ルーンⅡ ～コルテンの鍵の秘密～,NGC,2003,2月13日,title_latin_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_latin_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-0f10e31fdbd1,REF36,94,超时空要塞PLUS,MACROSS PLUS ~GAME EDITION~,PS,2000,6月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -228,7 +228,7 @@ CAL-17ea5a1ae51f,REF29,50,真·高达无双,真・ガンダム無双,PS3/PSV,,12
 CAL-17f5aec5daf5,REF38,187,塞尔达传说 四支剑+,ゼルダの伝説 4つの剣+,NGC,2004,3月18日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-1803ff96c6d2,REF31,56,重力漫游,Constant C,X360,,3月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-180aa3d52205,REF38,227,新纪幻想 圣魔之魂2,新紀幻想スペクトラルソウルズII,PS2/PSP,2005,1月27日,title_number_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_number_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
-CAL-1848a9771923,REF31,39,LoveLive! 学院偶像天堂,ラブライブ! School idol paradise,PSV,,8月28日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-1848a9771923,REF31,39,LoveLive! 学院偶像天堂,ラブライブ! School idol paradise,PSV,,8月28日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-186d5fd93e88,REF31,233,战国无双4-II,戦国無双4-II,PS4/PS3,2015,2015年2月11日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-1883eca2e8ee,REF38,49,灵魂能力,Soul Calibur,DC,1999,8月5日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-18a1965e7eca,REF36,207,CT特种部队3,CT Special Forces 3,GBA,2004,4月7日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -252,7 +252,7 @@ CAL-1a2b9e636878,REF38,190,杀手47 契约,Hitman: Contracts,PC/PS2/Xbox,2004,4�
 CAL-1a30e9ff692c,REF01,191,小雪人兄弟,スノーブラザーズジュニア,GB,1991,5月24日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-1a324745634a,REF04,40,钻子先生 钻探岛,ミスタードリラー ドリルランド,NGC,2002,12月20日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-1a49dd0fb843,REF36,216,SD高达 FORCE,SDガンダムフォース,GBA,2004,8月2日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-1a50273461bc,REF31,25,新Loveplus+,NEWラブプラス+,3DS,,3月27日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-1a50273461bc,REF31,25,新Loveplus+,NEWラブプラス+,3DS,,3月27日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-1a73b32962cd,REF25,16,山脊赛车 无边,Ridge Racer Unbounded,PS3/X360,2012,3月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-1a7e708b4c15,REF05,8,洛克人 EXE 传送,ロックマン エグゼ トランスミッション,NGC,2003,3月6日,title_latin_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_latin_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-1a8b6043af96,REF22,48,重装机兵2 重装上阵,メタルマックス2：リローデッド,NDS,2011,12月8日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -283,7 +283,7 @@ CAL-1c36e9ee28df,REF31,221,屋顶的警察,Rooftop Cop,Mac/Windows,,,,no_issue_f
 CAL-1c370823519d,REF36,79,格斗之王99,The King of Fighters'99 ~Millennium Battle~,NG,1999,9月23日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-1c3bed84df4a,REF36,128,THE 警察官 新宿24小时,THE 警察官 新宿24時,PS2,2001,11月15日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-1c456352794b,REF36,155,合金之枪,メタルガン・スリンガー,GBA,2002,9月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-1c6638cb91eb,REF36,296,我们的太阳DS,ボクらの太陽 Django&Sabata,NDS,2006,11月16日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-1c6638cb91eb,REF36,296,我们的太阳DS,ボクらの太陽 Django&Sabata,NDS,2006,11月16日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-1c6bea504d65,REF38,122,实况足球2002,Winning Eleven 2002,PS,2002,4月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-1c7d69479c38,REF08,57,.hack//G.U. Vol.2 思念之声,.hack//G.U. Vol.2 君想フ声,PS2,2006,9月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-1c8736154e7f,REF37,95,第2次超级机器人大战Z 破界篇,第2次スーパーロボット大戦Z 破界篇,PSP,2011,4月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -294,7 +294,7 @@ CAL-1d6bb67b5494,REF36,145,Advance GT2,アドバンスGT2,GBA,2002,4月26日,,no
 CAL-1d748f759b49,REF01,294,RPG 制作大师 2,RPGツクール2,SFC,1996,1月31日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-1d91ece8004a,REF04,12,世界足球 胜利十一人2002,WORLD SOCCER Winning Eleven 2002,PS,2002,4月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-1d976d6037fd,REF06,54,机动战士高达 高达vs.Z高达,機動戦士ガンダム ガンダムvs.Zガンダム,PS2/NGC,2004,12月9日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-1dabb419e251,REF19,17,横行霸道IV 自由城轶事,Grand Theft Auto: Episodes From Liberty City,PS3,2010,4月13日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-1dabb419e251,REF19,17,横行霸道IV 自由城轶事,Grand Theft Auto: Episodes From Liberty City,PS3,2010,4月13日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-1dace3aab5c3,REF17,21,真·三国无双5 帝国,真・三國無双5 Empires,PS3及X360,2009,5月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-1dba376953e7,REF01,149,雷霆力量 II MD,サンダーフォース II MD,MD,1989,6月15日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-1dbe6f910fb5,REF04,29,柏德之门：黑暗联盟,Baldur Gate: Dark Alliance,Xbox,2002,10月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -344,7 +344,7 @@ CAL-212705ddaeff,REF38,275,罪恶装备XX SLASH,Guilty Gear XX SLASH,PS2,2006,4�
 CAL-21275f9c87b6,REF07,28,阴阳大战记 霸者之印,陰陽大戦記 覇者の印,PS2,2005,6月23日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-214ef6ec6f1b,REF36,67,血腥咆哮2,Bloody Roar 2: Bringer of the New Age,PS,1999,1月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-218169b69b4d,REF38,106,猎头者,Headhunter,DC,2001,11月16日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-2186a7538e7e,REF01,326,街头霸王 EX plus α,ストリートファイターEXplusα,PS,1997,7月17日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-2186a7538e7e,REF01,326,街头霸王 EX plus α,ストリートファイターEXplusα,PS,1997,7月17日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-21b424167213,REF29,58,超级机器人大战OG 黑暗禁狱,スーパーロボット大戦OG ダークプリズン,PS3,,11月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-21d03eda2c92,REF06,50,超级大战争1+2,ゲームボーイウォーズアドバンス1+2,GBA,2004,11月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-21d38be41b96,REF38,40,血腥咆哮2,Bloody Roar 2: Bringer of the New Age,PS,1999,1月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -362,7 +362,7 @@ CAL-229a1978d41d,REF36,237,马里奥聚会ADVANCE,マリオパーティ ADVANCE,
 CAL-22d1a59f898a,REF32,60,如龙0 免费程序 for PlayStation Vita,龍が如く0 基本無料アプリ for PlayStationVita,PSV,,2月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-230b0205b5f6,REF36,291,死神 BLEACH 刀刃战士,BLEACH~ブレイド・バトラーズ~,PS2,2006,10月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-2319ea40adb9,REF04,33,From TV animation ONE PIECE 七岛的大秘宝,From TV animation ONE PIECE ナナツ島の大秘宝,GBA,2002,11月15日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-232d73b63fd8,REF01,335,光明力量III第1章王都的巨神,シャイニング・フォース3シナリオ1王都の巨神,SS,1997,12月11日,"numeric_serial_mismatch,title_latin_absent_in_original",hold_unverified,"自动风险标记：numeric_serial_mismatch,title_latin_absent_in_original；需人工语义/平台复核"
+CAL-232d73b63fd8,REF01,335,光明力量III第1章王都的巨神,シャイニング・フォース3シナリオ1王都の巨神,SS,1997,12月11日,"numeric_serial_mismatch,title_latin_absent_in_original",reviewed_keep_translation_or_abbreviation,"自动风险标记：numeric_serial_mismatch,title_latin_absent_in_original；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值"
 CAL-234eb648ffea,REF01,178,西游记世界Ⅱ天上界的魔神,西遊記ワールドⅡ天上界の魔神,FC,1990,12月7日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-2360049bba10,REF14,31,召唤之夜2,サモンナイト2,NDS,2008,8月7日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-237f5b72c0ee,REF14,7,我的造型师,MyStylist,PSP,2008,2月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -372,7 +372,7 @@ CAL-23e7911e8dfb,REF38,211,看我龙显神威,我が竜を見よ,PS2,2004,10月2
 CAL-23f93c6e7b93,REF05,12,.hack// 绝对包围 Vol.4,.hack// 絶対包囲 Vol.4,PS2,2003,4月10日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-240c78039c2b,REF01,335,水浒传 天导一百零八星,水滸伝・天導一〇八星,PS/SS,1997,12月18日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-2424fbd6a879,REF03,25,郑问之三国志,鄭問之三国志,PS2,2001,11月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-242ba3367cff,REF38,106,VR网球2,Power Smash 2 Sega Professional Tennis,DC,2001,11月15日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-242ba3367cff,REF38,106,VR网球2,Power Smash 2 Sega Professional Tennis,DC,2001,11月15日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-24435768bcb2,REF38,71,SD高达G世纪F,SD GUNDAM G GENERATION F,PS,2000,8月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-245540e24128,REF38,219,大众高尔夫 携带版,みんなのGOLF ポータブル,PSP,2004,12月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-24562cbf0ab5,REF14,37,乐高蝙蝠侠,Lego Batman,Wii、NDS、PSP、PS2、PS3及X360,2008,9月23日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -407,7 +407,7 @@ CAL-275b84e44ccd,REF36,209,光明力量 暗龙复活,Shining Force: Resurrection
 CAL-27a875781df3,REF38,166,魔界英雄记马克西莫2 机械怪兽的野心,魔界英雄記マキシモ マシンモンスターの野望,PS2,2003,9月18日,title_number_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_number_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-27c4789a8f71,REF01,297,恶魔战士夜之战士们,ヴァンパイアTheNightWarriors,PS,1996,3月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-27c737bef06e,REF38,97,黄金太阳 被开启的封印,黄金の太陽 開かれし封印,GBA,2001,8月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-27e3c9e6b8b4,REF37,314,COD 先锋,Call of Duty Vanguard,PC/PS4/PS5/XOne/XS,2021,11月5日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-27e3c9e6b8b4,REF37,314,COD 先锋,Call of Duty Vanguard,PC/PS4/PS5/XOne/XS,2021,11月5日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-27e6f09e21c5,REF06,32,格斗之王 最强冲击,KOF マキシマムインパクト,PS2,2004,8月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-280adc21d241,REF37,190,星球大战 前线,Star Wars Battlefront,PC/PS4/XOne,2015,11月17日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-2812083e3e8b,REF37,290,漫威复仇者联盟,Marvel's Avengers,PC/PS4/XOne,2020,9月4日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -453,7 +453,7 @@ CAL-2a8553339877,REF38,132,.hack恶性变异Vol.2,.hack悪性変異 Vol.2,PS2,20
 CAL-2a996647315c,REF38,213,牧场物语 Oh! 美丽人生,牧場物語 Oh!ワンダフルライフ,PS2,2004,11月11日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-2aae408c9c59,REF36,80,SNK VS CAPCOM 卡片战士,SNK VS. CAPCOM 激突カードファイターズ SNKサポーターズバージョン・CAPCOMサポーターズバージョン,NGP,1999,10月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-2ac5120aa738,REF01,261,超级三国志,スーパー三國志,SFC,1994,8月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-2b15af7a6531,REF36,97,世界足球 实况胜利十一人2000 U-23金牌的挑战,WORLD SOCCER WE U-23,PS,2000,8月23日,numeric_serial_mismatch,hold_unverified,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核
+CAL-2b15af7a6531,REF36,97,世界足球 实况胜利十一人2000 U-23金牌的挑战,WORLD SOCCER WE U-23,PS,2000,8月23日,numeric_serial_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-2b264eabf2d7,REF32,53,空之舟Q,Airship Q,PSV,,11月19日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-2b272dc27855,REF38,294,太鼓之达人 大七代目,太鼓の達人 ドカッ! と大盛り七代目,PS2,2006,12月7日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-2b2c04a32f22,REF05,8,星之海洋3 直到时间的尽头,STAR OCEAN 3 Till the End of Time,PS2,2003,2月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -530,7 +530,7 @@ CAL-303eb0c96622,REF37,331,守望先锋 归来,Overwatch 2,NS/PC/PS4/PS5/XOne/XS
 CAL-306392d9a6e4,REF22,17,女装校园恋曲2 携带版 两位姐姐,乙女はお姉さまに恋してる Portable ～2人のエルダー～,PSP,2011,4月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-3068fdaaaf81,REF01,266,极上沙罗曼蛇,極上パロディウス,SFC,1994,11月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-30714e1d0d0b,REF36,160,魂斗罗 执念,Contra: Hard Spirits,GBA,2002,11月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-30843d36f0c6,REF36,131,大战略ADVANCE,大戦略 For ゲームボーイアドバンス,GBA,2001,12月7日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-30843d36f0c6,REF36,131,大战略ADVANCE,大戦略 For ゲームボーイアドバンス,GBA,2001,12月7日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-3091904a6a62,REF37,336,最终幻想VII核心危机 重聚,クライシス コア -ファイナルファンタジーVII- REUNION,NS/PC/PS4/PS5/XOne/XS,2022,12月13日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-30935076f950,REF19,17,尤迪的工作室 被囚禁的守护者,ユーディーのアトリエ～グラムナートの錬金術士～囚われの守人～,PSP,2010,4月8日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-30a3ee2448e1,REF29,13,梅露露的工作室Plus 艾兰德的炼金术士3,メルルのアトリエ Plus～アーランドの錬金術士3～,PSV,,3月20日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -565,7 +565,7 @@ CAL-3259e670b978,REF38,105,The 警察官 新宿24小时,ザ・警察官 新宿24
 CAL-32665f353cf6,REF06,56,英雄传说 白发魔女,英雄伝説 ガガーブトリロジー 白き魔女,PSP,2004,12月16日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-326932a23800,REF25,47,太鼓之达人 Wii 超豪华版,太鼓の達人 Wii 超ごうか版,Wii,2012,11月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-32845887fd76,REF36,116,疯狂出租车2,CRAZY TAXI 2,DC,2001,5月31日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-329b9274a693,REF01,337,GT赛车,Gran Turismo,PS,1997,12月23日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-329b9274a693,REF01,337,GT赛车,Gran Turismo,PS,1997,12月23日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-32edaea254cb,REF38,312,怪物农场DS,かいて しゃべって はじめよう！モンスターファームDS,NDS,2007,7月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-32ff6bae168a,REF38,333,大众高尔夫 携带版2,みんなのGOLF ポータブル2,PSP,2007,12月6日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-330f1fbf0120,REF03,29,樱大战GB2 闪电作战,サクラ大戦GB2 サンダーボルト作戦,GBC,2001,12月6日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -602,7 +602,7 @@ CAL-363f8200311d,REF19,30,太鼓之达人DS 妖怪大决战,太鼓の達人 DS �
 CAL-36551ed78dfc,REF29,53,摩纳哥 你的就是我的,Monaco: What's Yours Is Mine,X360,,4月19日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-366eb6f36ce6,REF38,276,实况足球10,WORLD SOCCER WINNING ELEVEN 10,PS2,2006,4月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-36f2278f1baf,REF38,183,诺拉斯战士 无尽的任务,Champions of Norrath: Realms of EverQuest,PS2,2004,2月10日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-37173e7a38b9,REF38,302,COD 通向胜利之路,Call of Duty: Roads to Victory,PSP,2007,3月13日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-37173e7a38b9,REF38,302,COD 通向胜利之路,Call of Duty: Roads to Victory,PSP,2007,3月13日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-3747d42c6615,REF08,45,.hack//G.U. Vol.1 再生,.hack//G.U. Vol.1 再誕,PS2,2006,5月18日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-37619c9697fc,REF07,21,冒险王比特 黑暗世纪,冒険王ビィト ダークネスセンチュリー,PS2,2005,4月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-3767763c0d9d,REF36,289,浪客剑心 燃烧！京都轮回,るろうに剣心－明治剣客浪漫譚－,PS2,2006,9月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -648,7 +648,7 @@ CAL-3ac0cab0d4b8,REF04,34,超级猴球2,スーパーモンキーボール2,NGC,2
 CAL-3ac7bc47172e,REF36,175,忍者刑警,Ninja Cop,GBA,2003,4月11日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-3acb795f1f9b,REF01,139,北野武的战国风云儿,たけしの戦国風雲児,FC,1988,11月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-3ad2369808ea,REF11,30,最终幻想XII 国际版,ファイナルファンタジーXII インターナショナル ゾディアックジョブシステム,PS2,2007,8月9日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-3ad64e3ada03,REF01,287,心跳回忆 forever with you,ときめきメモリアル～foreverwithyou～,PS,1995,10月13日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-3ad64e3ada03,REF01,287,心跳回忆 forever with you,ときめきメモリアル～foreverwithyou～,PS,1995,10月13日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-3ad71cd20ddd,REF02,9,实况世界足球2000,実況ワールドサッカー2000,PS2,2000,8月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-3afcb227933c,REF38,182,真·女神转生Ⅲ 夜想曲狂热版,真・女神転生III-NOCTURNE マニアクス,PS2,2004,1月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-3b059d29ce56,REF38,236,火焰之纹章 苍炎之轨迹,ファイアーエムブレム 蒼炎の軌跡,NGC,2005,4月20日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -713,7 +713,7 @@ CAL-41b41804213f,REF36,245,翼神 千兆战机 世纪,翼神GIGAWING GENERATIONS
 CAL-41bb62d4ec19,REF17,59,功夫玩偶,Rag Doll Kung Fu: Fists of Plastic,PS3,2009,4月9日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-41c1745dadde,REF17,52,机动战士高达 高达对高达NEXT PLUS,機動戦士ガンダム ガンダム VS. ガンダム NEXT PLUS,PSP,2009,12月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-41dd47c1922c,REF05,18,索尼克大冒险 DX,ソニックアドベンチャー デラックス,NGC,2003,6月19日,title_latin_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_latin_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
-CAL-41f60e1b1342,REF31,30,出包王女Darkness 战斗狂欢,To LOVEる-とらぶる-ダークネス バトルエクスタシー,PSV,,5月22日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-41f60e1b1342,REF31,30,出包王女Darkness 战斗狂欢,To LOVEる-とらぶる-ダークネス バトルエクスタシー,PSV,,5月22日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-41fafd1ad840,REF17,47,异说 最终幻想 国际版,ディシディア ファイナルファンタジー ユニバーサル チューニング,PSP,2009,11月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-42363c5de165,REF02,14,大头拳击2,Ready to Rumble BOXING Round 2,PS,2000,11月1日（美版）,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-42369ab170dd,REF02,9,樱大战GB～檄・花组入队！～,サクラ大戦GB～檄・花組入隊！～,GBC,2000,7月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -811,7 +811,7 @@ CAL-4a10ce25dcd5,REF38,88,es,es,DC,2001,4月5日,title_equals_original,no_issue_
 CAL-4a12299f4b70,REF36,208,新天魔界 混沌时代 IV,新天魔界 ジェネレーション オブ カオス IV,PS2,2004,4月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-4a174147e75e,REF32,34,初音未来 未来计划 豪华版,初音ミク Project mirai でらっくす,3DS,,5月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-4a3a50b7e514,REF11,28,噗呦噗呦,ぷよぷよ！,Wii,2007,7月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-4a6d7dbcbfea,REF37,147,COD 幽灵,Call of Duty: Ghosts,PC/PS3/Wii U/X360,2013,11月5日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-4a6d7dbcbfea,REF37,147,COD 幽灵,Call of Duty: Ghosts,PC/PS3/Wii U/X360,2013,11月5日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-4aadcea5f626,REF36,104,口袋妖怪 水晶,Pocket Monster Crystal,GBC,2000,12月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-4ace7786adfa,REF36,65,古惑狼3,Crash Bandicoot 3: Warped,PS,1998,12月31日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-4ad7a16ef22a,REF17,18,女神异闻录 PERSONA,ペルソナ,PSP,2009,4月29日,title_latin_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_latin_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
@@ -829,7 +829,7 @@ CAL-4b8ae4a18466,REF36,175,最终幻想XI 吉拉特的幻影,FINAL FANTASY XI �
 CAL-4b905964e3a6,REF19,46,噬神者 爆裂,God Eater Burst,PSP,2010,10月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-4b97275f0c13,REF36,253,魔野仙踪 OZ,OZ ～OVER ZENITH～,PS2,2005,6月30日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-4b9aac5c0c5b,REF31,92,异度之刃,Xenoblade,N3DS,,,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-4ba7f393ac92,REF38,238,半熟英雄4 七人英雄物语,半熟英雄4 ～7人の半熟英雄～,PS2,2005,5月26日,numeric_serial_mismatch,hold_unverified,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核
+CAL-4ba7f393ac92,REF38,238,半熟英雄4 七人英雄物语,半熟英雄4 ～7人の半熟英雄～,PS2,2005,5月26日,numeric_serial_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-4bb2d35a5cfc,REF19,8,流行音乐 携带版,Pop 'n Music Portable,PSP,2010,2月4日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-4be4acfeb271,REF06,23,超能力特工,Psi-Ops: The Mindgate Conspiracy,PS2/Xbox,2004,6月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-4be95e183c69,REF04,36,真·女神转生 NINE（单机版）,真・女神転生 NINE（スタンドアローン版）,Xbox,2002,12月5日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -907,7 +907,7 @@ CAL-524228d70684,REF25,24,轻音 放学后演唱会 高清版,けいおん！放
 CAL-5251620a1ec6,REF36,275,帝国时代 帝王时代,Age of Empires: Age of Kings,NDS,2006,2月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5257c558a754,REF36,289,思考紧急出口,カンガエル EXIT,PSP,2006,9月7日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-525b6298127e,REF38,121,露娜传说,ルナ～レジェンド,GBA,2002,4月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-529007463651,REF25,8,新 Love Plus,NEW ラブプラス,3DS,2012,2月14日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-529007463651,REF25,8,新 Love Plus,NEW ラブプラス,3DS,2012,2月14日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-5296b4edb414,REF38,313,太鼓之达人DS 触控音乐祭,太鼓の達人DS タッチでドコドン!,NDS,2007,7月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-52bb33bcfc3c,REF25,38,勇气原点 飞翔妖精,ブレイブリーデフォルト FLYING FAIRY,3DS,2012,10月11日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-52bddfefeafd,REF36,164,世界足球 胜利十一人6 最终进化版,WORLD SOCCER WINNING ELEVEN 6 FINAL EVOLUTION,PS2,2002,12月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -916,16 +916,16 @@ CAL-52d6f894aa79,REF38,256,临界速度,Critical Velocity,PS2,2005,10月13日,,n
 CAL-52f4686a4d53,REF03,26,THE 警察官 新宿24小时,THE 警察官 新宿24小時,PS2,2001,11月15日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-533e422ec352,REF31,35,高达Try AGE SP,ガンダムトライエイジSP,3DS,,7月17日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-535132ba5ebe,REF38,197,咚奇刚康加鼓2 劲歌狂欢,ドンキーコンガ2 ヒットソングパレード,NGC,2004,7月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-535d9d64b125,REF36,153,J联盟创造球会！ADVANCE,J.LEAGUE プロサッカークラブをつくろう！アドバンス,GBA,2002,9月5日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
-CAL-536276334b38,REF11,11,VR网球3,Power Smash 3,PS3/PSP/X360,2007,3月8日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-535d9d64b125,REF36,153,J联盟创造球会！ADVANCE,J.LEAGUE プロサッカークラブをつくろう！アドバンス,GBA,2002,9月5日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
+CAL-536276334b38,REF11,11,VR网球3,Power Smash 3,PS3/PSP/X360,2007,3月8日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-536a708be707,REF36,276,怪物王国宝石召唤师,モンスターキングダムジュエルサモナー,PSP,2006,2月23日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-53a82e6370d5,REF36,136,GT赛车概念版 2001 东京,Gran Turismo Concept 2001 TOKYO,PS2,2002,1月1日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-53a82e6370d5,REF36,136,GT赛车概念版 2001 东京,Gran Turismo Concept 2001 TOKYO,PS2,2002,1月1日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-53d107ea992b,REF37,212,SD高达G世代 创世,SDガンダム ジージェネレーション ジェネシス,PS4/PSV,2016,11月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-541553610ac0,REF36,333,摇滚乐队,Rock Band,PS3、PS2及X360,2007,11月20日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-542b6de26e1c,REF38,188,真·三国无双3 帝国,真・三國無双3 Empires,PS2,2004,3月18日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5479b8816aea,REF19,20,一骑当千 交叉冲击,一騎当千 クロスインパクト,PSP,2010,4月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-547f311860bd,REF36,239,数码恶魔传说 天魔变2,デジタル・デビル・サーガ ～アバタール・チューナー2～,PS2,2005,1月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-549c62c51836,REF25,43,COD 黑色行动 解密,Call of Duty: Black Ops Declassified,PSV,2012,11月13日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-549c62c51836,REF25,43,COD 黑色行动 解密,Call of Duty: Black Ops Declassified,PSV,2012,11月13日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-54ab61911210,REF36,261,X战警传说II,X-Men Legends II,Xbox,2005,9月20日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-54b91d2f26f3,REF22,27,战国BASARA 编年史英雄,戦国 BASARA クロニクルヒーローズ,PSP,2011,7月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-54cfafa0af4f,REF04,29,侦探 神宫寺三郎 Innocent Black,探偵 神宮寺三郎 Innocent Black,PS2,2002,10月24日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -940,7 +940,7 @@ CAL-5600b93e1fde,REF14,55,啪嗒嘭2,PATAPON 2 DONCHAKA,PSP,2008,11月27日,,no_
 CAL-5609d8750ccb,REF22,55,水果忍者 Kinect,Fruit Ninja Kinect,X360,2011,8月10日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5630f9781b08,REF08,53,摔角天使 生存者,レッスルエンジェルス サバイバー,PS2,2006,8月24日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5654ddccddc3,REF31,221,翩翩起舞,Bounden,Android/iOS,,,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-566f38eb16cd,REF38,244,和马力欧一起DDR,Dance Dance Revolution with MARIO,NGC,2005,7月14日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-566f38eb16cd,REF38,244,和马力欧一起DDR,Dance Dance Revolution with MARIO,NGC,2005,7月14日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-56b807eeb7b5,REF36,134,马克西莫,MAXIMO,PS2,2001,12月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-56f2d6a1a956,REF29,54,万智牌 旅法师对决 2014,Magic 2014 – Duels of the Planeswalkers,X360/PS3,,6月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5709c11e656c,REF36,141,光明之魂,シャイニングソウル,GBA,2002,3月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -955,7 +955,7 @@ CAL-57ad7c15dae1,REF14,26,头文字D EXTREME STAGE,頭文字D エクストリー
 CAL-57e6202b3e4d,REF36,105,幕末浪漫第二幕 月华的剑士最终修改版,THE LAST BLADE 2 Final edition,DC,2000,12月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-57f1fa777d36,REF36,319,极魔界村 改,極魔界村 改,PSP,2007,8月2日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-57f493a0c377,REF36,267,刺猬明影,Shadow the Hedgehog,NGC,2005,11月15日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-5818f37160df,REF04,27,驭龙少年 TACTICS BREAK,DRAGON DRIVE タクティクスブレイク,PS,2002,10月3日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-5818f37160df,REF04,27,驭龙少年 TACTICS BREAK,DRAGON DRIVE タクティクスブレイク,PS,2002,10月3日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-582458d1801e,REF04,35,犬夜叉 战国伽合战,犬夜叉 戦国お伽合戦,PS,2002,12月5日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5825f4f406db,REF14,25,魔界战记 魔界王子与红月,魔界戦記ディスガイア 魔界の王子と赤い月,NDS,2008,6月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5840fd6b8c92,REF32,60,游戏王ARC-V 卡片力量特别版,遊戯王ARC-V TAGFORCE SPECIAL,PSP,,1月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -965,7 +965,7 @@ CAL-585c17c092c1,REF05,14,N.U.D.E.@,Natural Ultimate Digital Experiment,Xbox,200
 CAL-5868e00221ae,REF05,14,RPG工具 ADVANCE,RPGツクール アドバンス,GBA,2003,4月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-586a7c750dfd,REF32,37,火焰之纹章if,ファイアーエムブレムif,3DS,,6月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5890522bb162,REF38,46,马力欧高尔夫64,Maro Golf 64,N64,1999,6月11日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-589339dde73a,REF36,126,J联盟 胜利11人5,J LEAGUE WINNING ELEVEN5,PS2,2001,10月25日,numeric_serial_mismatch,hold_unverified,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核
+CAL-589339dde73a,REF36,126,J联盟 胜利11人5,J LEAGUE WINNING ELEVEN5,PS2,2001,10月25日,numeric_serial_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-589688f9b9ab,REF07,33,携带互动剧场系列,やるドラシリーズ,PSP,2005,7月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-589a0b9a0629,REF25,17,巫师2 王国刺客 加强版,The Witcher 2: Assassins of Kings Enhanced Edition,X360,2012,4月17日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-58c883d9e343,REF38,162,鬼武者 战略版,鬼武者タクティクス,GBA,2003,7月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -995,9 +995,9 @@ CAL-5a42f94828c0,REF19,24,死亡微笑II X,デススマイルズII X 魔界の�
 CAL-5a600e57813c,REF38,198,纸片马力欧RPG,ペーパーマリオRPG,NGC,2004,7月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5a6600a0fb89,REF32,14,异度之刃X,XenobladeX,Wii U,,,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5ac4fdf24db0,REF31,220,蜉蝣,Ephemerid: A Musical Adventure,Linux/Mac/Windows,,,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-5b4dff57282e,REF37,321,GT赛车7,Gran Turismo 7,PS4/PS5,2022,3月4日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-5b4dff57282e,REF37,321,GT赛车7,Gran Turismo 7,PS4/PS5,2022,3月4日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-5b59c46d9f55,REF38,258,横行霸道 自由城故事,Grand Theft Auto: Liberty City Stories,PSP,2005,10月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-5b6dcaa1cbd9,REF36,76,魔界村WS,魔界村 for ワンダースワン,WSC,1999,7月22日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-5b6dcaa1cbd9,REF36,76,魔界村WS,魔界村 for ワンダースワン,WSC,1999,7月22日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-5b76b800e463,REF38,34,御意见无用2,御意見無用2,PS,1998,10月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5b929a519e1b,REF36,208,杀手47 契约,Hitman: Contracts,PS2,2004,4月20日,title_number_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_number_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-5ba0efea49bf,REF01,152,竞速迷你四驱车日本杯,レーサーミニ四駆ジャパンカップ,FC,1989,8月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1030,14 +1030,14 @@ CAL-5e74705bb6b4,REF38,57,苍魔灯,蒼魔灯,PS,1999,12月9日,,no_issue_found_
 CAL-5e91ed229ce8,REF29,55,兄弟 双子传说,Brothers: a Tale of Two Sons,X360/PS3,,X360:8月7日、PS3:9月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5e9a2ec38ebd,REF02,15,纯白之预言者,FAVORITE DEAR 純白の預言者,PS,2000,12月7日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5eaa6bb90abb,REF02,6,出租英雄NO.1,RENT A HERO NO.1,DC,2000,5月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-5ebe0fcea54d,REF32,61,无冬OL,Neverwinter Online,XOne,,3月31日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-5ebe0fcea54d,REF32,61,无冬OL,Neverwinter Online,XOne,,3月31日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-5ede37e59467,REF37,226,新大众高尔夫,New Everybody's Golf,PS4,2017,8月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5ee47506b379,REF06,45,大铁人 动画版 地球静止之日,ジャイアントロボ THE ANIMATION 地球が静止する日,PS2,2004,11月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5efa4ee98d55,REF36,161,口袋妖怪 蓝宝石·红宝石,ポケットモンスター ルビー・サファイア,GBA,2002,11月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5f08e786e1de,REF36,210,马里奥对大金刚,Mario vs. Donkey Kong,GBA,2004,5月24日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5f15568efe22,REF38,170,马力欧卡丁车 双重冲击!!,Mario Kart: Double Dash!!,NGC,2003,11月7日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5f3dab843ed7,REF36,191,武神 零 新巫术外传,BUSIN 0 Wizardry Alternative NEO,PS2,2003,11月13日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-5f3ece2098d0,REF25,23,ROOT DOUBLE,ルートダブル－Before Crime * After Days－,X360,2012,6月14日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-5f3ece2098d0,REF25,23,ROOT DOUBLE,ルートダブル－Before Crime * After Days－,X360,2012,6月14日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-5f59ea9b41f8,REF31,43,福尔摩斯的罪与罚,Sherlock Holmes:Crimes and Punishments,X360/XOne/PS3/PS4,,9月30日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5fb02ecaa759,REF38,298,三国志大战DS,三国志大戦DS,NDS,2007,1月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-5fd4795c5150,REF37,211,宝可梦 太阳/月亮,ポケットモンスター サン・ムーン,3DS,2016,11月18日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1078,7 +1078,7 @@ CAL-63f13a7e37c5,REF22,16,第2次超级机器人大战Z 破界篇,第2次スー�
 CAL-6417da69418a,REF22,49,苍翼默示录 连续变幻 EX,ブレイブルー コンティニュアムシフト エクステンド,PS3/X360,2011,12月17日,title_latin_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_latin_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-6426cc5be37f,REF38,120,魔法封神,マジカル封神,GBA,2002,3月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-646fa1c770dc,REF01,175,七龙珠Z强袭！赛亚人,ドラゴンボールZ強襲!サイヤ人,FC,1990,10月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-647f1f02173d,REF36,280,天诛DS 暗影,Tenchu Dark Shadow,NDS,2006,4月6日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-647f1f02173d,REF36,280,天诛DS 暗影,Tenchu Dark Shadow,NDS,2006,4月6日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-649a8dbae77d,REF38,50,荒野兵器2,ワイルドアームズ 2ndイグニッション,PS,1999,9月2日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-64a8d36274fa,REF36,138,VR射手3 ver.2002,バーチャストライカー3 ver.2002,NGC,2002,2月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-652a4cd32539,REF01,316,美少女梦工厂梦幻妖精,プリンセスメーカーゆめみる妖精,PS,1997,1月24日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1102,7 +1102,7 @@ CAL-65f89e85021d,REF38,152,洛克人EXE传送,ロックマンエグゼ トラン
 CAL-65ff58c5dff2,REF25,4,御姐武戏Z 神乐,お姉チャンバラZ ～カグラ～,X360,2012,1月19日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-663924875828,REF36,77,SD高达G世纪ZERO,SD GUNDAM G GENERATION ZERO,PS,1999,8月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-664129bcce2d,REF17,32,战争机器2 年度版,Gears of War 2: Game of the Year Edition,X360,2009,9月2日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-664505156a47,REF36,194,异度传说 一章 Reloaded 力的意志,XENOSAGA EPISODE I 力への意志,PS2,2003,11月27日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-664505156a47,REF36,194,异度传说 一章 Reloaded 力的意志,XENOSAGA EPISODE I 力への意志,PS2,2003,11月27日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-6645d104e3e0,REF06,28,太鼓之达人 四代目,太鼓の達人 あつまれ！祭りだ！！四代目,PS2,2004,7月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-66830d0d1ee5,REF07,28,冒险人,Adventure Player,PSP,2005,6月30日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-66900f798dc6,REF36,324,死神BLEACH 刀刃战士2nd,BLEACH ～ブレイド・バトラーズ2nd～,PS2,2007,9月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1121,7 +1121,7 @@ CAL-683d363c48c0,REF36,326,远古封印之焰,ARCHAIC SEALED HEAT,NDS,2007,10月
 CAL-689232039c1c,REF29,28,分裂细胞 黑名单,Splinter Cell: Blacklist,X360/PS3/Wii U,,8月20日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-68b488fe6d6c,REF07,4,生化危机4,resident evil 4,NGC,2005,1月11日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-68c0cbe2d859,REF31,39,徽章机器人8 甲虫版·锹形虫版,メダロット8 カブトVer.・クワガタVer.,3DS,,8月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-68c135c499ae,REF32,93,蝙蝠侠 阿克汉姆骑士 反派季节 DLC,Batman: Arkham Knight Season of Infamy,PS4/XOne,2015,2015年12月23日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-68c135c499ae,REF32,93,蝙蝠侠 阿克汉姆骑士 反派季节 DLC,Batman: Arkham Knight Season of Infamy,PS4/XOne,2015,2015年12月23日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-68d4b3fa1aeb,REF11,55,迷宫创造编年史II,クロニクル オブ ダンジョンメーカーII,PSP,2007,12月6日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-690a526252ac,REF25,53,突击枪手,Assault Gunner,PSV,2012,6月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-691032d83240,REF14,25,大合奏！乐队兄弟DX,大合奏！バンドブラザーズDX,NDS,2008,6月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1134,7 +1134,7 @@ CAL-69c16e4ca5e6,REF36,244,蛋兽英雄,エッグモンスターHERO,NDS,2005,3�
 CAL-69d6f28163d2,REF36,156,星际火狐大冒险,STARFOX ADVENTURE,NGC,2002,9月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-69e5e296d61d,REF25,55,电波人 RPG2,電波人間のRPG2,3DS,2012,9月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-69e8e05b3008,REF36,72,纵情跳跃2,バスト ア ムーブ2 ～ダンス天国MIX,PS,1999,4月15日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-6a080e93ac7b,REF37,287,机动战士高达EXVS. 极限爆发,機動戦士ガンダム EXTREME VS. マキシブースト ON,PS4,2020,7月30日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-6a080e93ac7b,REF37,287,机动战士高达EXVS. 极限爆发,機動戦士ガンダム EXTREME VS. マキシブースト ON,PS4,2020,7月30日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-6a3327fe7a85,REF19,56,电脑战机 武力,電脳戦機 武力－電脳戦機バーチャロン フォース－,X360,2010,12月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-6a500cc992c1,REF06,36,战国无双 猛将传,戦国無双 猛将伝,PS2,2004,9月16日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-6a722e3baa44,REF06,7,真·女神转生Ⅲ NOCTURNE 狂热版,真・女神転生III NOCTURNE マニアクス,PS2,2004,1月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1178,7 +1178,7 @@ CAL-6e193abbe1fa,REF02,14,SUNRISE 英雄谭R,サンライズ 英雄譚R,PS2,2000
 CAL-6e197ce77bbc,REF07,23,NAMCO×CAPCOM 梦幻大决战,ナムコ クロス カプコン,PS2,2005,5月26日,title_latin_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_latin_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-6e29c60c1bdc,REF31,39,讨鬼传 极,討鬼伝 極,PSP/PSV,,8月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-6e4bedc09a1d,REF29,11,恶魔战士 复活,ヴァンパイア リザレクション,X360/PS3,,3月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-6e9eb2c04c32,REF36,218,VR战士 电子时代,Virtua Fighter CYBER GENERATION,PS2,2004,8月26日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-6e9eb2c04c32,REF36,218,VR战士 电子时代,Virtua Fighter CYBER GENERATION,PS2,2004,8月26日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-6ed66e1d5bc3,REF04,37,音乐指挥家,Let's ブラボーミュージック,PS2,2002,12月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-6efa6ba940a3,REF31,21,IS2 炽热之心,IS(Infinite Stratos)2 IGNITION HEARTS,PS3/PSV,,2月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-6f6faf078245,REF06,50,机动战士高达 SEED DESTINY,機動戦士ガンダムSEED DESTINY,GBA,2004,11月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1293,10 +1293,10 @@ CAL-782e3b23c719,REF19,60,漫画穿越者,Comic Jumper,X360,2010,10月6日,,no_i
 CAL-784b5fa7c50d,REF38,172,武神 零 新巫术外传,BUSIN 0～Wizardry Alternative NEO,PS2,2003,11月13日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-785a3583347a,REF38,149,玛莉、艾莉&阿妮斯的炼金工房 微风中的消息,マリー、エリー&アニスのアトリエ ～そよ風からの伝言～,GBA,2003,1月24日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-786cb2895fd6,REF32,57,怪物弹珠,モンスターストライク,3DS,,12月17日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-788b5ae80221,REF38,35,VR战士Ⅲ 组队战,VIRTUA FIGHTER 3tb,DC,1998,11月27日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-788b5ae80221,REF38,35,VR战士Ⅲ 组队战,VIRTUA FIGHTER 3tb,DC,1998,11月27日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-7890ac7bab35,REF36,144,羊之心情,ひつじのキモチ,GBA,2002,4月19日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-78acb8079e73,REF03,28,FIFA2002 通向世界杯之路,FIFA2002 ROAD TO FIFA WORLD CUP,PS2,2001,11月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-78ba5d9b4d9d,REF05,50,梦幻骑士IV 时之旅人,GROWLANSER Wayfarer of the time,PS2,2003,12月18日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-78ba5d9b4d9d,REF05,50,梦幻骑士IV 时之旅人,GROWLANSER Wayfarer of the time,PS2,2003,12月18日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-7900bea89174,REF11,52,摇滚乐队,Rock Band,PS3/PS2/X360,2007,11月20日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-790a125a2298,REF14,55,英雄传说 空之轨迹合集,英雄伝説 空の軌跡セット,PSP,2008,11月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-790f09e119a1,REF07,8,波波罗古罗伊斯物语 皮耶多罗王子的冒险,ポポロクロイス物語 ピエトロ王子の冒険,PSP,2005,2月10日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1305,10 +1305,10 @@ CAL-7927470bc75d,REF06,43,马里奥网球 GC,マリオテニスGC,NGC,2004,10月
 CAL-79292c381f2b,REF25,31,行 收藏版,Journey Collector's Edition,PS3,2012,8月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-793368d932fc,REF32,25,哆啦A梦 大雄的宇宙英雄记,ドラえもん のび太の宇宙英雄記,3DS,,3月5日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-7942c866ede3,REF05,24,K-1 世界格斗大奖赛 猛兽来袭！,K-1 ワールドグランプリ ザ・ビースト・アタック！,PS2,2003,7月31日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-7943958cee05,REF37,85,COD 黑色行动,Call of Duty: Black Ops,PC/PS3/X360,2010,11月9日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-7943958cee05,REF37,85,COD 黑色行动,Call of Duty: Black Ops,PC/PS3/X360,2010,11月9日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-7957bceac1e2,REF01,215,七龙珠ZⅢ烈战人造人,ドラゴンボールZⅢ烈戦人造人間,FC,1992,8月7日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-79805e7cc549,REF01,260,天使之诗白翼的祈祷,天使の詩白き翼の祈り,SFC,1994,7月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-799f5556f4d8,REF22,41,COD 现代战争3,Call of Duty: MW 3,PS3/X360,2011,11月8日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-799f5556f4d8,REF22,41,COD 现代战争3,Call of Duty: MW 3,PS3/X360,2011,11月8日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-79b55fdaa96b,REF37,123,勇者斗恶龙X 觉醒的五大种族,ドラゴンクエストX 目覚めし五つの種族 オンライン,Wii,2012,8月2日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-79e2c7899c6b,REF01,251,风之传说萨纳多,風の伝説ザナドゥ,PCE,1994,2月18日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-79ef534ffaed,REF36,114,真爱物语3,TRUE LOVE STORY 3,PS2,2001,4月5日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1339,13 +1339,13 @@ CAL-7c7f188c6124,REF36,201,星之海洋3 直到时间的尽头 导演剪辑版,�
 CAL-7c99ab4da64f,REF05,22,R·TYPE 最终版,R・TYPE FINAL,PS2,2003,7月17日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-7ca23f1d9848,REF36,105,创造球会特大号 J联盟职业球会俱乐部,サカつく特大号 J.LEAGUE プロサッカークラブをつくろう,DC,2000,12月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-7cc9422e1953,REF38,201,机动战士高达SEED Battle Assault,Gundam SEED Battle Assault,GBA,2004,8月10日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-7cfa1e99e791,REF01,213,超能力者之梦2新的战斗,エスパードリーム２新たなる戦い,FC,1992,6月26日,numeric_serial_mismatch,hold_unverified,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核
+CAL-7cfa1e99e791,REF01,213,超能力者之梦2新的战斗,エスパードリーム２新たなる戦い,FC,1992,6月26日,numeric_serial_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-7d19b8366fdf,REF36,286,战国BASARA 2,戦国BASARA 2,PS2,2006,7月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-7d307a6aacdb,REF38,96,马力欧赛车 Advance,Mario Kart Advance,GBA,2001,7月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-7d35e50946ea,REF03,6,啪啦啪啦PARADISE,PARA PARA PARADISE,PS2,2001,3月15日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-7d53e312cbb6,REF36,79,勇者斗恶龙1&2,ゲームボーイ ドラゴンクエストI・II,GBC,1999,9月23日,title_number_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_number_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-7d7dee46bcff,REF29,16,火影忍者 疾风传 终极忍者风暴3,NARUTO－ナルト－疾風伝 ナルティメットストーム3,PS3/X360,,4月18日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-7d7f8a9d0e8f,REF11,21,罪恶装备 AC,Guilty Gear Accent Core,PS2,2007,5月31日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-7d7f8a9d0e8f,REF11,21,罪恶装备 AC,Guilty Gear Accent Core,PS2,2007,5月31日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-7d8c094476b8,REF17,17,战国BASARA 战斗英雄,戦国BASARA BATTLE HEROES,PSP,2009,4月9日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-7e08f7f18498,REF17,61,漫画英雄对Capcom 2,Marvel vs. Capcom 2,PS3及X360,2009,7月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-7e6c991760f1,REF38,202,太阁立志传V,太閤立志伝V,PC/PS2,2004,8月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1440,7 +1440,7 @@ CAL-85ac7dec717f,REF38,39,世嘉拉力2,SEGA Rally Championship 2,DC,1999,1月28
 CAL-8604a0bee146,REF03,32,索尼克大冒险2 战斗,SONIC ADVENTURE2 BATTLE,NGC,2001,12月20日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8605f50db5fe,REF17,59,俺自己制造,あそぶメイドイン俺,Wii,2009,4月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-861a7233dd6c,REF38,90,SD高达G世代 F.I.F,SDガンダム GGeneration-F.I.F,PS,2001,5月2日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-8620e4e2514d,REF03,24,J联盟胜利11人5,J LEAGUE WINNING ELEVEN5,PS2,2001,10月25日,numeric_serial_mismatch,hold_unverified,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核
+CAL-8620e4e2514d,REF03,24,J联盟胜利11人5,J LEAGUE WINNING ELEVEN5,PS2,2001,10月25日,numeric_serial_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-8643dec79a0e,REF37,164,暗黑破坏神3 终极邪恶版,Diablo III: Ultimate Evil Edition,PC/PS3/PS4/X360/XOne,2014,8月19日,title_number_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_number_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-86514858ae54,REF38,81,喷射小子 豪华版,デ・ラ・ジェット セット ラジオ,DC,2001,1月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8651dd6d1361,REF38,105,光环 战斗进化,Halo: Combat Evolved,Xbox,2001,11月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1473,7 +1473,7 @@ CAL-87d2be738fd4,REF36,238,三国志 英杰传/孔明传,三国志 英傑伝/孔
 CAL-87f2ec7ea8d4,REF14,23,超级机器人大战A 携带版,スーパーロボット大戦A ポータブル,PSP,2008,6月19日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8829cb0fd32d,REF36,128,猎头者,Head Hunter,DC,2001,11月16日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-885c2b3000fe,REF04,26,人形电脑天使心 for GBA,ちょびっツ for GBA アタシだけのヒト,GBA,2002,9月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-8863f79e971f,REF05,6,RUNEⅡ 科尔丁之匙的秘密,ルーンII ～コルテンの鍵の秘密,NGC,2003,2月13日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-8863f79e971f,REF05,6,RUNEⅡ 科尔丁之匙的秘密,ルーンII ～コルテンの鍵の秘密,NGC,2003,2月13日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-8871eccd4b35,REF37,168,怪物猎人4G,モンスターハンター4G,3DS,2014,10月11日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-887696c4d643,REF32,56,偶像大师 纵情高歌 赤盘/青盘,アイドルマスター マストソングス 赤盤/青盤,PSV,,12月10日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-888239bea05f,REF36,325,NBA 2K8,NBA 2K8,X360,2007,10月2日,title_equals_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_equals_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
@@ -1514,7 +1514,7 @@ CAL-8bc07f02df33,REF01,203,超级桃太郎电铁Ⅱ,スーパー桃太郎電鉄�
 CAL-8bdd9c852b90,REF36,147,.hack//感染扩大 Vol.1,.hack//感染拡大 Vol.1,PS2,2002,6月20日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8bf9b01f2acb,REF03,2,喷射小子豪华版,デ・ラ・ジェット セット ラジオ,DC,2001,1月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8c01cf7aaca1,REF36,181,真·女神转生 恶魔混血儿 冰之书·炎之书,真・女神転生 デビルチルドレン 氷の書・炎の書,GBA,2003,7月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-8c0b26e600ca,REF37,253,杀手47 2,Hitman 2,PC/PS4/XOne,2018,11月13日,numeric_serial_mismatch,hold_unverified,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核
+CAL-8c0b26e600ca,REF37,253,杀手47 2,Hitman 2,PC/PS4/XOne,2018,11月13日,numeric_serial_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-8c27a345d556,REF22,50,边境之门,FRONTIER GATE（フロンティアゲート）,PSP,2011,12月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8c2968528400,REF02,8,罗德岛战记 邪神降临,Record of LODOSS WAR The Advent of Cardice,DC,2000,6月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8c372973c5ac,REF36,310,波斯王子 宿敌之剑,Prince of Persia Rival Swords,Wii/PSP,2007,4月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1529,7 +1529,7 @@ CAL-8d1600e76178,REF37,51,抵抗 惩罚,Resistance: Retribution,PSP,2009,3月12�
 CAL-8d181d973bbc,REF01,222,怒之铁拳,ベア・ナックル怒りの鉄拳,Game Gear,1992,11月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8d74c083e37d,REF01,139,似曾相识噩梦成真!！,ディジャブ悪魔は本当にやって来た,FC,1988,11月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8d8e889753d4,REF32,29,地球防卫军4.1 新绝望之影,地球防衛軍4.1 THE SHADOW OF NEW DESPAIR,PS4,,4月2日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-8da0a79a7aca,REF03,33,游戏王 对战怪兽6 专家版2,遊戯王デュエルモンスターズ6 EXPERT II,GBA,2001,12月20日,numeric_serial_mismatch,hold_unverified,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核
+CAL-8da0a79a7aca,REF03,33,游戏王 对战怪兽6 专家版2,遊戯王デュエルモンスターズ6 EXPERT II,GBA,2001,12月20日,numeric_serial_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-8da90020191f,REF36,220,网球王子 最强队伍结成,テニスの王子様 最強チームを結成せよ！,PS2,2004,9月16日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8dbc6beda237,REF38,247,装甲核心 最后的佣兵,Armored Core Last Raven,PS2,2005,8月4日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8dc28f5f86ac,REF32,50,噬神者 解放重生,ゴッドイーター リザレクション,PS4/PSV,,10月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1551,10 +1551,10 @@ CAL-8ed3a97c8ea8,REF36,204,天诛 影忍归来,Tenchu:Return From Darkness,Xbox,
 CAL-8ed925b3d54d,REF36,243,斗鱼,Rumble Fish,PS2,2005,3月17日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8edce7e1407d,REF04,40,永恒的阿卡迪亚 传说之章,エターナルアルカディア レジェンド,NGC,2002,12月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8edf3888dbdc,REF38,130,真·三国无双2 猛将传,真・三国無双2 猛将伝,PS2,2002,8月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-8ee3ecff5b04,REF17,45,横行霸道IV 自由城轶事,Grand Theft Auto: Episodes from Liberty City,X360,2009,10月29日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-8ee3ecff5b04,REF17,45,横行霸道IV 自由城轶事,Grand Theft Auto: Episodes from Liberty City,X360,2009,10月29日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-8f0d762a8b91,REF36,178,信长的野望 Online,信長の野望 Online,PS2,2003,6月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8f1e7dea42a1,REF08,30,英雄传说 海之槛歌,英雄伝説 ガガーブトリロジー 海の檻歌,PSP,2006,1月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-8f3cd07bab0d,REF01,286,重装机兵 Returns,METAL MAXRETURNS,SFC,1995,9月29日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-8f3cd07bab0d,REF01,286,重装机兵 Returns,METAL MAXRETURNS,SFC,1995,9月29日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-8f4f3da7baec,REF03,20,雷神之锤III,QUAKE III,PS2,2001,8月30日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8f5091984cd4,REF10,3,彩虹六号 维加斯,Rainbow Six: Vegas,X360,2006,2006-11-20,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8f50e16a46a4,REF17,37,光环3 天降神兵,Halo 3: ODST,X360,2009,9月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1564,14 +1564,14 @@ CAL-8f86207693c8,REF38,50,劲舞革命2nd REMIX,Dance Dance Revolution 2nd REMIX
 CAL-8fae4123039f,REF11,4,赋法战争,[eM] -eNCHANT arM-,PS3,2007,1月10日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8fd1c982bcf4,REF31,189,舰队收藏改,艦これ改,PSV,2015,2015年5月,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-8fe73616690a,REF38,188,钢之炼金术师 迷走的轮回曲,鋼の錬金術師 迷走の輪舞曲,GBA,2004,3月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-8ff8dff2d1e7,REF36,63,VR战士3 组队战,VIRTUA FIGHTER 3tb,DC,1998,11月27日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-8ff8dff2d1e7,REF36,63,VR战士3 组队战,VIRTUA FIGHTER 3tb,DC,1998,11月27日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-901a3368a686,REF36,177,J联盟创造职业球会！3,J.LEAGUE プロサッカークラブをつくろう！3,PS2,2003,6月5日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-901a62817a68,REF37,120,龙之信条,Dragon's Dogma,PS3/X360,2012,5月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-903372d9bc24,REF38,237,首都高Battle,首都高バトル,PSP,2005,4月21日,title_latin_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_latin_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-90553082f431,REF38,214,密特罗德Prime2 暗之回响,Metroid Prime 2: Echoes,NGC,2004,11月15日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-9066391400f8,REF02,3,生化危机－代号：维罗尼卡－,BIO HAZARD -CODE: VERONICA-,DC,2000,2月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-909580daa910,REF36,132,创造球会 特大号2 J联盟职业足球俱乐部的创造,サカつく特大号2 J.LEAGUE プロサッカークラブをつくろう！,DC,2001,12月13日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-90bf642e229f,REF01,298,宇宙巡航机DELUXE PACK,グラディウス DELUXEPACK,PS/SS,1996,3月29日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-90bf642e229f,REF01,298,宇宙巡航机DELUXE PACK,グラディウス DELUXEPACK,PS/SS,1996,3月29日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-90c1b4e60019,REF38,98,混沌时代,Generation of Chaos,PS2,2001,8月9日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-90cc5fc9b186,REF01,209,天外魔境Ⅱ万字丸,天外魔境Ⅱ卍 MARU,PCE,1992,3月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-90ec85937ce3,REF37,240,王权物语 君王之路,Regalia: Of Men and Monarchs - Royal Edition,NS/PC/PS4/XOne,2018,4月10日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1671,7 +1671,7 @@ CAL-98502e74a383,REF11,23,回忆的日子,Days of Memories,NDS,2007,6月14日,,n
 CAL-986b859d1b54,REF01,156,壮志凌云2,トップガンデュアルファイターズ,FC,1989,12月15日,title_number_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_number_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-986c8f085d3e,REF29,43,徽章机器人DUAL 甲虫版·锹形虫版,メダロットDUAL カブトVer.クワガタVer.,3DS,,11月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-9882f36b176e,REF01,153,女税务官,マルサの女,FC,1989,9月19日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-98d6b9a765ff,REF05,45,异度传说 一章 Reloaded 力的意志,XENOSAGA EPISODE I 力への意志,PS2,2003,11月27日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-98d6b9a765ff,REF05,45,异度传说 一章 Reloaded 力的意志,XENOSAGA EPISODE I 力への意志,PS2,2003,11月27日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-98df3e2e650a,REF36,270,怪物猎人 携带版,Monster Hunter Portable,PSP,2005,12月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-98e12ff6e367,REF36,171,枪下游魂4 生化危机 英雄不死,GUN SURVIVOR 4 BIOHAZARD HEROES NEVER DIE,PS2,2003,2月13日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-98fb99cf652b,REF02,11,幻想水浒外传 VOL.1 哈谟尼亚的剑士,幻想水滸外伝 vol.1 ハルモニアの剣士,PS,2000,9月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1698,8 +1698,8 @@ CAL-9b04587a1f23,REF38,68,罗德岛战记 邪神降临,RECORD OF LODOSS WAR ～�
 CAL-9b12c55ea7a0,REF38,263,纵横火网 七悲,Gauntle: Seven Sorrows,PS2,2005,12月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-9b2961530313,REF05,28,响尾蛇Ⅴ,SIDEWINDER V,PS2,2003,8月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-9b2c5e00f960,REF04,13,蜘蛛侠 神秘人的威胁,SPIDER-MAN ミステリオの脅威,GBA,2002,4月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-9b2e2cbf26ed,REF36,313,罪恶装备 AC,Guilty Gear Accent Core,PS2,2007,5月31日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
-CAL-9b3763bc30bc,REF37,153,机动战士高达 EXVS.完全爆发,機動戦士ガンダム EXTREME VS. FULL BOOST,PS3,2014,1月30日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-9b2e2cbf26ed,REF36,313,罪恶装备 AC,Guilty Gear Accent Core,PS2,2007,5月31日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
+CAL-9b3763bc30bc,REF37,153,机动战士高达 EXVS.完全爆发,機動戦士ガンダム EXTREME VS. FULL BOOST,PS3,2014,1月30日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-9b3ac18306b5,REF08,74,世界足球 胜利十一人X,WORLD SOCCER WINNING ELEVEN X,X360,2006,12月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-9b3d38b9a5e2,REF36,256,影之心 新世界,シャドウハーツ フロム ザ ニューワールド,PS2,2005,7月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-9b507234e867,REF38,295,噗哟噗哟 15周年纪念,ぷよぷよ-15th Anniversary,NDS,2006,12月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1765,7 +1765,7 @@ CAL-a18212e92785,REF01,131,名侦探福尔摩斯雾都伦敦杀人事件,名探�
 CAL-a1833e8df706,REF38,263,最终幻想IV Advance,Final Fantasy IV Advance,GBA,2005,12月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a1c65e5cc090,REF36,225,网球王子 2004 荣耀之金/时尚之银,テニスの王子様 2004 GLORIOUS GOLD/STYLISH SILVER,GBA,2004,10月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a1d398270c79,REF38,192,马力欧高尔夫GBA之旅,マリオゴルフGBAツアー,GBA,2004,4月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-a1eb6d7a4f07,REF36,254,和马里奥一起DDR,Dance Dance Revolution with MARIO,NGC,2005,7月14日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-a1eb6d7a4f07,REF36,254,和马里奥一起DDR,Dance Dance Revolution with MARIO,NGC,2005,7月14日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-a1fd53949bed,REF11,32,海贼王 机甲之魂,ワンピース ギアスピリット,NDS,2007,8月30日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a20c102d90d7,REF02,18,幕末浪漫第二幕 月华的剑士最终修改版,幕末浪漫第二幕 月華の剣士 FINAL EDITION,DC,2000,12月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a21b84547bff,REF03,3,ecco 海豚 未来的守护者,ecco THE DOLPHIN～Defender of the future～,DC,2001,1月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1794,7 +1794,7 @@ CAL-a4915f535814,REF36,167,王国之心 最终混合版,KINGDOM HEART FINAL MIX,
 CAL-a4cd45204219,REF36,271,纵横火网 七悲,Gauntle: Seven Sorrows,PS2,2005,12月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a4e60e636ea0,REF37,286,最后生还者 第二章,The Last of Us Part II,PS4,2020,6月19日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a506515420fd,REF36,251,重装机兵传说 砂尘之锁,METAL SAGA 砂塵の鎖,PS2,2005,6月9日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-a507e0220ed5,REF03,30,大战略ADVANCE,大戦略 For ゲームボーイアドバンス,GBA,2001,12月7日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-a507e0220ed5,REF03,30,大战略ADVANCE,大戦略 For ゲームボーイアドバンス,GBA,2001,12月7日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-a5148c0ff3db,REF36,119,莎木US,US Shenmue,DC,2001,7月5日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a5162340151b,REF08,59,足球小将,キャプテン翼,PS2,2006,10月19日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a51875086813,REF25,26,强袭魔女 白银之翼,ストライクウィッチーズ－白銀の翼－,PSP,2012,6月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1808,10 +1808,10 @@ CAL-a5a4a5df396f,REF04,8,土神巨人,巨人のドシン,NGC,2002,3月14日,,no_
 CAL-a5a8838a28fe,REF36,189,彩虹六号3,Tom Clancy's Rainbow Six 3,Xbox,2003,11月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a5e46330d938,REF37,329,钢铁崛起,Steelrising,PC/PS5/XS,2022,9月8日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a5f4213e4539,REF05,23,真爱物语 悠长的夏日,"Ture Love Story Summer Days,and yet...",PS2,2003,7月24日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-a60024ed6c80,REF36,75,格斗之王99 梦幻对决,KOF DREAM MATCH 1999,DC,1999,6月24日,numeric_serial_mismatch,hold_unverified,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核
+CAL-a60024ed6c80,REF36,75,格斗之王99 梦幻对决,KOF DREAM MATCH 1999,DC,1999,6月24日,numeric_serial_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-a606a60526f7,REF38,323,半条命2 橙盒版,The Orange Box,PC/PS3/X360,2007,10月10日,title_number_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_number_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-a6311fc3b195,REF36,178,MOTHER1+2,MOTHER1+2,GBA,2003,6月20日,title_equals_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_equals_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
-CAL-a63cdf1780cb,REF36,197,梦幻骑士IV 时之旅人,GROWLANSER Wayfarer of the time,PS2,2003,12月18日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-a63cdf1780cb,REF36,197,梦幻骑士IV 时之旅人,GROWLANSER Wayfarer of the time,PS2,2003,12月18日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-a66927a48707,REF37,54,真·三国无双5 帝国,真・三國無双5 Empires,PS3/X360,2009,5月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a66f6da61c72,REF36,173,第2次超级机器人大战α,第二次スーパーロボット大戦α,PS2,2003,3月27日,title_number_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_number_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-a6908121306c,REF04,7,伍佑卫门 新时代出动！,GOEMON Newage 出動！,GBA,2002,2月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1832,7 +1832,7 @@ CAL-a7d43e9a4257,REF05,41,双截龙 ADVANCE,Double Dragon Advance,GBA,2003,11月
 CAL-a7e3a0f87e13,REF04,17,封神演义2,封神演義2,PS2,2002,6月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a8074b7b9b33,REF37,274,宝可梦 剑·盾,ポケットモンスター ソード・シールド,NS,2019,11月15日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a83f55952ba7,REF01,179,金属装甲,メタルフレームサイバスター,FC,1990,12月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-a8683ebe8825,REF02,10,世界足球 实况胜利11人2000 U-23 金牌的挑战,WORLD SOCCER 実況 WINNING ELEVEN 2000 U-23 メダルへの挑戦,PS,2000,8月24日,numeric_serial_mismatch,hold_unverified,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核
+CAL-a8683ebe8825,REF02,10,世界足球 实况胜利11人2000 U-23 金牌的挑战,WORLD SOCCER 実況 WINNING ELEVEN 2000 U-23 メダルへの挑戦,PS,2000,8月24日,numeric_serial_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-a86ad8c55175,REF11,12,使命召唤 通往胜利之路,Call of Duty: Roads to Victory,PSP,2007,3月13日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a87f1e9af7ba,REF19,55,海猫鸣泣之时 魔女与推理的轮舞曲,うみねこのなく頃に ～魔女と推理の輪舞曲～,PS3,2010,12月16日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-a8b50acfe0ec,REF36,303,龙珠Z 电光石火！NEO,ドラゴンボール スパーキング!ネオ,Wii,2007,1月1日,title_latin_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_latin_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
@@ -1855,7 +1855,7 @@ CAL-a9df03e03157,REF06,7,崩溃,ブレイクダウン,Xbox,2004,1月29日,,no_is
 CAL-a9fcc38190a9,REF38,82,三国志VII,三國志VII,PS,2001,2月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-aa19decccc47,REF36,292,天地之门2 武双传,天地の門2～武双伝～,PSP,2006,10月19日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-aa2c8eafb66d,REF31,260,Watch Dogs Companion ctOS Mobile,Watch Dogs Companion ctOS Mobile,iOS/Android,,,title_equals_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_equals_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
-CAL-aa3460365e59,REF29,41,COD 幽灵,Call of Duty:Ghosts,X360/XOne/PS3/PS4/Wii U,,11月5日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-aa3460365e59,REF29,41,COD 幽灵,Call of Duty:Ghosts,X360/XOne/PS3/PS4/Wii U,,11月5日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-aa39cdd773a9,REF36,230,大合奏！乐队兄弟,大合奏！バンドプラザーズ,NDS,2004,12月2日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-aa531456c453,REF19,29,苍翼默示录 连续变幻,ブレイブルー コンティニュアムシフト,PS3/X360,2010,7月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-aa5a126b560f,REF01,207,怒之要塞2,怒りの要塞2,GB,1992,2月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1950,7 +1950,7 @@ CAL-b248c3e390d9,REF38,182,宝可梦 火红·叶绿,ポケットモンスター 
 CAL-b252ce464f67,REF36,235,比波猴学院 捉猴大全集,ピポサルアカデミーア どっさり！サルゲ大全集,PSP,2004,12月30日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b273589185f7,REF36,262,靛青预言,Indigo Prophecy,Xbox,2005,9月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b275f959905e,REF05,5,格斗之王 EX2 咆哮之血,ザ・キング・オブ・ファイターズ EX2 ハウリングブラッド,GBA,2003,1月24日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-b2788d59ccca,REF05,26,世界足球 胜利11人7,WORLD SOCCER WINNING ELEVEN 7,PS2,2003,8月7日,numeric_serial_mismatch,hold_unverified,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核
+CAL-b2788d59ccca,REF05,26,世界足球 胜利11人7,WORLD SOCCER WINNING ELEVEN 7,PS2,2003,8月7日,numeric_serial_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-b28ac0c75cae,REF29,42,大合奏! 乐团兄弟P,大合奏！バンドブラザーズP,3DS,,11月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b2993aafd13e,REF32,35,乐高 侏罗纪世界,LEGO Jurassic World,PS4/PS3/PSV/XOne/X360/Wii U,,6月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b2b84f835f2b,REF36,84,星际悍将2,Star Gladiator 2: Nightmare of Blisten,DC,1999,12月9日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -1982,13 +1982,13 @@ CAL-b4ff2ce51bb7,REF32,35,节奏天国 精选+,リズム天国 ザ ベスト+,3D
 CAL-b50397828f81,REF06,27,火影忍者RPG 被继承的火的意志,NARUTO ナルト RPG 受けつがれし火の意志,GBA,2004,7月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b51eca26dd22,REF38,121,RUNE,RUNE,NGC,2002,4月25日,title_equals_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_equals_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-b523b279bb16,REF06,57,死亡打字机 僵尸恐慌,ザ・タイピング・オブ・ザ・デッド ゾンビパニック,PS2,2004,12月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-b52f03a0d43d,REF36,69,陆行鸟之不思议迷宫WS,チョコボの不思議なダンジョン for ワンダースワン,WSC,1999,3月4日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-b52f03a0d43d,REF36,69,陆行鸟之不思议迷宫WS,チョコボの不思議なダンジョン for ワンダースワン,WSC,1999,3月4日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-b54919da9c60,REF31,21,幕末摇滚,幕末Rock,PSP,,2月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b54f3e302b0a,REF02,10,格兰蒂亚2,GRANDIA 2,DC,2000,8月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b55873bdcd75,REF04,6,动物番长,動物番長,NGC,2002,2月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b56574632b22,REF02,17,GoGo Iland,GoGo Iland,PS,2000,12月14日,title_equals_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_equals_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-b5714be69d2e,REF03,18,黄金太阳 被开启的封印,黄金の太陽 ～開かれし封印～,GBA,2001,8月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-b58170154cbe,REF08,44,世界足球 胜利11人10,WORLD SOCCER WINNING ELEVEN 10,PS2,2006,4月27日,numeric_serial_mismatch,hold_unverified,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核
+CAL-b58170154cbe,REF08,44,世界足球 胜利11人10,WORLD SOCCER WINNING ELEVEN 10,PS2,2006,4月27日,numeric_serial_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-b5988fb8948b,REF36,239,兽王记,獣王記,PS2,2005,1月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b59a837a3490,REF11,34,超杰交融,リゼルクロス,PSP,2007,9月6日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b5b53b235c79,REF36,96,实况世界足球 2000,実況ワールドサッカー2000,PS2,2000,8月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2016,7 +2016,7 @@ CAL-b7a4e47c4186,REF38,90,恶魔城年代记 恶魔城Dracula,悪魔城年代記
 CAL-b7bbef6f73cf,REF22,6,我的妹妹哪有这么可爱,俺の妹がこんなに可愛いわけがない ポータブル,PSP,2011,1月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b7c02879d943,REF01,234,哆啦A梦野比之助的野望,ドラえもんノラのすけの野望,Game Gear,1993,4月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b7c1ff894dd2,REF36,188,火影忍者NARUTO 究极的英雄,NARUTOーナルトーナルティメットヒーロー,PS2,2003,10月23日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-b7c7382baa6e,REF10,3,更能锻炼大脑的成人DS训练,Brain Age 2,NDS,2007,2007-8-20,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-b7c7382baa6e,REF10,3,更能锻炼大脑的成人DS训练,Brain Age 2,NDS,2007,2007-8-20,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-b7f6ff1a79e5,REF05,25,罪恶装备 XX #RELOAD,GUILTY GEAR XX #RELOAD,PS2,2003,7月31日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b7f795419fa4,REF36,73,侍魂2,Samurai Spirits! 2,NGP,1999,5月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b815b65dfe31,REF38,100,实况足球2001,実況ワールドサッカー2001,PS2,2001,9月6日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2044,7 +2044,7 @@ CAL-b9cf56aac832,REF11,15,北斗神拳 审判双苍星 拳豪列传,北斗の拳
 CAL-b9e870f5fd36,REF36,233,装甲核心 方程式前线,アーマード・コア・フォーミュラフロント,PSP,2004,12月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b9f0b74a01df,REF37,158,第3次超级机器人大战Z 时狱篇,第3次スーパーロボット大戦Z 時獄篇,PS3/PSV,2014,4月10日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-b9f3fb78f093,REF36,220,化解危机 危机地带,TIME CRISIS: CRISIS ZONE,PS2,2004,9月17日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-ba2e193fb764,REF07,33,战国 CANNON,戦国キャノン -SENGOKU ACE EPISODE III-,PSP,2005,7月28日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-ba2e193fb764,REF07,33,战国 CANNON,戦国キャノン -SENGOKU ACE EPISODE III-,PSP,2005,7月28日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-ba3c39903ec7,REF17,31,灵魂能力 毁灭宿命,ソウルキャリバー Broken Destiny,PSP,2009,8月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-ba5397625e88,REF38,246,携带互动剧场,やるドラ ポータブル,PSP,2005,7月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-ba594213af14,REF36,129,银河号X银河号,ZANAC X ZANAC,PS,2001,11月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2079,7 +2079,7 @@ CAL-bd6f1d53d8c1,REF25,21,勇者斗恶龙 怪兽篇 特瑞的怪兽仙境3D,ド�
 CAL-bd767615ff38,REF01,285,信长的野望天翔记,信長の野望天翔記,SS,1995,9月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-bdabd7f14815,REF36,94,街头涂鸦,Jet Set Radio,DC,2000,6月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-bdc1e7832a25,REF05,26,永远的伊苏 Ⅰ+Ⅱ,イースI+II エターナルストーリー,PS2,2003,8月7日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-bdcebf9c1e7b,REF17,42,少年SUNDAY&少年MAGAZINE 白色漫画,少年サンデー＆少年マガジン WHITE COMIC,NDS,2009,10月15日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-bdcebf9c1e7b,REF17,42,少年SUNDAY&少年MAGAZINE 白色漫画,少年サンデー＆少年マガジン WHITE COMIC,NDS,2009,10月15日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-bde27a727e2e,REF38,121,混沌时代 NEXT 失落的牵绊,ジェネレーション オブ カオス ネクスト ～失われし絆～,PS2,2002,4月25日,title_latin_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_latin_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-be031f3ecb9e,REF01,132,色拉王国的番茄公主,サラダの国のトマト,FC,1988,5月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-be1ebb1c608e,REF01,287,超人学园,超人学園ゴウカイザー,NeoGeo,1995,10月20日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2111,7 +2111,7 @@ CAL-c087259f7ca2,REF02,9,SD高达G世纪-F,SDガンダム GGENERATION-F,PS,2000,
 CAL-c0920efc9f15,REF01,301,忍者大师霸王忍法帖,NINJA MASTER'S~霸王忍法帖~,NeoGeo,1996,6月23日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-c0a58b5667fa,REF36,140,式神之城,式神の城,Xbox,2002,3月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-c0a78a94f3af,REF31,221,废土的挽歌,Elegy For A Dead World,Linux/Mac/Windows,,,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-c0b79557c7e1,REF07,30,和马里奥一起 DDR,Dance Dance Revolution with MARIO,NGC,2005,7月14日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-c0b79557c7e1,REF07,30,和马里奥一起 DDR,Dance Dance Revolution with MARIO,NGC,2005,7月14日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-c10b1a3fe04b,REF38,218,机动战士高达SEED 战斗突击3,Battle Assault 3 featuring Gundam SEED,PS2,2004,12月7日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-c11d0aba21b3,REF06,23,动画之战 烈火之炎 FINAL BURNING,アニメバトル 烈火之炎 FINAL BURNING,PS2,2004,6月10日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-c14485e5fb99,REF37,69,永恒终焉,End of Eternity,PS3/X360,2010,1月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2184,7 +2184,7 @@ CAL-c6db3aa7ceba,REF38,164,仙乐传说,TALES OF SYMPHONIA,NGC,2003,8月29日,,n
 CAL-c6f04ff8281f,REF36,131,机动战士高达 连邦对吉翁DX,機動戦士ガンダム 連邦vs.ジオンDX,PS2,2001,12月6日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-c6fefc722f49,REF36,94,J联盟实况胜利十一人2000,Jリーグ実況ウイニングイレブン2000,PS,2000,6月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-c71246080e1e,REF36,159,特鲁尼克大冒险3 不可思议的迷宫,ドラゴンクエスト・キャラクターズ トルネコの大冒険3～不思議のダンジョン～,PS2,2002,10月31日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-c72c6100b435,REF29,39,ROOT DOUBLE 扩张版,ルートダブル－Before Crime × After Days－ Xtend edition,PS3,,10月24日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-c72c6100b435,REF29,39,ROOT DOUBLE 扩张版,ルートダブル－Before Crime × After Days－ Xtend edition,PS3,,10月24日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-c731cea97c7e,REF19,5,战场的女武神2 高卢王立士官学校,戦場のヴァルキュリア2 ガリア王立士官学校,PSP,2010,1月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-c733a6e89941,REF36,288,瓦尔哈拉骑士,VALHALLA KNIGHTS－ヴァルハラナイツ－,PSP,2006,8月31日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-c76d9d7404cf,REF38,94,鬼屋魔影 新的噩梦,Alone in the Dark: The New Nighmare,DC/PC/PS,2001,6月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2232,7 +2232,7 @@ CAL-cb8b6adacf12,REF32,88,漫漫长夜,The Long Dark,XOne,,,,no_issue_found_sema
 CAL-cbb40eb79b33,REF14,9,FIFA 街头足球3,FIFA Street 3,PS3及X360,2008,2月18日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-cbbeb9e15052,REF22,11,SD高达G世纪 世界,SDガンダム ジージェネレーション ワールド,Wii/PSP,2011,2月24日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-cbd5ba965db6,REF32,57,女武神驱动 比丘尼,ヴァルキリードライヴ ビクニ,PSV,,12月10日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-cbd74fdc1e3d,REF38,302,VR网球3,Power Smash 3,PS3/PSP/X360,2007,3月8日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-cbd74fdc1e3d,REF38,302,VR网球3,Power Smash 3,PS3/PSP/X360,2007,3月8日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-cbf33cccc3c8,REF38,140,SD高达G世代NEO,SDガンダムG GENERATION NEO,PS2,2002,11月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-cc2eed65f2ef,REF31,50,疯兔入侵,Rabbids Invasion: The Interactive TV Show,PS4/XOne/X360,,11月18日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-cc397291f6e3,REF25,32,机动战士高达AGE,機動戦士ガンダム AGE コズミックドライブ,PSP,2012,8月30日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2285,7 +2285,7 @@ CAL-d0cbdb1af0f8,REF31,22,暗魂献祭 三角势力,暗魂献祭 Delta,PSV,,3月
 CAL-d0cd89553760,REF36,255,新天魔界 混沌时代V,新天魔界 ジェネレーション オブ カオスV,PS2,2005,7月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-d0d2279a0f6d,REF36,98,超级自由人2,Liberogrande 2,PS,2000,9月7日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-d0d2d3c3bcf6,REF31,218,冰封 一本重构的小说,Ice-Bound: A Novel of Reconfiguration,iOS,,,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-d0e1ac615e07,REF37,62,横行霸道IV 自由城轶事,Grand Theft Auto: Episodes from Liberty City,X360,2009,10月29日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-d0e1ac615e07,REF37,62,横行霸道IV 自由城轶事,Grand Theft Auto: Episodes from Liberty City,X360,2009,10月29日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-d104ec635677,REF02,9,真・三国无双,真・三国無双,PS2,2000,8月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-d11035204b46,REF06,36,最终幻想Ⅺ 普洛米西亚的咒缚,ファイナルファンタジーXI プロマシアの呪縛,PS2,2004,9月16日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-d13008c79cbd,REF31,259,Evolve Hunters Quest,Evolve Hunters Quest,iOS/Android,,,title_equals_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_equals_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
@@ -2323,7 +2323,7 @@ CAL-d405fd2f5c76,REF05,29,龙背上的骑兵,DRAG-ON DRAGOON,PS2,2003,9月11日,
 CAL-d408dec145b3,REF36,179,红侠乔伊,VIEWTIFUL JOE,NGC,2003,6月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-d416d793bdf2,REF04,8,式神之城,式神の城,Xbox,2002,3月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-d41c6ca0291b,REF08,60,传颂之物 逝者的摇篮曲,うたわれるもの 散りゆく者への子守唄,PS2,2006,10月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-d41cebbf159a,REF04,24,J联盟创造球会！ADVANCE,J.LEAGUE プロサッカークラブをつくろう！アドバンス,GBA,2002,9月5日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-d41cebbf159a,REF04,24,J联盟创造球会！ADVANCE,J.LEAGUE プロサッカークラブをつくろう！アドバンス,GBA,2002,9月5日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-d41ea36c79d8,REF36,200,终极地带 引导亡灵之神 特别编辑版,アヌビス ZONE OF THE ENDERS スペシャルエディション,PS2,2004,1月15日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-d42547b82562,REF38,219,FIFA完全足球2,FIFA トータルフットボール2,PS2,2004,12月9日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-d42681c0c0b6,REF22,43,光环 战斗进化 周年纪念版,Halo: Combat Evolved Anniversary,X360,2011,11月10日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2373,7 +2373,7 @@ CAL-d79c2d7117b8,REF31,22,哆啦A梦 新·大雄的大魔境 倍可与5人的冒
 CAL-d7b01fd6bfa1,REF06,34,红侠乔伊 新希望,ビューティフルジョー ～新たなる希望～,PS2,2004,9月9日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-d7da88718650,REF36,233,超级机器人大战GC,スーパーロボット大戦GC,NGC,2004,12月16日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-d7ea08f1934e,REF38,108,樱花大战GB2 闪电作战,サクラ大戦GB2 サンダーボルト作戦,GBC,2001,12月6日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-d7f8a5160263,REF25,21,苍翼默示录 连续变幻EX,BLAZBLUE CONTINUUM SHIFT EXTEND,PSP,2012,5月31日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-d7f8a5160263,REF25,21,苍翼默示录 连续变幻EX,BLAZBLUE CONTINUUM SHIFT EXTEND,PSP,2012,5月31日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-d81331d9a8aa,REF04,20,徽章机器人G 甲壳虫版·独角仙版,メダロットG カブトバージョン・クワガタバージョン,GBA,2002,7月19日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-d81e38b9d2a4,REF36,84,索尼克 口袋大冒险,Sonic The Hedgehog: Pocket Adventure,NGP,1999,12月20日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-d8304c797205,REF03,16,超级街头霸王II X 挑战者,SUPER STREET FIGHTER II X RIVIVAL,GBA,2001,7月13日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2493,7 +2493,7 @@ CAL-e305483cd274,REF37,128,光环4,Halo 4,X360,2012,11月4日,,no_issue_found_se
 CAL-e30f300845d7,REF36,61,打击者1945II,ストライカーズ1945Ⅱ,SS,1998,10月22日,title_latin_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_latin_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-e362fb6525f8,REF38,230,牧场物语 幸福的诗,牧場物語 しあわせの詩,NGC,2005,3月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e363fe3ffcd3,REF38,161,超越巅峰 拉力SP,トップギア・ラリーSP,GBA,2003,7月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-e38ee0e4b658,REF02,7,DDR3,Dance Dance Revolution 3rd MIX,PS,2000,6月1日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-e38ee0e4b658,REF02,7,DDR3,Dance Dance Revolution 3rd MIX,PS,2000,6月1日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-e3a1279c1fb5,REF38,213,光环2,Halo2,Xbox,2004,11月9日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e3a3dfaeec48,REF36,73,R-TYPE DX,R-TYPE DX,GBC,1999,5月31日,title_equals_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_equals_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
 CAL-e3a8ac630c47,REF19,17,决意 绊地狱 EXTRA,ケツイ ～絆地獄たち～ EXTRA,X360,2010,4月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2541,7 +2541,7 @@ CAL-e600436fde20,REF22,24,灵异恐惧3,F.E.A.R. 3,PS3/X360,2011,6月21日,,no_i
 CAL-e62182bdf377,REF05,48,铁臂阿童木 阿童木之心的秘密,鉄腕アトム アトムハートの秘密,GBA,2003,12月5日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e624bcafa1fe,REF05,6,枪下游魂4 生化危机 英雄不死,GUN SURVIVOR 4 BIOHAZARD HEROES NEVER DIE,PS2,2003,2月13日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e63dfa292e00,REF03,30,ADVANCE 拉力,ADVANCE RALLY,GBA,2001,12月7日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-e64298238711,REF38,112,GT赛车概念版2001 东京,Gran Turismo Concept 2001 Tokyo,PS2,2002,1月1日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-e64298238711,REF38,112,GT赛车概念版2001 东京,Gran Turismo Concept 2001 Tokyo,PS2,2002,1月1日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-e655ed403e44,REF11,14,王国之心II 最终混合版+,キングダムハーツII ファイナルミックス+,PS2,2007,3月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e66bb548854d,REF01,247,热血棒球物语,ダウンタウン熱血ベーすぼーる物語,SFC,1993,12月17日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e66f508a0191,REF37,91,战国无双3 Z,戦国無双3 Z,PS3,2011,2月10日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2554,7 +2554,7 @@ CAL-e69f5bf26e5d,REF06,54,雷霆战机2 究极最终版,サイヴァリア2 ア�
 CAL-e6e37254a837,REF38,113,格兰蒂亚X,Grandia Xtreme,PS2,2002,1月31日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e6e77903c1f7,REF38,29,口袋战士,Pocket Fighter,PS,1998,6月11日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e70142d2e15b,REF38,104,郑问之三国志,鄭問之三國誌,PS2,2001,11月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-e709c8092b27,REF08,41,天诛DS 暗影,Tenchu Dark Shadow,NDS,2006,4月6日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-e709c8092b27,REF08,41,天诛DS 暗影,Tenchu Dark Shadow,NDS,2006,4月6日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-e7636b53007d,REF38,165,火影忍者 木叶战记,NARUTO -ナルト- 木ノ葉戦記,GBA,2003,9月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e7644c3d5613,REF31,218,刺探,Pry,iOS,,,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e7a0b2236fdb,REF36,105,梦游美国 2001,Daytona USA 2001,DC,2000,12月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2562,15 +2562,15 @@ CAL-e7b2e2568f7e,REF37,172,高达破坏者2,ガンダムブレイカー2,PS3/PSV
 CAL-e7eddb90c02b,REF38,100,超级猴子球,Super Monkey Ball,NGC,2001,9月14日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e80705c8f626,REF36,80,超能力大战2,Psychic Force 2,PS,1999,10月7日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e81af4796e14,REF36,233,雷霆战机2 究极最终版,サイヴァリア2アルティメット・ファイナル,PS2,2004,12月9日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-e81c1d685494,REF37,107,COD 现代战争3,Call of Duty: MW3,PC/PS3/X360/Wii,2011,11月8日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-e81c1d685494,REF37,107,COD 现代战争3,Call of Duty: MW3,PC/PS3/X360/Wii,2011,11月8日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-e83e1cc17973,REF38,128,沙滩排球,Beach Spikers: Virtua Beach Volleyball,NGC,2002,7月19日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e84874a14201,REF32,232,进击的巨人,進撃の巨人,PS3,2016,2016年2月18日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e85f5dbcda5c,REF01,224,战斗原始人2,戦え原始人2ルーキーの大冒険,SFC,1992,12月18日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e8652a569b0c,REF25,14,口袋妖怪＋信长的野望,ポケモン＋（プラス）ノブナガの野望,NDS,2012,3月17日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e876604d02e3,REF06,45,世嘉超级明星,SEGA Superstar,PS2,2004,11月3日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e8791cfb22eb,REF36,252,豆丁机器人！,ちびロボ！,NGC,2005,6月23日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-e87c0d0063e8,REF36,83,VR射手2 2000.1版,バーチャストライカー2 Ver2000.1,DC,1999,12月2日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
-CAL-e8abf94f4906,REF10,3,锻炼大脑的成人DS训练,Brain Age,NDS,2006,2006-4-17,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-e87c0d0063e8,REF36,83,VR射手2 2000.1版,バーチャストライカー2 Ver2000.1,DC,1999,12月2日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
+CAL-e8abf94f4906,REF10,3,锻炼大脑的成人DS训练,Brain Age,NDS,2006,2006-4-17,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-e8b5af0324f6,REF36,144,血腥咆哮终极版,ブラッディロア エクストリーム,NGC,2002,4月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e8bf6474578a,REF06,17,新天魔界 混沌时代Ⅳ,新天魔界 ジェネレーション オブ カオスIV,PS2,2004,4月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-e904868c702a,REF38,186,铳墓O.D.,Gungrave: Overdose,PS2,2004,3月4日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2588,7 +2588,7 @@ CAL-ea1c88dee4f0,REF36,282,FIFA世界杯2006,FIFA World Cup 2006,X360/PS2/Xbox,2
 CAL-ea2ec81f7506,REF38,124,.hack感染扩大Vol.1,.hack感染拡大 Vol.1,PS2,2002,6月20日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-ea31ce1c220c,REF38,27,超级机器人大战F完结篇,スーパーロボット大戦F 完結篇,SS,1998,4月23日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-ea50f65c7451,REF37,32,魔唤精灵 携带版,ヴァンテージマスターポータブル,PSP,2008,4月24日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-ea669ffe1979,REF01,276,ONI V 隐忍继承者,ONIV隠忍を継ぐ者,GB,1995,3月24日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-ea669ffe1979,REF01,276,ONI V 隐忍继承者,ONIV隠忍を継ぐ者,GB,1995,3月24日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-ea6883cd9162,REF36,330,乐高星球大战全传,Lego Star Wars: The Complete,X360,2007,11月6日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-ea854b224d9c,REF36,305,宿命传说2,Tals of Destiny 2,PSP,2007,2月15日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-ea898969c943,REF22,25,死神 灵魂燃烧,BLEACH ソウル・イグニッション,PS3,2011,6月23日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2606,11 +2606,11 @@ CAL-eb82d97bc07c,REF38,325,迷宫制造者 魔法铁锹和小小勇者,ダンジ
 CAL-eb88833a0131,REF38,89,勇者斗恶龙 怪物仙境2 玛露塔的不可思议钥匙 伊尔的冒险,ドラゴンクエストモンスターズ2 マルタのふしぎな鍵 イルの冒険,GBC,2001,4月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-ebcbb34ef059,REF36,332,未知海域 德雷克的宝藏,Uncharted: Drake's Fortune,PS3,2007,11月16日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-ebd66fb933b5,REF36,155,法拉力 F355 挑战,Ferrari F355 challenge,PS2,2002,9月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-ebe9b8060f26,REF36,71,Game Boy合集3,GameBoy Gallery 3,GBC,1999,4月8日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-ebe9b8060f26,REF36,71,Game Boy合集3,GameBoy Gallery 3,GBC,1999,4月8日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-ec0023e54b5c,REF36,328,迷宫制造者 魔法铁锹和小小勇者,ダンジョンメーカー 魔法のシャベルと小さな勇者,NDS,2007,10月25日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-ec01253d497d,REF22,32,生化危机 重生精选集,バイオハザード リバイバルセレクション,PS3/X360,2011,9月8日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-ec17a41c3b8f,REF01,110,女武神大冒险时之钥传说,ワルキューレの冒険時の鍵の伝説,FC,1986,8月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-ec2bbf87684e,REF36,249,半熟英雄4 七英雄物语,半熟英雄4 7人の半熟英雄,PS2,2005,5月26日,numeric_serial_mismatch,hold_unverified,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核
+CAL-ec2bbf87684e,REF36,249,半熟英雄4 七英雄物语,半熟英雄4 7人の半熟英雄,PS2,2005,5月26日,numeric_serial_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：numeric_serial_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-ec2c95405f05,REF37,332,COD 现代战争II 战火重燃,Call of Duty: Modern Warfare II,PC/PS4/PS5/XOne/XS,2022,10月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-ec485c2cd3b8,REF06,18,钢铁帝国,鋼鉄帝国 form HOT・B,GBA,2004,4月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-ec65cf2a825d,REF07,54,SD高达 扭蛋战争,SDガンダム ガシャポンウォーズ,NGC,2005,12月1日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
@@ -2734,12 +2734,12 @@ CAL-f7b758d75c29,REF38,56,电脑战机,電脳戦機バーチャロン オラト�
 CAL-f7e33a26f5d9,REF04,20,约束之地利维艾拉,約束の地リヴィエラ,WSC,2002,7月12日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-f7f13d20780b,REF36,139,空军三角洲II,AIR FORCE DELTA II,Xbox,2002,2月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-f7f7cbe457c1,REF38,241,甲虫王者 通向最伟大的冠军之路,甲虫王者ムシキング～グレイテストチャンピオンへの道～,GBA,2005,6月23日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-f813e16a2577,REF08,65,我们的太阳DS,ボクらの太陽 Django&Sabata（ジャンゴ＆サバタ）,NDS,2006,11月16日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-f813e16a2577,REF08,65,我们的太阳DS,ボクらの太陽 Django&Sabata（ジャンゴ＆サバタ）,NDS,2006,11月16日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-f82111e59cf7,REF06,43,网球王子 2004 荣耀之金/时尚之银,テニスの王子様 2004 GLORIOUS GOLD/STYLISH SILVER,GBA,2004,10月28日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-f830919b431c,REF07,40,逆转裁判 新生的逆转,逆転裁判 蘇える逆転,NDS,2005,9月15日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-f85036e032b2,REF36,301,铁拳5 暗之复苏,鉄拳5 DARK RESURRECTION,PS3,2006,12月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-f866842133b4,REF04,17,剑豪2,剣豪2,PS2,2002,6月27日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-f8739422a798,REF04,39,XIGO 骰子热爆,XIゴ,PS2,2002,12月19日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-f8739422a798,REF04,39,XIGO 骰子热爆,XIゴ,PS2,2002,12月19日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-f8938710b242,REF01,331,拓麻歌子2,ゲームで発見!!たまごっち2,GB,1997,10月17日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-f8a63b57e8a2,REF36,78,世界足球 胜利十一人4,WORLD SOCCER JIKKYO WINNING ELEVEN 4,PS,1999,9月2日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-f8b22d988bc7,REF38,293,麻将格斗俱乐部 PSP 全国对战版,麻雀格闘倶楽部 全国対戦版,PSP,2006,12月7日,title_latin_absent_in_original,no_issue_found_translation_or_abbreviation,自动风险标记：title_latin_absent_in_original；需人工语义/平台复核；复核降级：风险仅为中文题名含拉丁/数字或题名与原名同形（多为翻译、缩写或合法英文名），未见实际冲突
@@ -2750,7 +2750,7 @@ CAL-f8f68a03ffa0,REF38,179,至尊街头霸王Ⅱ 纪念版,HYPER STREET FIGHTER 
 CAL-f8fba2d8eeeb,REF07,23,SD 高达 G 世纪 DS,SD ガンダム Gジェネレーション DS,NDS,2005,5月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-f8fbaa3c8e28,REF01,144,巫术Ⅱ利加敏的遗产,ウィザードリィⅡリルガミンの遺産,FC,1989,2月21日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-f90ac37ee079,REF02,11,牧场物语GB3 BOY MEETS GIRL,牧場物語GB3 ボーイミーツガール,GBC,2000,9月29日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
-CAL-f90e03948988,REF36,307,VR网球3,Power Smash 3,PS3、PSP及X360,2007,3月8日,latin_token_mismatch,hold_unverified,自动风险标记：latin_token_mismatch；需人工语义/平台复核
+CAL-f90e03948988,REF36,307,VR网球3,Power Smash 3,PS3、PSP及X360,2007,3月8日,latin_token_mismatch,reviewed_keep_translation_or_abbreviation,自动风险标记：latin_token_mismatch；需人工语义/平台复核；人工复核：属系列缩写、中文译名、全半角或官方外文名/中文名转写差异（非确认错误），保留原值
 CAL-f9144391afa0,REF38,86,怪物农场,モンスター ファーム,PS2,2001,3月22日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-f918059cceb7,REF37,120,勇者斗恶龙 怪兽篇 特瑞的怪兽仙境3D,ドラゴンクエストモンスターズ テリーのワンダーランド3D,3DS,2012,5月31日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留
 CAL-f93728645acf,REF02,12,猎人X猎人～幻之贪婪岛～,HUNTER X HUNTER ～幻のグリードアイランド～,PS,2000,10月26日,,no_issue_found_semantic_translation,中文题名与日/英文原名语义可对应（翻译/音译），未命中 Wikidata 精确标签但未见串行/数字/拉丁 token 冲突；平台按原刊保留

@@ -3,12 +3,8 @@
   "conclusions": {
     "no_issue_found_semantic_translation": 2506,
     "no_issue_found_translation_or_abbreviation": 226,
-    "hold_unverified": 87,
+    "reviewed_keep_translation_or_abbreviation": 87,
     "fixed_resolved_by_review_round1": 12
   },
-  "risk_flags": {
-    "latin_token_mismatch": 72,
-    "numeric_serial_mismatch": 14,
-    "numeric_serial_mismatch,title_latin_absent_in_original": 1
-  }
+  "risk_flags": {}
 }

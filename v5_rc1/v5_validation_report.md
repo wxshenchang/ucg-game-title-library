@@ -3,7 +3,7 @@
 - 检查: 26/26 通过，失败 0
 - CLI 测试: 13/13 通过
 - v4 基线 SHA-256: `e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789`
-- v5 库 SHA-256: `ab443e1c459bd4ad880e07a7e5eb0cdcfffbb72bc77735314ff923a9ae6a007a`
+- v5 库 SHA-256: `5753bfba948397eb0b9e983cd740e88d898d1c17a6671f4548de56f7e719e9ec`
 
 | 检查 | 结果 | 详情 |
 |---|---|---|
@@ -19,7 +19,7 @@
 | `CAL_dfa4cab0c8bc_empty_ambiguous_hold_multi_sku` | PASS | {'effective_original_title': '', 'v5_record_status': 'active', 'v5_note': '原刊合并双版本报道：官方仅发售两个独立 SKU（カブトVer./クワガタVer.）；保持 ambiguous_hold，不构造合并原名'} |
 | `title_zh_5_human_confirmed_OCR_corrections_9755_unchanged` | PASS | {'changed': 5, 'bad': [], 'human_confirmations': 6, 'title_zh_overrides': 5} |
 | `candidates_197_all_fixed47_holds0` | PASS | {'same_form_legal_keep': 71, 'official_chinese_version_keep': 27, 'fixed_official_japanese_from_wikidata': 32, 'not_duplicate_keep': 48, 'fixed_official_japanese_from_research': 13, 'fixed_user_confirmed_japanese': 2, 'resolved_by_P0': 3, 'human_confirmed_keep': 1} |
-| `unmatched_review_actual_2831_12_fixed_87_hold` | PASS | Counter({'no_issue_found_semantic_translation': 2506, 'no_issue_found_translation_or_abbreviation': 226, 'hold_unverified': 87, 'fixed_resolved_by_review_round1': 12}) |
+| `unmatched_review_actual_2831_12_fixed_87_reviewed_keep_0_hold` | PASS | Counter({'no_issue_found_semantic_translation': 2506, 'no_issue_found_translation_or_abbreviation': 226, 'reviewed_keep_translation_or_abbreviation': 87, 'fixed_resolved_by_review_round1': 12}) |
 | `longtail_round1_12_overrides_evidence` | PASS | 12 |
 | `year_gap_1066_82_984` | PASS | Counter({'not_printed_in_source': 984, 'filled_from_date_as_printed': 82}) |
 | `work_key_splits_53_rows_17_groups_31_changed` | PASS | (53, 17, 31) |

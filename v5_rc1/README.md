@@ -3,7 +3,7 @@
 本目录是 UCG 游戏译名库基于 v4 的可回滚整改候选版本。**v4 基线与 `main` 未改动**；全部整改在独立分支 `v5-rc1-remediation` 的独立数据库副本 `ucg_v5_rc1.sqlite` 上，通过 `v5_*` 增量覆盖表/视图完成。
 
 - v4 基线库 SHA-256：`e5d83359c66f77ffac23c6bfcb3134ad149e93fab970e5c0e1c64a4460348789`（未变）
-- v5_rc1 库 SHA-256：`ab443e1c459bd4ad880e07a7e5eb0cdcfffbb72bc77735314ff923a9ae6a007a`
+- v5_rc1 库 SHA-256：`5753bfba948397eb0b9e983cd740e88d898d1c17a6671f4548de56f7e719e9ec`
 - 数据库完整性：`PRAGMA integrity_check=ok`，外键 0 违规
 - 验证：`validate_v5.py` **26/26 检查 + 13/13 CLI 测试通过**；`regression_check.py` **20/20 通过**
 - **原貌与人工确认**：9,760 条 `title_zh` 中 9,755 条与 v4 完全一致；**仅 5 条经用户人工对照原刊确认的 OCR 修正**写入 `v5_title_zh_overrides`（`manual_scan_review.csv` 有前后值）；原 v4 库未改。`CAL-dfa4cab0c8bc` 保持空值 + `ambiguous_hold` + `multi_sku_combined_entry`；6 条人工核验均已 resolved（其中 `CAL-6a8c06cbfce6` 确认原名无误）。
@@ -65,9 +65,9 @@
 ### 三源未命中长尾复核（`unmatched_499_review.csv`）
 
 - 按可复现筛选（v2 有原名、排除审计错误/197 候选、Wikidata 精确标签+平台交集未命中）实际得到 **2,831 条**（不是 brief 预估的约 499 条；文件保留约定名并在表内/`v5-counts.json` 明确实际数量）。
-- 初筛后进一步复核：`no_issue_found_semantic_translation` **2,506** 条；`no_issue_found_translation_or_abbreviation` **226** 条（仅题名含拉丁/数字或题名同形，未见实际冲突的软标记）；`fixed_resolved_by_review_round1` **12** 条；`hold_unverified` **87** 条（数字/拉丁 token 冲突、疑似简体等硬风险需人工复核）。
+- 初筛后进一步复核：`no_issue_found_semantic_translation` **2,506** 条；`no_issue_found_translation_or_abbreviation` **226** 条（仅题名含拉丁/数字或题名同形，未见实际冲突的软标记）；`fixed_resolved_by_review_round1` **12** 条；`reviewed_keep_translation_or_abbreviation` **87** 条（人工复核确认属系列缩写、中文译名、全半角或官方外文名转写差异，保留原值）；**`hold_unverified` 0 条**。
   - 第 1 轮长尾复核修正 12 条（`v5_longtail_round1_field_diff.csv`）：6 条《真・三國無双/戦国》系列简体「无/国」问题（真・三國無双2、PSP 真・三國無双、真・ガンダム無双、真・三國無双7 Empires、ワンピース 海賊無双3、無双OROCHI 2 Ultimate），以及 `Double Dragon Advance`×2、`TEKKEN TAG TOURNAMENT`、`Virtua Fighter CYBER GENERATION`、`Star Fox: Assault`、`Call of Duty: Black Ops III` 拼写/官方写法修正。
-  - 原 `original_may_contain_simplified` 风险中「国」为日文常用字造成的误报已修正统计；剩余 87 条硬风险为待人工队列（其中不少仍是 GT赛车/Gran Turismo、DDR3/Dance Dance Revolution 3rd MIX 这类缩写/翻译误报）。
+  - 原 `original_may_contain_simplified` 风险中「国」为日文常用字造成的误报已修正统计；原剩余 87 条经人工复核均为缩写/译名/全半角差异，已转为保留；当前长尾待人工 0 条（其中不少仍是 GT赛车/Gran Turismo、DDR3/Dance Dance Revolution 3rd MIX 这类缩写/翻译误报）。
 - 未对无外部证据的条目做猜测性修改；完整标记理由在 CSV `risk_flags` / `evidence_note`。
 
 ## 四、阶段 3：P2 规则加固与年份排查
